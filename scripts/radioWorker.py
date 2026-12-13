@@ -14,7 +14,7 @@ import requests
 from faster_whisper import WhisperModel
 
 modelName = os.environ.get('WHISPER_MODEL', 'small.en')
-headers = {'User-Agent': 'lights-out-f1-fan-site (github.com/YuchiangKo/claude-lab)'}
+headers = {'User-Agent': 'lights-out-f1-fan-site (github.com/YuchiangKo/lights-out)'}
 
 
 def reply(obj):

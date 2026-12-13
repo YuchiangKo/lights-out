@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:F1 2027 賽季
 X-WR-CALDESC:F1 2027 賽季全部練習賽、排位賽、衝刺賽與正賽
- 。由 Lights Out 整理：https://yuchiangko.github.io/claude-lab/
+ 。由 Lights Out 整理：https://yuchiangko.github.io/lights-out/
 X-WR-TIMEZONE:Asia/Taipei
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:f1-2027-r01-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270312T123000Z
 DTEND:20270312T133000Z
 SUMMARY:巴林大獎賽 一練
@@ -22,8 +22,8 @@ DESCRIPTION:第 1 站・巴林大獎賽\n當地時間：2027/3/12（五）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -33,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r01-sprintQuali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270312T163000Z
 DTEND:20270312T171500Z
 SUMMARY:巴林大獎賽 衝刺排位賽
@@ -44,8 +44,8 @@ DESCRIPTION:第 1 站・巴林大獎賽\n當地時間：2027/3/12（五）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -55,7 +55,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r01-sprint@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270313T120000Z
 DTEND:20270313T124500Z
 SUMMARY:巴林大獎賽 衝刺賽
@@ -66,8 +66,8 @@ DESCRIPTION:第 1 站・巴林大獎賽\n當地時間：2027/3/13（六）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -77,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r01-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270313T160000Z
 DTEND:20270313T170000Z
 SUMMARY:巴林大獎賽 排位賽
@@ -88,8 +88,8 @@ DESCRIPTION:第 1 站・巴林大獎賽\n當地時間：2027/3/13（六）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -99,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r01-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270314T150000Z
 DTEND:20270314T170000Z
 SUMMARY:巴林大獎賽 正賽
@@ -110,8 +110,8 @@ DESCRIPTION:第 1 站・巴林大獎賽\n當地時間：2027/3/14（日）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -121,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r02-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270319T153000Z
 DTEND:20270319T163000Z
 SUMMARY:沙烏地阿拉伯大獎賽 一練
@@ -132,8 +132,8 @@ DESCRIPTION:第 2 站・沙烏地阿拉伯大獎賽\n當地時間：2027/3/
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -143,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r02-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270319T190000Z
 DTEND:20270319T200000Z
 SUMMARY:沙烏地阿拉伯大獎賽 二練
@@ -154,8 +154,8 @@ DESCRIPTION:第 2 站・沙烏地阿拉伯大獎賽\n當地時間：2027/3/
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -165,7 +165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r02-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270320T143000Z
 DTEND:20270320T153000Z
 SUMMARY:沙烏地阿拉伯大獎賽 三練
@@ -176,8 +176,8 @@ DESCRIPTION:第 2 站・沙烏地阿拉伯大獎賽\n當地時間：2027/3/
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -187,7 +187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r02-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270320T180000Z
 DTEND:20270320T190000Z
 SUMMARY:沙烏地阿拉伯大獎賽 排位賽
@@ -198,8 +198,8 @@ DESCRIPTION:第 2 站・沙烏地阿拉伯大獎賽\n當地時間：2027/3/
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -209,7 +209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r02-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270321T170000Z
 DTEND:20270321T190000Z
 SUMMARY:沙烏地阿拉伯大獎賽 正賽
@@ -220,8 +220,8 @@ DESCRIPTION:第 2 站・沙烏地阿拉伯大獎賽\n當地時間：2027/3/
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -231,7 +231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r03-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270402T013000Z
 DTEND:20270402T023000Z
 SUMMARY:澳洲大獎賽 一練
@@ -242,8 +242,8 @@ DESCRIPTION:第 3 站・澳洲大獎賽\n當地時間：2027/4/2（五）12
  27 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -253,7 +253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r03-sprintQuali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270402T053000Z
 DTEND:20270402T061500Z
 SUMMARY:澳洲大獎賽 衝刺排位賽
@@ -264,8 +264,8 @@ DESCRIPTION:第 3 站・澳洲大獎賽\n當地時間：2027/4/2（五）16
  27 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -275,7 +275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r03-sprint@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270403T010000Z
 DTEND:20270403T014500Z
 SUMMARY:澳洲大獎賽 衝刺賽
@@ -286,8 +286,8 @@ DESCRIPTION:第 3 站・澳洲大獎賽\n當地時間：2027/4/3（六）12
  27 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -297,7 +297,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r03-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270403T050000Z
 DTEND:20270403T060000Z
 SUMMARY:澳洲大獎賽 排位賽
@@ -308,8 +308,8 @@ DESCRIPTION:第 3 站・澳洲大獎賽\n當地時間：2027/4/3（六）16
  27 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -319,7 +319,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r03-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270404T050000Z
 DTEND:20270404T070000Z
 SUMMARY:澳洲大獎賽 正賽
@@ -330,8 +330,8 @@ DESCRIPTION:第 3 站・澳洲大獎賽\n當地時間：2027/4/4（日）15
  27 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -341,7 +341,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r04-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270409T023000Z
 DTEND:20270409T033000Z
 SUMMARY:日本大獎賽 一練
@@ -352,8 +352,8 @@ DESCRIPTION:第 4 站・日本大獎賽\n當地時間：2027/4/9（五）11
  27 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -363,7 +363,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r04-sprintQuali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270409T063000Z
 DTEND:20270409T071500Z
 SUMMARY:日本大獎賽 衝刺排位賽
@@ -374,8 +374,8 @@ DESCRIPTION:第 4 站・日本大獎賽\n當地時間：2027/4/9（五）15
  27 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -385,7 +385,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r04-sprint@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270410T020000Z
 DTEND:20270410T024500Z
 SUMMARY:日本大獎賽 衝刺賽
@@ -396,8 +396,8 @@ DESCRIPTION:第 4 站・日本大獎賽\n當地時間：2027/4/10（六）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -407,7 +407,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r04-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270410T060000Z
 DTEND:20270410T070000Z
 SUMMARY:日本大獎賽 排位賽
@@ -418,8 +418,8 @@ DESCRIPTION:第 4 站・日本大獎賽\n當地時間：2027/4/10（六）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -429,7 +429,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r04-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270411T050000Z
 DTEND:20270411T070000Z
 SUMMARY:日本大獎賽 正賽
@@ -440,8 +440,8 @@ DESCRIPTION:第 4 站・日本大獎賽\n當地時間：2027/4/11（日）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -451,7 +451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r05-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270416T053000Z
 DTEND:20270416T063000Z
 SUMMARY:中國大獎賽 一練
@@ -462,8 +462,8 @@ DESCRIPTION:第 5 站・中國大獎賽\n當地時間：2027/4/16（五）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -473,7 +473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r05-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270416T090000Z
 DTEND:20270416T100000Z
 SUMMARY:中國大獎賽 二練
@@ -484,8 +484,8 @@ DESCRIPTION:第 5 站・中國大獎賽\n當地時間：2027/4/16（五）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -495,7 +495,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r05-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270417T043000Z
 DTEND:20270417T053000Z
 SUMMARY:中國大獎賽 三練
@@ -506,8 +506,8 @@ DESCRIPTION:第 5 站・中國大獎賽\n當地時間：2027/4/17（六）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -517,7 +517,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r05-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270417T080000Z
 DTEND:20270417T090000Z
 SUMMARY:中國大獎賽 排位賽
@@ -528,8 +528,8 @@ DESCRIPTION:第 5 站・中國大獎賽\n當地時間：2027/4/17（六）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -539,7 +539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r05-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270418T070000Z
 DTEND:20270418T090000Z
 SUMMARY:中國大獎賽 正賽
@@ -550,8 +550,8 @@ DESCRIPTION:第 5 站・中國大獎賽\n當地時間：2027/4/18（日）1
  2027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -561,7 +561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r06-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270430T183000Z
 DTEND:20270430T193000Z
 SUMMARY:邁阿密大獎賽 一練
@@ -572,8 +572,8 @@ DESCRIPTION:第 6 站・邁阿密大獎賽\n當地時間：2027/4/30（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -583,7 +583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r06-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270430T220000Z
 DTEND:20270430T230000Z
 SUMMARY:邁阿密大獎賽 二練
@@ -594,8 +594,8 @@ DESCRIPTION:第 6 站・邁阿密大獎賽\n當地時間：2027/4/30（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -605,7 +605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r06-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270501T173000Z
 DTEND:20270501T183000Z
 SUMMARY:邁阿密大獎賽 三練
@@ -616,8 +616,8 @@ DESCRIPTION:第 6 站・邁阿密大獎賽\n當地時間：2027/5/1（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -627,7 +627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r06-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270501T210000Z
 DTEND:20270501T220000Z
 SUMMARY:邁阿密大獎賽 排位賽
@@ -638,8 +638,8 @@ DESCRIPTION:第 6 站・邁阿密大獎賽\n當地時間：2027/5/1（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -649,7 +649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r06-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270502T200000Z
 DTEND:20270502T220000Z
 SUMMARY:邁阿密大獎賽 正賽
@@ -660,8 +660,8 @@ DESCRIPTION:第 6 站・邁阿密大獎賽\n當地時間：2027/5/2（日
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -671,7 +671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r07-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270521T173000Z
 DTEND:20270521T183000Z
 SUMMARY:加拿大大獎賽 一練
@@ -682,8 +682,8 @@ DESCRIPTION:第 7 站・加拿大大獎賽\n當地時間：2027/5/21（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -693,7 +693,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r07-sprintQuali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270521T213000Z
 DTEND:20270521T221500Z
 SUMMARY:加拿大大獎賽 衝刺排位賽
@@ -704,8 +704,8 @@ DESCRIPTION:第 7 站・加拿大大獎賽\n當地時間：2027/5/21（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -715,7 +715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r07-sprint@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270522T170000Z
 DTEND:20270522T174500Z
 SUMMARY:加拿大大獎賽 衝刺賽
@@ -726,8 +726,8 @@ DESCRIPTION:第 7 站・加拿大大獎賽\n當地時間：2027/5/22（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -737,7 +737,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r07-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270522T210000Z
 DTEND:20270522T220000Z
 SUMMARY:加拿大大獎賽 排位賽
@@ -748,8 +748,8 @@ DESCRIPTION:第 7 站・加拿大大獎賽\n當地時間：2027/5/22（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -759,7 +759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r07-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270523T200000Z
 DTEND:20270523T220000Z
 SUMMARY:加拿大大獎賽 正賽
@@ -770,8 +770,8 @@ DESCRIPTION:第 7 站・加拿大大獎賽\n當地時間：2027/5/23（日
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -781,7 +781,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r08-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270604T103000Z
 DTEND:20270604T113000Z
 SUMMARY:摩納哥大獎賽 一練
@@ -792,8 +792,8 @@ DESCRIPTION:第 8 站・摩納哥大獎賽\n當地時間：2027/6/4（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -803,7 +803,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r08-sprintQuali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270604T143000Z
 DTEND:20270604T151500Z
 SUMMARY:摩納哥大獎賽 衝刺排位賽
@@ -814,8 +814,8 @@ DESCRIPTION:第 8 站・摩納哥大獎賽\n當地時間：2027/6/4（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -825,7 +825,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r08-sprint@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270605T100000Z
 DTEND:20270605T104500Z
 SUMMARY:摩納哥大獎賽 衝刺賽
@@ -836,8 +836,8 @@ DESCRIPTION:第 8 站・摩納哥大獎賽\n當地時間：2027/6/5（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -847,7 +847,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r08-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270605T140000Z
 DTEND:20270605T150000Z
 SUMMARY:摩納哥大獎賽 排位賽
@@ -858,8 +858,8 @@ DESCRIPTION:第 8 站・摩納哥大獎賽\n當地時間：2027/6/5（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -869,7 +869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r08-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270606T130000Z
 DTEND:20270606T150000Z
 SUMMARY:摩納哥大獎賽 正賽
@@ -880,8 +880,8 @@ DESCRIPTION:第 8 站・摩納哥大獎賽\n當地時間：2027/6/6（日
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -891,7 +891,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r09-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270618T123000Z
 DTEND:20270618T133000Z
 SUMMARY:葡萄牙大獎賽 一練
@@ -902,8 +902,8 @@ DESCRIPTION:第 9 站・葡萄牙大獎賽\n當地時間：2027/6/18（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -913,7 +913,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r09-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270618T160000Z
 DTEND:20270618T170000Z
 SUMMARY:葡萄牙大獎賽 二練
@@ -924,8 +924,8 @@ DESCRIPTION:第 9 站・葡萄牙大獎賽\n當地時間：2027/6/18（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -935,7 +935,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r09-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270619T113000Z
 DTEND:20270619T123000Z
 SUMMARY:葡萄牙大獎賽 三練
@@ -946,8 +946,8 @@ DESCRIPTION:第 9 站・葡萄牙大獎賽\n當地時間：2027/6/19（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -957,7 +957,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r09-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270619T150000Z
 DTEND:20270619T160000Z
 SUMMARY:葡萄牙大獎賽 排位賽
@@ -968,8 +968,8 @@ DESCRIPTION:第 9 站・葡萄牙大獎賽\n當地時間：2027/6/19（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -979,7 +979,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r09-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270620T140000Z
 DTEND:20270620T160000Z
 SUMMARY:葡萄牙大獎賽 正賽
@@ -990,8 +990,8 @@ DESCRIPTION:第 9 站・葡萄牙大獎賽\n當地時間：2027/6/20（日
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1001,7 +1001,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r10-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270702T113000Z
 DTEND:20270702T123000Z
 SUMMARY:英國大獎賽 一練
@@ -1012,8 +1012,8 @@ DESCRIPTION:第 10 站・英國大獎賽\n當地時間：2027/7/2（五）1
  027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1023,7 +1023,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r10-sprintQuali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270702T153000Z
 DTEND:20270702T161500Z
 SUMMARY:英國大獎賽 衝刺排位賽
@@ -1034,8 +1034,8 @@ DESCRIPTION:第 10 站・英國大獎賽\n當地時間：2027/7/2（五）1
  027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1045,7 +1045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r10-sprint@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270703T110000Z
 DTEND:20270703T114500Z
 SUMMARY:英國大獎賽 衝刺賽
@@ -1056,8 +1056,8 @@ DESCRIPTION:第 10 站・英國大獎賽\n當地時間：2027/7/3（六）1
  027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1067,7 +1067,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r10-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270703T150000Z
 DTEND:20270703T160000Z
 SUMMARY:英國大獎賽 排位賽
@@ -1078,8 +1078,8 @@ DESCRIPTION:第 10 站・英國大獎賽\n當地時間：2027/7/3（六）1
  027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1089,7 +1089,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r10-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270704T140000Z
 DTEND:20270704T160000Z
 SUMMARY:英國大獎賽 正賽
@@ -1100,8 +1100,8 @@ DESCRIPTION:第 10 站・英國大獎賽\n當地時間：2027/7/4（日）1
  027 年各節時間，這是暫定時間（參考 2026 年同賽道時刻
  推估）。官方公布後會更新；用「訂閱」加入的行事曆
  會自動改成正確時間。\n\n賽程與即時資訊：https://yuchiang
- ko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1111,7 +1111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r11-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270709T113000Z
 DTEND:20270709T123000Z
 SUMMARY:奧地利大獎賽 一練
@@ -1122,8 +1122,8 @@ DESCRIPTION:第 11 站・奧地利大獎賽\n當地時間：2027/7/9（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1133,7 +1133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r11-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270709T150000Z
 DTEND:20270709T160000Z
 SUMMARY:奧地利大獎賽 二練
@@ -1144,8 +1144,8 @@ DESCRIPTION:第 11 站・奧地利大獎賽\n當地時間：2027/7/9（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1155,7 +1155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r11-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270710T103000Z
 DTEND:20270710T113000Z
 SUMMARY:奧地利大獎賽 三練
@@ -1166,8 +1166,8 @@ DESCRIPTION:第 11 站・奧地利大獎賽\n當地時間：2027/7/10（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1177,7 +1177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r11-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270710T140000Z
 DTEND:20270710T150000Z
 SUMMARY:奧地利大獎賽 排位賽
@@ -1188,8 +1188,8 @@ DESCRIPTION:第 11 站・奧地利大獎賽\n當地時間：2027/7/10（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1199,7 +1199,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r11-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270711T130000Z
 DTEND:20270711T150000Z
 SUMMARY:奧地利大獎賽 正賽
@@ -1210,8 +1210,8 @@ DESCRIPTION:第 11 站・奧地利大獎賽\n當地時間：2027/7/11（日
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1221,7 +1221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r12-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270723T113000Z
 DTEND:20270723T123000Z
 SUMMARY:比利時大獎賽 一練
@@ -1232,8 +1232,8 @@ DESCRIPTION:第 12 站・比利時大獎賽\n當地時間：2027/7/23（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1243,7 +1243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r12-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270723T150000Z
 DTEND:20270723T160000Z
 SUMMARY:比利時大獎賽 二練
@@ -1254,8 +1254,8 @@ DESCRIPTION:第 12 站・比利時大獎賽\n當地時間：2027/7/23（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1265,7 +1265,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r12-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270724T103000Z
 DTEND:20270724T113000Z
 SUMMARY:比利時大獎賽 三練
@@ -1276,8 +1276,8 @@ DESCRIPTION:第 12 站・比利時大獎賽\n當地時間：2027/7/24（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1287,7 +1287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r12-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270724T140000Z
 DTEND:20270724T150000Z
 SUMMARY:比利時大獎賽 排位賽
@@ -1298,8 +1298,8 @@ DESCRIPTION:第 12 站・比利時大獎賽\n當地時間：2027/7/24（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1309,7 +1309,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r12-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270725T130000Z
 DTEND:20270725T150000Z
 SUMMARY:比利時大獎賽 正賽
@@ -1320,8 +1320,8 @@ DESCRIPTION:第 12 站・比利時大獎賽\n當地時間：2027/7/25（日
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1331,7 +1331,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r13-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270730T113000Z
 DTEND:20270730T123000Z
 SUMMARY:匈牙利大獎賽 一練
@@ -1342,8 +1342,8 @@ DESCRIPTION:第 13 站・匈牙利大獎賽\n當地時間：2027/7/30（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1353,7 +1353,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r13-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270730T150000Z
 DTEND:20270730T160000Z
 SUMMARY:匈牙利大獎賽 二練
@@ -1364,8 +1364,8 @@ DESCRIPTION:第 13 站・匈牙利大獎賽\n當地時間：2027/7/30（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1375,7 +1375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r13-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270731T103000Z
 DTEND:20270731T113000Z
 SUMMARY:匈牙利大獎賽 三練
@@ -1386,8 +1386,8 @@ DESCRIPTION:第 13 站・匈牙利大獎賽\n當地時間：2027/7/31（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1397,7 +1397,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r13-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270731T140000Z
 DTEND:20270731T150000Z
 SUMMARY:匈牙利大獎賽 排位賽
@@ -1408,8 +1408,8 @@ DESCRIPTION:第 13 站・匈牙利大獎賽\n當地時間：2027/7/31（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1419,7 +1419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r13-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270801T130000Z
 DTEND:20270801T150000Z
 SUMMARY:匈牙利大獎賽 正賽
@@ -1430,8 +1430,8 @@ DESCRIPTION:第 13 站・匈牙利大獎賽\n當地時間：2027/8/1（日
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1441,7 +1441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r14-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270903T103000Z
 DTEND:20270903T113000Z
 SUMMARY:義大利大獎賽 一練
@@ -1452,8 +1452,8 @@ DESCRIPTION:第 14 站・義大利大獎賽\n當地時間：2027/9/3（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1463,7 +1463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r14-sprintQuali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270903T143000Z
 DTEND:20270903T151500Z
 SUMMARY:義大利大獎賽 衝刺排位賽
@@ -1474,8 +1474,8 @@ DESCRIPTION:第 14 站・義大利大獎賽\n當地時間：2027/9/3（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1485,7 +1485,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r14-sprint@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270904T100000Z
 DTEND:20270904T104500Z
 SUMMARY:義大利大獎賽 衝刺賽
@@ -1496,8 +1496,8 @@ DESCRIPTION:第 14 站・義大利大獎賽\n當地時間：2027/9/4（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1507,7 +1507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r14-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270904T140000Z
 DTEND:20270904T150000Z
 SUMMARY:義大利大獎賽 排位賽
@@ -1518,8 +1518,8 @@ DESCRIPTION:第 14 站・義大利大獎賽\n當地時間：2027/9/4（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1529,7 +1529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r14-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270905T130000Z
 DTEND:20270905T150000Z
 SUMMARY:義大利大獎賽 正賽
@@ -1540,8 +1540,8 @@ DESCRIPTION:第 14 站・義大利大獎賽\n當地時間：2027/9/5（日
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1551,7 +1551,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r15-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270910T113000Z
 DTEND:20270910T123000Z
 SUMMARY:西班牙大獎賽 一練
@@ -1562,8 +1562,8 @@ DESCRIPTION:第 15 站・西班牙大獎賽\n當地時間：2027/9/10（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1573,7 +1573,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r15-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270910T150000Z
 DTEND:20270910T160000Z
 SUMMARY:西班牙大獎賽 二練
@@ -1584,8 +1584,8 @@ DESCRIPTION:第 15 站・西班牙大獎賽\n當地時間：2027/9/10（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1595,7 +1595,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r15-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270911T103000Z
 DTEND:20270911T113000Z
 SUMMARY:西班牙大獎賽 三練
@@ -1606,8 +1606,8 @@ DESCRIPTION:第 15 站・西班牙大獎賽\n當地時間：2027/9/11（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1617,7 +1617,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r15-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270911T140000Z
 DTEND:20270911T150000Z
 SUMMARY:西班牙大獎賽 排位賽
@@ -1628,8 +1628,8 @@ DESCRIPTION:第 15 站・西班牙大獎賽\n當地時間：2027/9/11（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1639,7 +1639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r15-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270912T130000Z
 DTEND:20270912T150000Z
 SUMMARY:西班牙大獎賽 正賽
@@ -1650,8 +1650,8 @@ DESCRIPTION:第 15 站・西班牙大獎賽\n當地時間：2027/9/12（日
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1661,7 +1661,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r16-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270924T093000Z
 DTEND:20270924T103000Z
 SUMMARY:亞塞拜然大獎賽 一練
@@ -1672,8 +1672,8 @@ DESCRIPTION:第 16 站・亞塞拜然大獎賽\n當地時間：2027/9/24（
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1683,7 +1683,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r16-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270924T130000Z
 DTEND:20270924T140000Z
 SUMMARY:亞塞拜然大獎賽 二練
@@ -1694,8 +1694,8 @@ DESCRIPTION:第 16 站・亞塞拜然大獎賽\n當地時間：2027/9/24（
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1705,7 +1705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r16-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270925T083000Z
 DTEND:20270925T093000Z
 SUMMARY:亞塞拜然大獎賽 三練
@@ -1716,8 +1716,8 @@ DESCRIPTION:第 16 站・亞塞拜然大獎賽\n當地時間：2027/9/25（
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1727,7 +1727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r16-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270925T120000Z
 DTEND:20270925T130000Z
 SUMMARY:亞塞拜然大獎賽 排位賽
@@ -1738,8 +1738,8 @@ DESCRIPTION:第 16 站・亞塞拜然大獎賽\n當地時間：2027/9/25（
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1749,7 +1749,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r16-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20270926T110000Z
 DTEND:20270926T130000Z
 SUMMARY:亞塞拜然大獎賽 正賽
@@ -1760,8 +1760,8 @@ DESCRIPTION:第 16 站・亞塞拜然大獎賽\n當地時間：2027/9/26（
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1771,7 +1771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r17-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271001T103000Z
 DTEND:20271001T113000Z
 SUMMARY:土耳其大獎賽 一練
@@ -1782,8 +1782,8 @@ DESCRIPTION:第 17 站・土耳其大獎賽\n當地時間：2027/10/1（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1793,7 +1793,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r17-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271001T140000Z
 DTEND:20271001T150000Z
 SUMMARY:土耳其大獎賽 二練
@@ -1804,8 +1804,8 @@ DESCRIPTION:第 17 站・土耳其大獎賽\n當地時間：2027/10/1（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1815,7 +1815,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r17-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271002T093000Z
 DTEND:20271002T103000Z
 SUMMARY:土耳其大獎賽 三練
@@ -1826,8 +1826,8 @@ DESCRIPTION:第 17 站・土耳其大獎賽\n當地時間：2027/10/2（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1837,7 +1837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r17-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271002T130000Z
 DTEND:20271002T140000Z
 SUMMARY:土耳其大獎賽 排位賽
@@ -1848,8 +1848,8 @@ DESCRIPTION:第 17 站・土耳其大獎賽\n當地時間：2027/10/2（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1859,7 +1859,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r17-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271003T120000Z
 DTEND:20271003T140000Z
 SUMMARY:土耳其大獎賽 正賽
@@ -1870,8 +1870,8 @@ DESCRIPTION:第 17 站・土耳其大獎賽\n當地時間：2027/10/3（日
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1881,7 +1881,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r18-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271008T103000Z
 DTEND:20271008T113000Z
 SUMMARY:新加坡大獎賽 一練
@@ -1892,8 +1892,8 @@ DESCRIPTION:第 18 站・新加坡大獎賽\n當地時間：2027/10/8（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1903,7 +1903,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r18-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271008T140000Z
 DTEND:20271008T150000Z
 SUMMARY:新加坡大獎賽 二練
@@ -1914,8 +1914,8 @@ DESCRIPTION:第 18 站・新加坡大獎賽\n當地時間：2027/10/8（五
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1925,7 +1925,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r18-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271009T093000Z
 DTEND:20271009T103000Z
 SUMMARY:新加坡大獎賽 三練
@@ -1936,8 +1936,8 @@ DESCRIPTION:第 18 站・新加坡大獎賽\n當地時間：2027/10/9（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1947,7 +1947,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r18-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271009T130000Z
 DTEND:20271009T140000Z
 SUMMARY:新加坡大獎賽 排位賽
@@ -1958,8 +1958,8 @@ DESCRIPTION:第 18 站・新加坡大獎賽\n當地時間：2027/10/9（六
  布 2027 年各節時間，這是暫定時間（參考 2026 年同賽道
  時刻推估）。官方公布後會更新；用「訂閱」加入的行
  事曆會自動改成正確時間。\n\n賽程與即時資訊：https://yu
- chiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ chiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1969,7 +1969,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r18-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271010T120000Z
 DTEND:20271010T140000Z
 SUMMARY:新加坡大獎賽 正賽
@@ -1980,8 +1980,8 @@ DESCRIPTION:第 18 站・新加坡大獎賽\n當地時間：2027/10/10（
  未公布 2027 年各節時間，這是暫定時間（參考 2026 年同
  賽道時刻推估）。官方公布後會更新；用「訂閱」加入
  的行事曆會自動改成正確時間。\n\n賽程與即時資訊：http
- s://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ s://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1991,7 +1991,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r19-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271022T183000Z
 DTEND:20271022T193000Z
 SUMMARY:美國大獎賽 一練
@@ -2002,8 +2002,8 @@ DESCRIPTION:第 19 站・美國大獎賽\n當地時間：2027/10/22（五
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2013,7 +2013,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r19-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271022T220000Z
 DTEND:20271022T230000Z
 SUMMARY:美國大獎賽 二練
@@ -2024,8 +2024,8 @@ DESCRIPTION:第 19 站・美國大獎賽\n當地時間：2027/10/22（五
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2035,7 +2035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r19-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271023T173000Z
 DTEND:20271023T183000Z
 SUMMARY:美國大獎賽 三練
@@ -2046,8 +2046,8 @@ DESCRIPTION:第 19 站・美國大獎賽\n當地時間：2027/10/23（六
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2057,7 +2057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r19-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271023T210000Z
 DTEND:20271023T220000Z
 SUMMARY:美國大獎賽 排位賽
@@ -2068,8 +2068,8 @@ DESCRIPTION:第 19 站・美國大獎賽\n當地時間：2027/10/23（六
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2079,7 +2079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r19-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271024T200000Z
 DTEND:20271024T220000Z
 SUMMARY:美國大獎賽 正賽
@@ -2090,8 +2090,8 @@ DESCRIPTION:第 19 站・美國大獎賽\n當地時間：2027/10/24（日
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2101,7 +2101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r20-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271029T183000Z
 DTEND:20271029T193000Z
 SUMMARY:墨西哥大獎賽 一練
@@ -2112,8 +2112,8 @@ DESCRIPTION:第 20 站・墨西哥大獎賽\n當地時間：2027/10/29（
  未公布 2027 年各節時間，這是暫定時間（參考 2026 年同
  賽道時刻推估）。官方公布後會更新；用「訂閱」加入
  的行事曆會自動改成正確時間。\n\n賽程與即時資訊：http
- s://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ s://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2123,7 +2123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r20-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271029T220000Z
 DTEND:20271029T230000Z
 SUMMARY:墨西哥大獎賽 二練
@@ -2134,8 +2134,8 @@ DESCRIPTION:第 20 站・墨西哥大獎賽\n當地時間：2027/10/29（
  未公布 2027 年各節時間，這是暫定時間（參考 2026 年同
  賽道時刻推估）。官方公布後會更新；用「訂閱」加入
  的行事曆會自動改成正確時間。\n\n賽程與即時資訊：http
- s://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ s://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2145,7 +2145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r20-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271030T173000Z
 DTEND:20271030T183000Z
 SUMMARY:墨西哥大獎賽 三練
@@ -2156,8 +2156,8 @@ DESCRIPTION:第 20 站・墨西哥大獎賽\n當地時間：2027/10/30（
  未公布 2027 年各節時間，這是暫定時間（參考 2026 年同
  賽道時刻推估）。官方公布後會更新；用「訂閱」加入
  的行事曆會自動改成正確時間。\n\n賽程與即時資訊：http
- s://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ s://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2167,7 +2167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r20-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271030T210000Z
 DTEND:20271030T220000Z
 SUMMARY:墨西哥大獎賽 排位賽
@@ -2178,8 +2178,8 @@ DESCRIPTION:第 20 站・墨西哥大獎賽\n當地時間：2027/10/30（
  未公布 2027 年各節時間，這是暫定時間（參考 2026 年同
  賽道時刻推估）。官方公布後會更新；用「訂閱」加入
  的行事曆會自動改成正確時間。\n\n賽程與即時資訊：http
- s://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ s://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2189,7 +2189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r20-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271031T200000Z
 DTEND:20271031T220000Z
 SUMMARY:墨西哥大獎賽 正賽
@@ -2200,8 +2200,8 @@ DESCRIPTION:第 20 站・墨西哥大獎賽\n當地時間：2027/10/31（
  公布 2027 年各節時間，這是暫定時間（參考 2026 年同賽
  道時刻推估）。官方公布後會更新；用「訂閱」加入的
  行事曆會自動改成正確時間。\n\n賽程與即時資訊：https:/
- /yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ /yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2211,7 +2211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r21-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271105T143000Z
 DTEND:20271105T153000Z
 SUMMARY:巴西大獎賽 一練
@@ -2222,8 +2222,8 @@ DESCRIPTION:第 21 站・巴西大獎賽\n當地時間：2027/11/5（五）
   2027 年各節時間，這是暫定時間（參考 2026 年同賽道時
  刻推估）。官方公布後會更新；用「訂閱」加入的行事
  曆會自動改成正確時間。\n\n賽程與即時資訊：https://yuchi
- angko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ angko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2233,7 +2233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r21-sprintQuali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271105T183000Z
 DTEND:20271105T191500Z
 SUMMARY:巴西大獎賽 衝刺排位賽
@@ -2244,8 +2244,8 @@ DESCRIPTION:第 21 站・巴西大獎賽\n當地時間：2027/11/5（五）
   2027 年各節時間，這是暫定時間（參考 2026 年同賽道時
  刻推估）。官方公布後會更新；用「訂閱」加入的行事
  曆會自動改成正確時間。\n\n賽程與即時資訊：https://yuchi
- angko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ angko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2255,7 +2255,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r21-sprint@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271106T140000Z
 DTEND:20271106T144500Z
 SUMMARY:巴西大獎賽 衝刺賽
@@ -2266,8 +2266,8 @@ DESCRIPTION:第 21 站・巴西大獎賽\n當地時間：2027/11/6（六）
   2027 年各節時間，這是暫定時間（參考 2026 年同賽道時
  刻推估）。官方公布後會更新；用「訂閱」加入的行事
  曆會自動改成正確時間。\n\n賽程與即時資訊：https://yuchi
- angko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ angko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2277,7 +2277,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r21-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271106T180000Z
 DTEND:20271106T190000Z
 SUMMARY:巴西大獎賽 排位賽
@@ -2288,8 +2288,8 @@ DESCRIPTION:第 21 站・巴西大獎賽\n當地時間：2027/11/6（六）
   2027 年各節時間，這是暫定時間（參考 2026 年同賽道時
  刻推估）。官方公布後會更新；用「訂閱」加入的行事
  曆會自動改成正確時間。\n\n賽程與即時資訊：https://yuchi
- angko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ angko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2299,7 +2299,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r21-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271107T170000Z
 DTEND:20271107T190000Z
 SUMMARY:巴西大獎賽 正賽
@@ -2310,8 +2310,8 @@ DESCRIPTION:第 21 站・巴西大獎賽\n當地時間：2027/11/7（日）
   2027 年各節時間，這是暫定時間（參考 2026 年同賽道時
  刻推估）。官方公布後會更新；用「訂閱」加入的行事
  曆會自動改成正確時間。\n\n賽程與即時資訊：https://yuchi
- angko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ angko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2321,7 +2321,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r22-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271119T023000Z
 DTEND:20271119T033000Z
 SUMMARY:拉斯維加斯大獎賽 一練
@@ -2332,8 +2332,8 @@ DESCRIPTION:第 22 站・拉斯維加斯大獎賽\n當地時間：2027/11/1
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2343,7 +2343,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r22-fp2@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271119T060000Z
 DTEND:20271119T070000Z
 SUMMARY:拉斯維加斯大獎賽 二練
@@ -2354,8 +2354,8 @@ DESCRIPTION:第 22 站・拉斯維加斯大獎賽\n當地時間：2027/11/1
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2365,7 +2365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r22-fp3@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271120T013000Z
 DTEND:20271120T023000Z
 SUMMARY:拉斯維加斯大獎賽 三練
@@ -2376,8 +2376,8 @@ DESCRIPTION:第 22 站・拉斯維加斯大獎賽\n當地時間：2027/11/1
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2387,7 +2387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r22-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271120T050000Z
 DTEND:20271120T060000Z
 SUMMARY:拉斯維加斯大獎賽 排位賽
@@ -2398,8 +2398,8 @@ DESCRIPTION:第 22 站・拉斯維加斯大獎賽\n當地時間：2027/11/1
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2409,7 +2409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r22-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271121T040000Z
 DTEND:20271121T060000Z
 SUMMARY:拉斯維加斯大獎賽 正賽
@@ -2420,8 +2420,8 @@ DESCRIPTION:第 22 站・拉斯維加斯大獎賽\n當地時間：2027/11/2
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2431,7 +2431,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r23-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271203T133000Z
 DTEND:20271203T143000Z
 SUMMARY:卡達大獎賽 一練
@@ -2442,8 +2442,8 @@ DESCRIPTION:第 23 站・卡達大獎賽\n當地時間：2027/12/3（五）
   2027 年各節時間，這是暫定時間（參考 2026 年同賽道時
  刻推估）。官方公布後會更新；用「訂閱」加入的行事
  曆會自動改成正確時間。\n\n賽程與即時資訊：https://yuchi
- angko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ angko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2453,7 +2453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r23-sprintQuali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271203T173000Z
 DTEND:20271203T181500Z
 SUMMARY:卡達大獎賽 衝刺排位賽
@@ -2464,8 +2464,8 @@ DESCRIPTION:第 23 站・卡達大獎賽\n當地時間：2027/12/3（五）
   2027 年各節時間，這是暫定時間（參考 2026 年同賽道時
  刻推估）。官方公布後會更新；用「訂閱」加入的行事
  曆會自動改成正確時間。\n\n賽程與即時資訊：https://yuchi
- angko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ angko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2475,7 +2475,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r23-sprint@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271204T130000Z
 DTEND:20271204T134500Z
 SUMMARY:卡達大獎賽 衝刺賽
@@ -2486,8 +2486,8 @@ DESCRIPTION:第 23 站・卡達大獎賽\n當地時間：2027/12/4（六）
   2027 年各節時間，這是暫定時間（參考 2026 年同賽道時
  刻推估）。官方公布後會更新；用「訂閱」加入的行事
  曆會自動改成正確時間。\n\n賽程與即時資訊：https://yuchi
- angko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ angko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2497,7 +2497,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r23-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271204T170000Z
 DTEND:20271204T180000Z
 SUMMARY:卡達大獎賽 排位賽
@@ -2508,8 +2508,8 @@ DESCRIPTION:第 23 站・卡達大獎賽\n當地時間：2027/12/4（六）
   2027 年各節時間，這是暫定時間（參考 2026 年同賽道時
  刻推估）。官方公布後會更新；用「訂閱」加入的行事
  曆會自動改成正確時間。\n\n賽程與即時資訊：https://yuchi
- angko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ angko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2519,7 +2519,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r23-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271205T160000Z
 DTEND:20271205T180000Z
 SUMMARY:卡達大獎賽 正賽
@@ -2530,8 +2530,8 @@ DESCRIPTION:第 23 站・卡達大獎賽\n當地時間：2027/12/5（日）
   2027 年各節時間，這是暫定時間（參考 2026 年同賽道時
  刻推估）。官方公布後會更新；用「訂閱」加入的行事
  曆會自動改成正確時間。\n\n賽程與即時資訊：https://yuchi
- angko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ angko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2541,7 +2541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r24-fp1@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271210T103000Z
 DTEND:20271210T113000Z
 SUMMARY:阿布達比大獎賽 一練
@@ -2552,8 +2552,8 @@ DESCRIPTION:第 24 站・阿布達比大獎賽\n當地時間：2027/12/10
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2563,7 +2563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r24-sprintQuali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271210T143000Z
 DTEND:20271210T151500Z
 SUMMARY:阿布達比大獎賽 衝刺排位賽
@@ -2574,8 +2574,8 @@ DESCRIPTION:第 24 站・阿布達比大獎賽\n當地時間：2027/12/10
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2585,7 +2585,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r24-sprint@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271211T100000Z
 DTEND:20271211T104500Z
 SUMMARY:阿布達比大獎賽 衝刺賽
@@ -2596,8 +2596,8 @@ DESCRIPTION:第 24 站・阿布達比大獎賽\n當地時間：2027/12/11
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2607,7 +2607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r24-quali@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271211T140000Z
 DTEND:20271211T150000Z
 SUMMARY:阿布達比大獎賽 排位賽
@@ -2618,8 +2618,8 @@ DESCRIPTION:第 24 站・阿布達比大獎賽\n當地時間：2027/12/11
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2629,7 +2629,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r24-race@yuchiangko.github.io
-DTSTAMP:20261109T133513Z
+DTSTAMP:20261213T082329Z
 DTSTART:20271212T130000Z
 DTEND:20271212T150000Z
 SUMMARY:阿布達比大獎賽 正賽
@@ -2640,8 +2640,8 @@ DESCRIPTION:第 24 站・阿布達比大獎賽\n當地時間：2027/12/12
  尚未公布 2027 年各節時間，這是暫定時間（參考 2026 年
  同賽道時刻推估）。官方公布後會更新；用「訂閱」加
  入的行事曆會自動改成正確時間。\n\n賽程與即時資訊：h
- ttps://yuchiangko.github.io/claude-lab/#schedule
-URL:https://yuchiangko.github.io/claude-lab/#schedule
+ ttps://yuchiangko.github.io/lights-out/#schedule
+URL:https://yuchiangko.github.io/lights-out/#schedule
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

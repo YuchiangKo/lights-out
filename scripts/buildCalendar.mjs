@@ -16,7 +16,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const season = 2027;
-const siteUrl = 'https://yuchiangko.github.io/claude-lab/';
+const siteUrl = 'https://yuchiangko.github.io/lights-out/';
 const outPath = join(dirname(fileURLToPath(import.meta.url)), '..', 'calendar', `f1-${season}.ics`);
 const alarmMinutes = 5;
 

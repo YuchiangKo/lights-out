@@ -30,14 +30,14 @@
 在 Finder 中按兩下 `index.html`，或在終端機執行：
 
 ```bash
-cd claude-lab
+cd lights-out
 open index.html
 ```
 
 ## 檔案結構
 
 ```
-claude-lab/
+lights-out/
 ├── index.html   # 網站主頁面（含 HTML、CSS、JavaScript）
 ├── note.txt     # 筆記
 └── README.md    # 專案說明

@@ -2,7 +2,7 @@
 
 Lights Out：給台灣觀眾的 F1 觀賽網站（賽程換算台灣時間、積分榜、賽事回顧、車隊車手、新手入門、規則、術語）。
 
-- 網址：https://yuchiangko.github.io/claude-lab/ （GitHub Pages，推上 `main` 約 1 分鐘後自動上線）
+- 網址：https://yuchiangko.github.io/lights-out/ （GitHub Pages，推上 `main` 約 1 分鐘後自動上線）
 - 整個網站是單一檔案 `index.html`（HTML、CSS、JavaScript 都在裡面），不使用框架、不需要建置
 - `README.md` 是舊專案（機票比價）留下的說明，內容與目前網站不符
 

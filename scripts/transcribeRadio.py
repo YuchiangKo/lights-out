@@ -25,7 +25,7 @@ apiBase = 'https://api.openf1.org/v1'
 outPath = os.path.join(os.path.dirname(__file__), '..', 'data', 'radioTranscripts.json')
 maxClipsPerRun = int(os.environ.get('MAX_CLIPS', '400'))  # 每次執行最多轉幾段，避免單次執行過久
 modelName = os.environ.get('WHISPER_MODEL', 'small.en')
-headers = {'User-Agent': 'lights-out-f1-fan-site (github.com/YuchiangKo/claude-lab)'}
+headers = {'User-Agent': 'lights-out-f1-fan-site (github.com/YuchiangKo/lights-out)'}
 
 
 def getJson(path):
