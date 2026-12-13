@@ -83,10 +83,20 @@
     /* 頁首與分頁導覽 */
     header.top { background: rgba(255,255,255,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: var(--ink); position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--line); }
     header.top::before { content: ""; display: block; height: 4px; background: var(--accent); }
-    .topBar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0 6px; }
+    /* Logo 固定在最左側並占滿頁首高度；右側上排是狀態與按鈕，下排是分頁 */
+    .topBar { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "brand tools" "brand tabs"; column-gap: 28px; row-gap: 6px; align-items: center; padding: 10px 0 8px; }
+    .topBar .brand { grid-area: brand; }
+    .topTools { grid-area: tools; display: flex; gap: 8px; align-items: center; justify-content: flex-end; min-width: 0; }
+    .topBar nav.tabs { grid-area: tabs; min-width: 0; padding-bottom: 0; }
+    /* 筆電與手機：收緊分頁間距，讓分頁盡量不用捲動 */
+    @media (max-width: 1560px) {
+      .topBar { column-gap: 18px; }
+      .topBar nav.tabs { gap: 1px; }
+      .topBar nav.tabs a { padding: 8px 11px; }
+    }
     .brand { display: flex; align-items: center; flex: none; text-decoration: none; color: var(--ink); }
     /* 網站 Logo：車身線條與 LIGHTS 跟著文字顏色變換，OUT 固定紅色 */
-    .siteLogo { display: block; margin-bottom: 4px; height: 46px; width: auto; aspect-ratio: 612 / 198; }
+    .siteLogo { display: block; height: 60px; width: auto; aspect-ratio: 612 / 198; }
     .siteLogo .logoOut { fill: #e3262e; }
     h1, h2, h3, .eyebrow, nav.tabs a { font-family: var(--display); }
     .countdown b, td.pos, .driver .no, .timeline .yr, .titleRank .cnt, .raceTimeBig { font-style: italic; }
@@ -648,7 +658,7 @@
       .quickStats { grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
       .quickStats div { padding: 8px 10px; }
       .quickStats b { font-size: 1rem; }
-      .topBar { padding: 8px 0 2px; }
+      .topBar { padding: 8px 0 6px; column-gap: 12px; row-gap: 4px; }
       .statusPill { max-width: 42vw; font-size: .72rem; }
       nav.tabs a { padding: 8px 12px; font-size: .92rem; }
       .nextWrap { grid-template-columns: 1fr; }
@@ -679,7 +689,7 @@
       .sessionList .sName { white-space: nowrap; }
       .sessionList .sTime { white-space: nowrap; text-align: right; }
       .statusPill { display: none; }
-      .siteLogo { height: 40px; }
+      .siteLogo { height: 36px; }
     }
     /* ================= 速度感視覺 ================= */
     body { background: var(--bg); }
@@ -793,23 +803,23 @@
     <div class="wrap">
       <div class="topBar">
         <a class="brand" href="#overview" aria-label="Lights Out 首頁" data-en-aria-label="Lights Out home"><svg class="siteLogo" viewBox="2 28 612 198" aria-hidden="true"><path d="M6 36L40 34L80 32L80 32L80.3 34.5L80.8 37.9L81.4 42L82.1 46.1L83 50L84.2 53.9L85.7 58L87.3 61.9L88.7 65.3L89.7 67.8L89.7 67.8L93.7 64.9L98 62.6L102.6 60.7L107.3 59.3L112.1 58.4L117 58L121.9 58.2L126.8 58.8L131.5 60L136.2 61.7L140.6 63.9L144.7 66.6L148.6 69.6L152.1 73.1L155.2 76.9L157.8 81L157.8 81L160.1 80.1L162.9 79L166.3 77.8L170.1 76.3L174.2 74.8L178.5 73.1L182.9 71.3L187.4 69.6L191.8 67.8L196 66L200.2 64.2L204.6 62.2L209.1 60.1L213.7 58L218.3 55.8L222.8 53.7L227.4 51.6L231.7 49.6L236 47.7L240 46L243.9 44.4L247.7 42.9L251.4 41.4L255.1 40L258.6 38.8L262 37.6L265.3 36.5L268.4 35.5L271.3 34.7L274 34L276.5 33.5L278.7 33L280.7 32.7L282.5 32.6L284.2 32.5L285.9 32.6L287.4 32.7L288.9 33L290.4 33.5L292 34L293.6 34.7L295.1 35.6L296.6 36.6L298 37.7L299.4 39L300.7 40.3L302.1 41.7L303.4 43.2L304.7 44.6L306 46L307.2 47.5L308.3 49.1L309.4 50.8L310.4 52.5L311.4 54.3L312.4 56.1L313.6 57.7L314.9 59.3L316.3 60.7L318 62L319.8 63.1L321.7 64.1L323.6 64.9L325.7 65.7L327.9 66.4L330.2 67L332.8 67.6L335.6 68.1L338.7 68.5L342 69L345.7 69.4L349.6 69.7L353.9 69.9L358.3 70L363 70.1L367.8 70.2L372.8 70.3L377.8 70.5L382.9 70.7L388 71L393.4 71.4L399.4 72L405.8 72.6L412.3 73.2L418.8 73.9L425.1 74.6L430.9 75.2L436.1 75.7L440.5 76.2L443.9 76.6L443.9 76.6L447.9 73.4L452.2 70.6L456.8 68.4L461.6 66.7L466.6 65.6L471.6 65.1L476.7 65.1L481.8 65.7L486.8 66.9L491.6 68.6L496.2 70.8L500.5 73.6L504.4 76.8L508 80.5L511.1 84.5L513.7 88.9L513.7 88.9L516.2 89.9L519.3 91.3L522.9 92.8L526.9 94.6L531.4 96.5L536.1 98.5L541 100.6L546 102.8L551 104.9L556 107L561.3 109.2L567.2 111.7L573.6 114.3L580.1 117L586.6 119.6L593 122.2L598.9 124.6L604.2 126.8L608.6 128.6L612 130L612 139.4L608.6 138.6L604.2 137.6L598.9 136.4L593 135L586.6 133.5L580.1 131.9L573.6 130.4L567.2 128.9L561.3 127.4L556 126.2L551 124.9L546 123.7L541 121.6L536.1 119.5L531.4 117.5L526.9 115.6L522.9 113.8L519.3 112.3L516.2 110.9L513.7 109.9L513.7 109.9L511.1 105.5L508 101.5L504.4 97.8L500.5 94.6L496.2 91.8L491.6 89.6L486.8 87.9L481.8 86.7L476.7 86.1L471.6 86.1L466.6 86.6L461.6 87.7L456.8 89.4L452.2 91.6L447.9 94.4L443.9 97.6L443.9 97.6L440.5 97.2L436.1 96.7L430.9 96.2L425.1 95.6L418.8 94.9L412.3 94.2L405.8 93.6L399.4 93L393.4 92.4L388 92L382.9 91.7L377.8 91.5L372.8 91.3L367.8 91.2L363 91.1L358.3 91L353.9 90.9L349.6 90.7L345.7 90.4L342 90L338.7 89.5L335.6 89.1L332.8 88.6L330.2 88L327.9 87.4L325.7 86.7L323.6 85.9L321.7 85.1L319.8 84.1L318 83L316.3 81.7L314.9 80.3L313.6 78.7L312.4 77.1L311.4 75.3L310.4 73.5L309.4 71.8L308.3 70.1L307.2 68.5L306 67L304.7 65.6L303.4 64.2L302.1 62.7L300.7 61.3L299.4 60L298 58.7L296.6 57.6L295.1 56.6L293.6 55.7L292 55L290.4 54.5L288.9 54L287.4 53.7L285.9 53.6L284.2 53.5L282.5 53.6L280.7 53.7L278.7 54L276.5 54.5L274 55L271.3 55.7L268.4 56.5L265.3 57.5L262 58.6L258.6 59.8L255.1 61L251.4 62.4L247.7 63.9L243.9 65.4L240 67L236 68.7L231.7 70.6L227.4 72.6L222.8 74.7L218.3 76.8L213.7 79L209.1 81.1L204.6 83.2L200.2 85.2L196 87L191.8 88.8L187.4 90.6L182.9 92.3L178.5 94.1L174.2 95.8L170.1 97.3L166.3 98.8L162.9 100L160.1 101.1L157.8 102L157.8 102L155.2 97.9L152.1 94.1L148.6 90.6L144.7 87.6L140.6 84.9L136.2 82.7L131.5 81L126.8 79.8L121.9 79.2L117 79L112.1 79.4L107.3 80.3L102.6 81.7L98 83.6L93.7 85.9L89.7 88.8L89.7 88.8L88.7 86.3L87.3 82.9L85.7 79L84.2 74.9L83 71L82.1 67.1L81.4 63L80.8 58.9L80.3 55.5L80 53L80 53L40 55L6 57ZM322.3 222.8Q318.4 222.8 314 222.6Q309.6 222.3 305.6 221.9Q301.5 221.5 298.6 221L306 204.4Q309.3 204.7 312.4 205Q315.5 205.3 318.4 205.4Q321.2 205.5 323.3 205.5Q326.9 205.5 328.8 205.3Q330.7 205.2 331.6 204.6Q332.3 204.2 332.7 203.7Q333.1 203.2 333.5 202.4Q333.8 201.7 334.2 200.8Q334.9 199.2 335 198.4Q335.1 197.6 334.5 197.1Q333.9 196.6 332.4 196.3Q330.9 196 328.3 195.6L318.3 194Q315.6 193.6 314.5 191.9Q313.4 190.2 313.7 187.3Q313.9 184.5 315.3 180.5Q316.5 176.8 318.5 172.3L340 172Q339.6 173 339.5 173.6Q339.4 174.6 340.3 174.9Q341.3 175.3 343.5 175.7L352.5 177.1Q354.8 177.4 356.5 178.1Q358.3 178.8 359.5 180.3Q360.7 181.9 360.7 184.9Q360.8 186.1 360.3 188.1Q359.8 190.1 358.9 192.7Q358 195.4 356.5 198.8Q353.6 205.4 350.5 209.7Q347.4 214.1 344.1 216.7Q340.8 219.3 337.2 220.6Q333.7 222 330 222.4Q326.3 222.8 322.3 222.8ZM200.6 174L222.2 173.7L221 176.4L232.6 176.4L233.9 173.5L255.6 173.2L244.3 198.6L222.9 198.2L224 195.9L212.3 195.9L211.4 198L190 197.7L200.6 174ZM299.3 171L278 170.7L278.8 168.8L263.4 168.8L271.6 150.4L324 150.4L315.8 168.8L300.3 168.8L299.3 171ZM146.2 222.8Q139 222.8 134.5 221.7Q130 220.6 127.8 218.2Q125.5 215.8 125.6 211.5Q125.6 207.7 127.3 202.2L148.8 201.9Q148.8 203 149 203.7Q149.4 204.9 150.8 205.4Q152.2 205.9 154.6 205.9Q155 205.9 155.7 205.8Q156.3 205.8 157.2 205.8L158.6 205.8L160.4 201.7L179.3 201.4L170.7 220.6Q167.1 221.3 162.7 221.7Q158.3 222.2 154 222.5Q149.7 222.8 146.2 222.8ZM142.4 168.7Q145.2 164.2 148.1 160.9Q151.8 156.7 156.2 154.2Q160.6 151.8 166.1 150.7Q171.6 149.6 178.8 149.6Q182.2 149.6 186.1 149.9Q190.1 150.2 193.9 150.8Q197.8 151.4 201 152.1L193.7 168.3Q191.1 167.9 188 167.7Q185 167.4 182.3 167.2Q179.6 167 177.9 167Q173.6 167 170.8 167.2Q167.9 167.4 165.9 168.3Q165.3 168.6 164.7 169.1L142.4 168.7ZM340.2 171.5L318.9 171.2Q322 164.4 325.8 160.2Q329.6 155.9 334.1 153.6Q338.6 151.3 343.4 150.4Q348.3 149.6 353.5 149.6Q357.4 149.6 361.3 149.9Q365.3 150.2 368.7 150.7Q372.1 151.2 374.2 151.8L367 168.1Q364.8 167.8 361.7 167.6Q358.7 167.3 355.5 167.1Q352.2 167 349.3 167Q347.1 167 345.7 167.1Q344.2 167.2 343.3 167.7Q342.3 168.2 341.6 169Q341 169.8 340.5 170.9Q340.3 171.3 340.2 171.5ZM38.7 222L46.9 203.6L68.5 203.2L68.3 203.7L89.4 203.7L81.3 222ZM277 172.9L298.6 172.6L286.7 199.3L265.4 198.9L277 172.9ZM255.1 222L265 199.9L286.6 199.6L276.6 222ZM129.2 196.6Q131 192 133.6 186.2Q136.4 179.9 139 174.8L160.2 174.5Q159.5 175.7 158.9 177Q157.1 180.6 154.6 186.2Q152.3 191.2 150.9 194.7Q150.4 195.9 150.1 197L129.2 196.6ZM243.5 200.3L233.8 222L212.4 222L221.9 200.7L243.5 200.3ZM130 175L120.4 196.5L99.1 196.1L108.4 175.3L130 175ZM179.2 222L188.5 201.2L210.1 200.8L200.7 222ZM181 197.5L162.4 197.2L163.6 194.6L157.5 194.6L164.5 178.9L189.3 178.9L181 197.5ZM235.5 170.1L244.2 150.4L265.7 150.4L256.8 170.4L235.5 170.1ZM59.2 176L80.8 175.7L71.9 195.7L50.6 195.3L59.2 176ZM87.6 222L96.2 202.8L117.8 202.4L109.1 222ZM223.9 169.9L202.5 169.6L211.1 150.4L232.6 150.4L223.9 169.9ZM132.9 168.6L111.5 168.3L119.5 150.4L140.9 150.4L132.9 168.6ZM84.2 167.9L62.9 167.6L70.5 150.4L92 150.4L84.2 167.9Z" fill="currentColor"/><path class="logoOut" d="M404.9 222.8Q396.6 222.8 391.8 221.7Q387 220.5 385.2 218Q383.4 215.6 384 211.3Q384.5 207 387 200.8Q389.5 194.6 393.2 186.2Q397 177.8 400 171.6Q403 165.4 406.3 161.2Q409.5 156.9 413.5 154.4Q417.6 151.9 423.4 150.8Q429.2 149.6 437.5 149.6Q445.9 149.6 450.6 150.8Q455.4 151.9 457.3 154.4Q459.2 156.9 458.5 161.2Q457.9 165.4 455.5 171.6Q453.1 177.8 449.3 186.2Q445.6 194.6 442.5 200.8Q439.4 207 436.2 211.3Q433 215.6 428.9 218Q424.9 220.5 419.1 221.7Q413.3 222.8 404.9 222.8ZM467.8 222.8Q460 222.8 455.5 221.7Q451.1 220.6 449.4 218.3Q447.7 215.9 448.2 212Q448.7 208.1 450.9 202.4Q453.2 196.7 456.6 189.1L473.8 150.4L495.3 150.4L476.3 193.1Q474.4 197.4 473.4 199.8Q472.4 202.2 472.3 203.4Q472.2 204.5 473.1 204.8Q473.9 205.2 475.7 205.2Q477.5 205.2 478.6 204.8Q479.7 204.5 480.7 203.4Q481.7 202.2 482.8 199.8Q484 197.4 485.9 193.1L504.9 150.4L526.4 150.4L509.2 189.1Q505.8 196.7 503 202.4Q500.2 208.1 497.2 212Q494.2 215.9 490.4 218.3Q486.5 220.6 481 221.7Q475.6 222.8 467.8 222.8ZM515.8 222L539.5 168.8L524.1 168.8L532.3 150.4L584.7 150.4L576.5 168.8L561 168.8L537.3 222ZM412.7 205.5Q414.6 205.5 415.9 205.3Q417.3 205 418.4 204.1Q419.5 203.2 420.6 201.1Q421.8 199.1 423.5 195.5Q425.2 191.8 427.7 186.2Q430.2 180.6 431.8 177Q433.3 173.3 433.9 171.3Q434.6 169.3 434.3 168.3Q434 167.4 432.9 167.2Q431.7 167 429.8 167Q427.9 167 426.5 167.2Q425.2 167.4 424.1 168.3Q423.1 169.3 421.9 171.3Q420.6 173.3 419 177Q417.3 180.6 414.8 186.2Q412.3 191.8 410.7 195.5Q409.2 199.1 408.6 201.1Q408 203.2 408.2 204.1Q408.4 205 409.6 205.3Q410.7 205.5 412.7 205.5Z"/></svg></a>
-        <div style="display:flex;gap:8px;align-items:center;min-width:0">
+        <div class="topTools">
           <span id="statusPill" class="statusPill offline"><span class="zhOnly">載入中…</span><span class="enOnly">Loading…</span></span>
           <button class="refresh themeBtn" id="themeBtn" type="button" aria-label="切換深色或淺色介面" data-en-aria-label="Switch between dark and light theme"></button>
           <button class="refresh langBtn" id="langBtn" type="button" aria-label="切換中文或英文介面" data-en-aria-label="Switch between Chinese and English"></button>
         </div>
+        <nav class="tabs" id="tabs">
+          <a href="#overview" data-tab="overview"><span class="zhOnly">賽況總覽</span><span class="enOnly">Overview</span></a>
+          <a href="#schedule" data-tab="schedule"><span class="zhOnly">賽程（台灣時間）</span><span class="enOnly">Schedule</span></a>
+          <a href="#standings" data-tab="standings"><span class="zhOnly">積分榜</span><span class="enOnly">Standings</span></a>
+          <a href="#live" data-tab="live"><span class="zhOnly">賽事回顧</span><span class="enOnly">Race Replay</span></a>
+          <a href="#teams" data-tab="teams"><span class="zhOnly">車隊與車手</span><span class="enOnly">Teams &amp; Drivers</span></a>
+          <a href="#history" data-tab="history"><span class="zhOnly">歷年大事紀</span><span class="enOnly">History</span></a>
+          <a href="#beginner" data-tab="beginner"><span class="zhOnly">新手入門</span><span class="enOnly">Beginner Guide</span></a>
+          <a href="#rules" data-tab="rules"><span class="zhOnly">規則詳解</span><span class="enOnly">Rules</span></a>
+          <a href="#glossary" data-tab="glossary"><span class="zhOnly">術語表</span><span class="enOnly">Glossary</span></a>
+        </nav>
       </div>
-      <nav class="tabs" id="tabs">
-        <a href="#overview" data-tab="overview"><span class="zhOnly">賽況總覽</span><span class="enOnly">Overview</span></a>
-        <a href="#schedule" data-tab="schedule"><span class="zhOnly">賽程（台灣時間）</span><span class="enOnly">Schedule</span></a>
-        <a href="#standings" data-tab="standings"><span class="zhOnly">積分榜</span><span class="enOnly">Standings</span></a>
-        <a href="#live" data-tab="live"><span class="zhOnly">賽事回顧</span><span class="enOnly">Race Replay</span></a>
-        <a href="#teams" data-tab="teams"><span class="zhOnly">車隊與車手</span><span class="enOnly">Teams &amp; Drivers</span></a>
-        <a href="#history" data-tab="history"><span class="zhOnly">歷年大事紀</span><span class="enOnly">History</span></a>
-        <a href="#beginner" data-tab="beginner"><span class="zhOnly">新手入門</span><span class="enOnly">Beginner Guide</span></a>
-        <a href="#rules" data-tab="rules"><span class="zhOnly">規則詳解</span><span class="enOnly">Rules</span></a>
-        <a href="#glossary" data-tab="glossary"><span class="zhOnly">術語表</span><span class="enOnly">Glossary</span></a>
-      </nav>
     </div>
   </header>
 
@@ -4227,12 +4237,18 @@
     const tabIds = ['overview', 'schedule', 'standings', 'live', 'teams', 'history', 'beginner', 'rules', 'glossary'];
     // 積分榜分頁內的錨點：開啟積分榜後捲到對應的積分表
     const standingsAnchors = { 'standings-drivers': 'driverStandingsCard', 'standings-teams': 'teamStandingsCard' };
+    // 分頁列放不下時，把目前的分頁捲到看得見的位置
+    function revealActiveTab() {
+      const tabsNav = $('#tabs'), activeTab = tabsNav.querySelector('a.active');
+      tabsNav.scrollLeft += activeTab.getBoundingClientRect().left - tabsNav.getBoundingClientRect().left - (tabsNav.clientWidth - activeTab.offsetWidth) / 2;
+    }
     function showTab() {
       const hash = location.hash.slice(1);
       const anchor = standingsAnchors[hash];
       const id = anchor ? 'standings' : tabIds.includes(hash) ? hash : 'overview';
       document.querySelectorAll('section.page').forEach((s) => s.classList.toggle('active', s.id === 'page-' + id));
       document.querySelectorAll('nav.tabs a').forEach((a) => a.classList.toggle('active', a.dataset.tab === id));
+      revealActiveTab();
       window.scrollTo(0, 0);
       if (id === 'standings') renderChart();
       if (anchor) document.getElementById(anchor).scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -4331,7 +4347,7 @@
       renderTel(true); drawCmp();
       if (live.session && !relay.on) { deep.drvSig = ''; benchInit(); renderDeep(true); if (live.map) drawLive(true); }
     }
-    $('#langBtn').addEventListener('click', () => setLang(lang === 'en' ? 'zh' : 'en'));
+    $('#langBtn').addEventListener('click', () => { setLang(lang === 'en' ? 'zh' : 'en'); revealActiveTab(); });
 
     /* ================= 深色／淺色切換 ================= */
     function syncThemeBtn() {
