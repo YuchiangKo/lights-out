@@ -995,7 +995,7 @@
       <div class="card calCard" id="calendar2027">
         <h2 style="margin-top:0"><span class="zhOnly">📅 把 2027 賽季加進行事曆</span><span class="enOnly">📅 Add the 2027 season to your calendar</span></h2>
         <p class="teamDesc"><span class="zhOnly">24 站共 120 節比賽（練習賽、排位賽、衝刺賽、正賽），事件名稱如「巴西大獎賽 正賽」，附賽道地點與當地時間，開賽前 5 分鐘提醒。行事曆會自動依你所在的時區顯示。</span><span class="enOnly">120 sessions across 24 rounds (practice, qualifying, sprints and races), with circuit locations, local times and a reminder 5 minutes before each start. Your calendar shows them in your own time zone. Event names are in Chinese.</span></p>
-        <p class="callout" style="margin:0 0 14px"><span class="zhOnly">官方尚未公布 2027 年各節時間，目前是<b>暫定時間</b>（參考 2026 年同賽道時刻推估）。官方公布後會更新，用「訂閱」加入的行事曆會自動改成正確時間。</span><span class="enOnly">Official 2027 session times have not been announced yet, so these are <b>provisional times</b> based on each circuit’s 2026 schedule. They will be updated once confirmed, and subscribed calendars will update automatically.</span></p>
+        <p class="callout" style="margin:0 0 14px"><span class="zhOnly">正賽、排位賽與衝刺賽已採用官方公布時間；練習賽與衝刺排位賽官方尚未公布，目前是依固定週末時程推算的<b>暫定時間</b>。官方公布後會更新，用「訂閱」加入的行事曆會自動改成正確時間。</span><span class="enOnly">Race, qualifying and sprint times follow the official 2027 schedule. Practice and sprint qualifying times have not been announced yet, so those are <b>provisional times</b> worked out from the usual weekend format. They will be updated once confirmed, and subscribed calendars will update automatically.</span></p>
         <div class="calBtns">
           <a class="calBtn primary" href="webcal://yuchiangko.github.io/lights-out/calendar/f1-2027.ics"><span class="zhOnly">iPhone／Mac 訂閱</span><span class="enOnly">Subscribe (iPhone/Mac)</span></a>
           <a class="calBtn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fyuchiangko.github.io%2Flights-out%2Fcalendar%2Ff1-2027.ics" target="_blank" rel="noopener"><span class="zhOnly">Google 日曆訂閱（Android）</span><span class="enOnly">Subscribe (Google Calendar/Android)</span></a>
@@ -1561,6 +1561,46 @@
     // 近三個月重點消息（人工整理，附原文連結）：[日期, 分類, 標題, 內容, 網址, 來源]
     const newsItems = [
       {
+            "date": "2026-12-12",
+            "tag": "場外",
+            "title": "Tsunoda 荷蘭站外側超越 Gasly，獲選 FIA 年度最佳動作",
+            "body": "FIA 頒獎典禮上，F1「年度最佳動作」（Action of the Year）頒給 Tsunoda 在荷蘭站的超車：第 29 圈他在 Zandvoort 第 4 彎從外側繞過 Gasly 的 Alpine，再於第 5 彎切回內線，升到第 12 名。當時他是臨時替補 Lawson 上陣 Racing Bulls。這個獎項由 FIA 先選出入圍名單，再交給車迷投票決定。",
+            "url": "https://racingnews365.com/yuki-tsunoda-picks-up-honourable-f1-award-at-fia-prize-giving-ceremony",
+            "source": "RacingNews365"
+      },
+      {
+            "date": "2026-12-12",
+            "tag": "冠軍",
+            "title": "FIA 上海頒獎典禮：Antonelli 正式捧起車手冠軍獎盃",
+            "body": "FIA 年度頒獎典禮週六在上海舉行，20 歲的 Antonelli 從 FIA 主席 Ben Sulayem 手中接下車手冠軍獎盃，Mercedes 也領取隊史第九座車隊冠軍獎盃。Antonelli 本季拿下 10 勝，在墨西哥站提前四站封王，最終領先隊友 Russell 148 分。冠軍獎盃通常在賽季結束後才頒發，因為各隊在賽後仍可申請重審；墨西哥站封王時用的是複製品，正本這次才空運到上海。",
+            "url": "https://crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
+            "source": "Crash.net"
+      },
+      {
+            "date": "2026-12-12",
+            "tag": "判罰",
+            "title": "幹事駁回 McLaren 重審申請，Norris 罰時維持、車隊榜第四確定",
+            "body": "阿布達比站幹事 12 月 11 日以視訊召開聽證，隔天公布結果：McLaren 提出的 Norris 車載 360 度攝影機畫面雖屬新的、相關的證據，但車隊在原判決前就能取得，且不夠「重大」，因此未達重審門檻。重審需同時符合新、相關、先前無法取得、重大四項條件。Norris 的 5 秒罰時維持，McLaren 以 1 分之差落後 Red Bull，2026 年車隊榜確定排第四。",
+            "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+            "source": "Formula1.com"
+      },
+      {
+            "date": "2026-12-10",
+            "tag": "規則",
+            "title": "FIA 世界賽車理事會拍板：F1 在 2030 年回歸 V8 引擎",
+            "body": "FIA 世界賽車理事會（WMSC）12 月 10 日在上海通過 2030 年動力單元框架：2.1 公升渦輪增壓 V8、使用先進永續燃料，最低重量 150 公斤，電力輸出約 100 kW，另有可再多 100 kW 的超車模式（Overtake Mode），目標是降低成本、吸引新引擎廠加入。這套框架先前已獲 F1 委員會與各引擎廠一致支持；詳細引擎規則預計 2027 年 6 月送理事會，配套的底盤規則 2027 年底前定案。會中也通過 2027 年規則修訂，並從 2028 年起允許空力模擬使用 GPU 運算。",
+            "url": "https://www.fia.com/news/rally-super-licences-and-new-era-v8s-formula-1-confirmed-final-fia-world-motor-sport-council",
+            "source": "FIA"
+      },
+      {
+            "date": "2026-12-10",
+            "tag": "車隊",
+            "title": "Aston Martin 宣布 Wheatley 出任 2027 年領隊，Newey 專心造車",
+            "body": "前 Audi 領隊 Jonathan Wheatley 將從 2027 年 1 月 1 日起擔任 Aston Martin 領隊，直接向 Adrian Newey 報告，負責賽道現場與車隊日常運作，讓原本身兼領隊的 Newey 能專注在 2027 年新車設計。兩人過去在 Red Bull 共事 20 年；Wheatley 今年 3 月才突然離開 Audi 領隊職位，任期不到一年。車隊老闆 Lawrence Stroll 說，這項任命是邁向「冠軍車隊」目標的重要一步。",
+            "url": "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027",
+            "source": "Crash.net"
+      },
+      {
             "date": "2026-12-10",
             "tag": "場外",
             "title": "2027 賽季發表會：米蘭 F1 The Show 12/10 開賣",
@@ -1871,14 +1911,6 @@
             "body": "在過去始終拿不下的濱海灣街道賽，Verstappen 以第 250 場分站賽完成首勝，Leclerc 第二、Antonelli 第三。",
             "url": "https://www.espn.com/f1/race/_/id/600057445",
             "source": "ESPN"
-      },
-      {
-            "date": "2026-09-13",
-            "tag": "賽果",
-            "title": "Antonelli 贏得首屆 Madrid 站，VSC 進站成關鍵",
-            "body": "全新 Madring 賽道首次舉辦 F1，Antonelli 把握虛擬安全車時機進站反超，Verstappen 第二、Norris 第三。",
-            "url": "https://www.formulaonehistory.com/2026-spanish-grand-prix/",
-            "source": "Formula One History"
       }
     ];
 
