@@ -4681,7 +4681,7 @@ function words(){
     :(ok?L(`Overcut 成功：趁對手新胎還快不起來，多跑 ${n} 圈，紅車領先 ${by} 秒。`,`The overcut works: ${lp} longer while the rival’s new tyres were slow puts red ${by} s ahead.`):w&&!S.trB?L(`Overcut 失敗：趁新胎沒熱賺到的時間不夠多，紅車落後 ${by} 秒。`,`The overcut fails: red did not gain enough while blue’s tyres were cold and is ${by} s behind.`):L(`Overcut 失敗：對手的新胎比較快，越晚進站虧越多，紅車落後 ${by} 秒。`,`The overcut fails: the rival’s new tyres are faster, so waiting costs time. Red is ${by} s behind.`));return s}
 function build(){
   const c=S.case&&cases[S.case],T=tracks[S.track];R=c?runCase(c):runModel(S);say=c?L(c.say,c.sayEn):words();names=c?[c.a,c.b]:[L('紅車','Red'),L('藍車','Blue')];cam=null;seen=-1;fit();
-  press('topic',S.topic);press('track',S.track);press('cam',S.view);press('cases',S.case);press('mode2',c?'real':'own');$('own').hidden=!!c;$('real').hidden=!c;
+  press('topic',S.topic);press('track',S.track);press('cam',S.view);press('cases',S.case);press('mode2',c?'real':'own');$('own').hidden=!!c;$('oName').parentElement.hidden=!c;$('real').hidden=!c;
   for(const k of['A','B']){$('pit'+k).innerHTML=[1,2,3,4,5].map(n=>`<button data-v="${n}">${T.lap0+n}</button>`).join('');press('pit'+k,c?'':S['pit'+k]);press('c'+k,c?'':S['c'+k]);$('stop'+k).value=S['stop'+k];$(`stop${k}O`).textContent=sec(S['stop'+k]);$('tr'+k).checked=S['tr'+k]}
   $('gap').value=S.gap;$('gapO').textContent=sec(S.gap);
   $('intro').textContent=S.topic==='under'?L('Undercut：比對手早進站，趁他還在跑舊胎，用新胎把時間追回來。','Undercut: pit before your rival and use fresh tyres to gain time while they are still on old ones.'):L('Overcut：比對手晚進站，趁他的新胎還快不起來，在場上多賺時間。','Overcut: pit after your rival and gain time on track before their new tyres are up to speed.');
@@ -4713,7 +4713,7 @@ function buildLane(){const N=160,p=geo[S.track].pts,gapPx=slim()?9.5:W<600?15:19
 const onLane=u=>{const f=u*(lane.length-1),i=Math.min(lane.length-2,Math.floor(f)),z=f-i,a=lane[i],b=lane[i+1];return[a[0]+(b[0]-a[0])*z,a[1]+(b[1]-a[1])*z,Math.atan2(b[1]-a[1],b[0]-a[0])]};
 const at=(c,i)=>c.log.u[i]>=0?onLane(c.log.u[i]):on(c.log.pos[i]);
 function trace(p,close){g.beginPath();for(let i=0;i<p.length;i+=2){const q=rot(p[i],p[i+1]);i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1])}if(close)g.closePath()}
-function dot(x,y,r,col,ring){g.beginPath();g.arc(x,y,r+3,0,7);g.fillStyle=ring||'#fff';g.fill();g.beginPath();g.arc(x,y,r,0,7);g.fillStyle=col;g.fill()}
+function dot(x,y,r,col){g.beginPath();g.arc(x,y,r,0,7);g.fillStyle=col;g.fill()}
 function pill(x,y,text,col,up,side){g.font='700 14px "Titillium Web","Noto Sans TC",sans-serif';const w=g.measureText(text).width+16,yy=cl(side?y+side[1]*26-11.5:up?y-40:y+18,44,H-26),xx=cl(side?x+side[0]*(w/2+20)-w/2:x-w/2,6,W-w-6);g.fillStyle=col;g.beginPath();g.roundRect(xx,yy,w,23,6);g.fill();g.fillStyle='#fff';g.textBaseline='middle';g.fillText(text,xx+8,yy+12.5)}
 function draw(){
   if(!R||!shown())return;if(!lane.length)fit();const i=cl(Math.round(S.t/dt),0,R.n-1),A=R.A,B=R.B,G=geo[S.track],pa=at(A,i),pb=at(B,i);
@@ -4731,14 +4731,15 @@ function draw(){
   g.fillStyle=C.arrow;for(let n=0;n<8;n++){const q=on(n/8+.045),r=rot(q[0],q[1]);g.save();g.translate(r[0],r[1]);g.rotate(q[2]+V.a);const z=wd*.26;g.beginPath();g.moveTo(z,0);g.lineTo(-z*.7,-z*.8);g.lineTo(-z*.7,z*.8);g.fill();g.restore()}
   g.restore();
   const scr=(p,off)=>{const q=rot(p[0],p[1]),x=W/2+(q[0]-cx)*k,y=H/2+oy+(q[1]-cy)*k,a=p[2]+V.a;return[x-Math.sin(a)*off,y+Math.cos(a)*off,a]};
-  const r=zoom?13:slim()?6.5:W<600?7.5:9,off=zoom?8:3;
+  const r=zoom?15:slim()?8:W<600?9.5:11,off=zoom?8:3;
   // 維修通道與換胎區標示
   const bx=scr(onLane(G.box),0),mate=scr(on(G.pos0||0),0),dx=bx[0]-mate[0],dy=bx[1]-mate[1],dl=Math.hypot(dx,dy)||1,ux=dx/dl,uy=dy/dl;
   g.fillStyle='#15151e';g.beginPath();g.arc(bx[0],bx[1],zoom?8:5,0,7);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(bx[0],bx[1],zoom?4:2.3,0,7);g.fill();
   if(!S.case)for(const[c,t]of[[A,S.trA],[B,S.trB]]){if(!t||c.ev.out==null)continue;const e=Math.round(c.ev.out/dt),lt=tracks[S.track].base;if(i<e-200||i>e+lt*1.9/dt)continue;for(let m=1;m<4;m++){const q=scr(on((i<e?c.log.pos[Math.min(e+1,R.n-1)]-(e-i)*dt/lt:c.log.pos[i])+m*(zoom?1.15:1.3)/lt),0);dot(q[0],q[1],r*.75,C.grey)}}
   const ia=A.log.u[i]>=0,ib=B.log.u[i]>=0,qa=scr(pa,ia?0:-off),qb=scr(pb,ib?0:off);dot(qb[0],qb[1],r,blue);dot(qa[0],qa[1],r,red);
   const pt=(c,q)=>{const u=c.log.u[i];if(u<0)return'';if(Math.abs(u-G.box)<1e-6){let b=i;while(b>0&&c.log.u[b-1]===u)b--;return L(` 換胎 ${f1((i-b)*dt)} 秒`,` tyres ${f1((i-b)*dt)} s`)}return u<G.box?L(' 進站',' in'):L(' 出站',' out')};
-  if(S.name){const up=qa[1]<=qb[1];pill(qb[0],qb[1],names[1]+pt(B),'#1f6fd6',!up,ib&&[ux,uy]);pill(qa[0],qa[1],names[0]+pt(A),'#d90b00',up,ia&&[ux,uy])}
+  // 模擬靠顏色分辨就好；真實比賽才標車手姓名
+  if(S.name&&S.case){const up=qa[1]<=qb[1];pill(qb[0],qb[1],names[1]+pt(B),'#1f6fd6',!up,ib&&[ux,uy]);pill(qa[0],qa[1],names[0]+pt(A),'#d90b00',up,ia&&[ux,uy])}
   // 字幕
   let st=0;while(st<5&&S.t>=R.steps[st+1]-.05)st++;const c=S.case&&cases[S.case];if(st!==seen){seen=st;$('say').textContent=say[st]}$('say').hidden=!S.cap;
   // 右側數字
