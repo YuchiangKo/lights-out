@@ -846,8 +846,9 @@
     .st-p{margin:0 0 8px;color:var(--ink-soft)}#st-why+.st-p{margin-top:14px}
     #page-strategy :focus-visible{outline:3px solid var(--stBlue);outline-offset:2px}
     /* 中等寬度：維持地圖與設定並排，設定區改緊湊 */
+    @media(max-width:1340px){#page-strategy .st-panel{padding:16px}.st-two{gap:13px}#page-strategy .st-two .toggle{padding:2px}#page-strategy .st-two .toggle button{padding-inline:1px;font-size:.88rem}#page-strategy .st-two .st-tyre button{flex-direction:column;gap:2px;padding-block:5px;font-size:.8rem}.st-two .st-sw{font-size:.88rem;gap:7px}}
     @media(max-width:1000px){.st-lab{grid-template-columns:minmax(0,1.1fr) minmax(300px,1fr);gap:14px}.st-low{grid-template-columns:minmax(0,1fr)}
-    #page-strategy .st-panel{padding:14px}.st-two{gap:13px}#page-strategy .st-two .toggle{padding:2px}#page-strategy .st-two .toggle button{padding-inline:1px;font-size:.88rem}#page-strategy .st-two .st-tyre button{flex-direction:column;gap:2px;padding-block:5px;font-size:.8rem}.st-two .st-sw{font-size:.88rem;gap:7px}
+
     @media(min-width:720px){.st-mode{display:none}#page-strategy .st-play button,#page-strategy .st-play select{padding-inline:8px!important}#page-strategy .st-play button.primary{min-width:84px}}
     #page-strategy .st-play{gap:7px}.st-play #st-prev span,.st-play #st-next span{display:none!important}.st-wide{display:none}.st-play select,.st-play button{padding-inline:12px!important}.st-bar{flex-basis:100%}.st-stage{height:clamp(280px,calc(100vh - 530px),460px)}}
     /* 窄畫面：地圖和播放列固定在上方，捲動設定時一直看得到 */
@@ -860,6 +861,8 @@
 
     .st-w{grid-template-columns:4.7em repeat(3,minmax(0,1fr));gap:9px;font-size:.92rem}}
     @media(prefers-reduced-motion:reduce){.st-sw input::after{transition:none}}
+
+    .st-two>div,.st-two>div>*,.st-two .toggle,.st-two .toggle button{min-width:0}
   </style>
 </head>
 <body>
