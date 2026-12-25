@@ -863,6 +863,20 @@
     @media(prefers-reduced-motion:reduce){.st-sw input::after{transition:none}}
 
     .st-two>div,.st-two>div>*,.st-two .toggle,.st-two .toggle button{min-width:0}
+    .st-lb{font-size:.95rem;font-weight:600;line-height:1.5;margin-bottom:6px}
+    #st-adv>*+*{margin-top:14px}#page-strategy #st-adv .st-rule{margin-top:7px}
+    .st-chips{display:flex;flex-wrap:wrap;gap:7px}#page-strategy #st-adv .st-chips{margin-top:0}
+    .st-chips button{font:600 .88rem/1.35 var(--sans);background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer}
+    .st-chips button:hover{border-color:var(--accent)}.st-chips button.on{border-color:var(--accent);background:var(--accent-soft)}
+    .st-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}
+    #page-strategy #st-vsc{padding:2px}#page-strategy #st-vsc button{min-height:38px;font-weight:700;font-size:.92rem;padding-inline:1px}#page-strategy #st-vsc button.on{box-shadow:inset 0 -3px 0 var(--sec3),var(--shadow)}
+    .st-on{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-left:6px;vertical-align:.15em}
+    #page-strategy .st-reset{padding:7px 14px;font-size:.88rem}
+    .st-vscTag{position:absolute;left:50%;top:10px;transform:translateX(-50%);background:var(--sec3);color:#15151e;font:italic 900 1rem/1 var(--display);padding:7px 13px;border-radius:5px}
+    #page-strategy .st-f output{white-space:nowrap}@media(max-width:1000px){.st-vscTag{left:12px;transform:none}}@media(min-width:1001px) and (max-width:1200px){.st-vscTag{left:46%}}
+    .st-k{display:grid;grid-template-columns:minmax(0,1fr) 5.4em 4.6em;gap:10px;align-items:center;padding:5px 0;font-size:.95rem;line-height:1.4}
+    .st-k .bar{height:9px;position:relative;background:linear-gradient(var(--line),var(--line)) 50%/1px 100% no-repeat}.st-k .bar i{position:absolute;top:0;bottom:0;border-radius:2px}
+    .st-k b{font-family:var(--display);text-align:right;font-variant-numeric:tabular-nums}.st-k.sum{border-top:1px solid var(--line);margin-top:4px;padding-top:8px;font-weight:700}
     #page-strategy .st-two .toggle button:disabled{opacity:.28;cursor:not-allowed}#page-strategy .st-rule{margin:12px 0 0;line-height:1.5}
   </style>
 </head>
@@ -1206,19 +1220,24 @@
     <p class="lead" id="st-intro"></p>
     <div class="liveBar"><div class="toggle st-t" id="st-topic" role="group" aria-label="主題" data-en-aria-label="Topic"><button data-v="under">Undercut</button><button data-v="over">Overcut</button></div><div class="toggle st-t" id="st-track" role="group" aria-label="賽道" data-en-aria-label="Track"></div></div>
     <div class="st-lab">
-    <div class="st-view" id="st-view"><div class="card st-map"><div class="st-stage" id="st-stage"><canvas id="st-map" role="img" aria-label="賽道俯視動畫" data-en-aria-label="Track animation from above"></canvas><span class="st-mode" id="st-mode"></span><span class="st-gap" id="st-lead"></span></div><p class="st-say" id="st-say"></p></div>
+    <div class="st-view" id="st-view"><div class="card st-map"><div class="st-stage" id="st-stage"><canvas id="st-map" role="img" aria-label="賽道俯視動畫" data-en-aria-label="Track animation from above"></canvas><span class="st-mode" id="st-mode"></span><span class="st-vscTag" id="st-vscTag" hidden>VSC</span><span class="st-gap" id="st-lead"></span></div><p class="st-say" id="st-say"></p></div>
     <div class="liveBar st-play"><button class="primary" id="st-go">▶ 播放</button><button id="st-prev" aria-label="上一步" data-en-aria-label="Previous step">‹<span class="zhOnly"> 上一步</span><span class="enOnly"> Back</span></button><button id="st-next" aria-label="下一步" data-en-aria-label="Next step"><span class="zhOnly">下一步 </span><span class="enOnly">Next </span>›</button><button id="st-again" class="st-wide"><span class="zhOnly">重播</span><span class="enOnly">Restart</span></button><button id="st-end"><span class="zhOnly">看結果</span><span class="enOnly">Result</span></button><select id="st-speed" aria-label="播放速度" data-en-aria-label="Playback speed"><option value="0.5" data-en="0.5×">0.5 倍速</option><option value="1" selected data-en="1×">1 倍速</option><option value="2" data-en="2×">2 倍速</option></select><div class="st-bar"><div id="st-marks"></div><input id="st-seek" type="range" min="0" max="1000" value="0" aria-label="播放進度" data-en-aria-label="Playback position"></div></div></div>
-    <div class="card st-panel"><div class="toggle st-t st-full" id="st-mode2" role="group" aria-label="模式" data-en-aria-label="Mode"><button data-v="own"><span class="zhOnly">自己調策略</span><span class="enOnly">Set your own</span></button><button data-v="real"><span class="zhOnly">真實比賽</span><span class="enOnly">Real races</span></button></div>
+    <div class="card st-panel"><div class="toggle st-t st-full" id="st-mode2" role="group" aria-label="模式" data-en-aria-label="Mode"><button data-v="own"><span class="zhOnly">基本設定</span><span class="enOnly">Basic</span></button><button data-v="adv"><span class="zhOnly">進階設定</span><span class="enOnly">Advanced</span><i class="st-on" id="st-advOn" hidden></i></button><button data-v="real"><span class="zhOnly">真實比賽</span><span class="enOnly">Real races</span></button></div>
     <div id="st-own"><div class="st-f"><label for="st-gap"><span class="zhOnly">紅車一開始落後</span><span class="enOnly">Red starts behind by</span><output id="st-gapO"></output></label><input type="range" id="st-gap" min="0.6" max="5" step="0.1"></div><div class="st-two"><div id="st-pa" class="st-red"></div><div id="st-pb" class="st-blue"></div></div><p class="muted st-rule" id="st-rule"></p></div>
-    <div id="st-real" hidden><p class="muted"><span class="zhOnly">用當時的實際圈速播放，不是模擬。</span><span class="enOnly">Played from the actual lap times, not simulated.</span></p><div id="st-cases"></div><p class="muted"><span class="zhOnly">Overcut 成功的經典例子是 2021 年摩納哥，Pérez 和 Vettel 都靠晚進站超過前車。那年沒有同樣格式的圈速資料，所以沒辦法重播。</span><span class="enOnly">A classic overcut is Monaco 2021, where Pérez and Vettel both gained places by stopping later. There is no lap data in the same format for that year, so it cannot be replayed here.</span></p></div></div>
+    <div id="st-adv" hidden><div class="l st-lb"><span class="zhOnly">試試這些情況</span><span class="enOnly">Try a scenario</span></div><div class="st-chips" id="st-scn"></div>
+<div class="st-grid2"><div class="st-f"><label for="st-wear"><span class="zhOnly">輪胎磨損</span><span class="enOnly">Tyre wear</span><output id="st-wearO"></output></label><input type="range" id="st-wear" min="0.4" max="2" step="0.1"></div><div class="st-f"><label for="st-warm"><span class="zhOnly">新胎首圈慢</span><span class="enOnly">Cold-tyre loss</span><output id="st-warmO"></output></label><input type="range" id="st-warm" min="0" max="3" step="0.1"></div></div>
+<div class="st-f"><label for="st-pace"><span class="zhOnly">紅車本身的速度</span><span class="enOnly">Red car’s own pace</span><output id="st-paceO"></output></label><input type="range" id="st-pace" min="-1" max="1" step="0.1"></div>
+<div class="st-f"><div class="l"><span><span class="zhOnly">虛擬安全車（VSC）第幾圈出動</span><span class="enOnly">Virtual safety car (VSC) on lap</span></span></div><div class="toggle st-t st-full" id="st-vsc" role="group" aria-label="虛擬安全車第幾圈出動" data-en-aria-label="Virtual safety car lap"></div><p class="muted st-rule"><span class="zhOnly">出動時兩車都要減速，這時進站大約只損失一半的時間。</span><span class="enOnly">Both cars must slow down, so pitting then costs only about half the time.</span></p></div>
+<button class="refresh st-reset" id="st-reset"><span class="zhOnly">進階設定恢復預設</span><span class="enOnly">Reset advanced settings</span></button></div>
+<div id="st-real" hidden><p class="muted"><span class="zhOnly">用當時的實際圈速播放，不是模擬。</span><span class="enOnly">Played from the actual lap times, not simulated.</span></p><div id="st-cases"></div><p class="muted"><span class="zhOnly">Overcut 成功的經典例子是 2021 年摩納哥，Pérez 和 Vettel 都靠晚進站超過前車。那年沒有同樣格式的圈速資料，所以沒辦法重播。</span><span class="enOnly">A classic overcut is Monaco 2021, where Pérez and Vettel both gained places by stopping later. There is no lap data in the same format for that year, so it cannot be replayed here.</span></p></div></div>
     </div>
     <div class="st-low"><div class="card"><div class="cardHead"><h3><span class="zhOnly">兩車差距</span><span class="enOnly">Gap between the cars</span></h3><span class="muted"><span class="zhOnly">場上實際相差幾秒，會跟著進站拉開或縮小</span><span class="enOnly">Actual gap on track; it opens and closes as each car pits</span></span></div><div class="st-chart" id="st-chartBox"><canvas id="st-chart" role="img" aria-label="兩車差距曲線" data-en-aria-label="Gap chart"></canvas></div></div>
-    <div class="card"><h3><span class="zhOnly">兩車狀態</span><span class="enOnly">Car status</span></h3><div id="st-cars"></div><h3 class="st-h"><span class="zhOnly">畫面顯示</span><span class="enOnly">Display</span></h3><div class="st-opts"><label class="st-sw"><input type="checkbox" id="st-oCap" checked><span class="zhOnly">字幕</span><span class="enOnly">Captions</span></label><label class="st-sw"><input type="checkbox" id="st-oName" checked><span class="zhOnly">車手名牌</span><span class="enOnly">Car labels</span></label><label class="st-sw"><input type="checkbox" id="st-oNum" checked><span class="zhOnly">差距和圈速</span><span class="enOnly">Gaps and lap times</span></label><label class="st-sw"><input type="checkbox" id="st-oSlow" checked><span class="zhOnly">關鍵時刻慢動作</span><span class="enOnly">Slow down key moments</span></label></div><div class="toggle sm st-t st-full" id="st-cam" role="group" aria-label="視角" data-en-aria-label="View"><button data-v="map"><span class="zhOnly">全賽道</span><span class="enOnly">Whole track</span></button><button data-v="a"><span class="zhOnly">跟紅車</span><span class="enOnly">Follow red</span></button><button data-v="b"><span class="zhOnly">跟藍車</span><span class="enOnly">Follow blue</span></button></div></div></div>
+    <div class="card"><h3><span class="zhOnly">兩車狀態</span><span class="enOnly">Car status</span></h3><div id="st-cars"></div><div id="st-keyBox"><h3 class="st-h"><span class="zhOnly">勝負關鍵</span><span class="enOnly">What decided it</span></h3><div id="st-key"></div></div><h3 class="st-h"><span class="zhOnly">畫面顯示</span><span class="enOnly">Display</span></h3><div class="st-opts"><label class="st-sw"><input type="checkbox" id="st-oCap" checked><span class="zhOnly">字幕</span><span class="enOnly">Captions</span></label><label class="st-sw"><input type="checkbox" id="st-oName" checked><span class="zhOnly">車手名牌</span><span class="enOnly">Car labels</span></label><label class="st-sw"><input type="checkbox" id="st-oNum" checked><span class="zhOnly">差距和圈速</span><span class="enOnly">Gaps and lap times</span></label><label class="st-sw"><input type="checkbox" id="st-oSlow" checked><span class="zhOnly">關鍵時刻慢動作</span><span class="enOnly">Slow down key moments</span></label></div><div class="toggle sm st-t st-full" id="st-cam" role="group" aria-label="視角" data-en-aria-label="View"><button data-v="map"><span class="zhOnly">全賽道</span><span class="enOnly">Whole track</span></button><button data-v="a"><span class="zhOnly">跟紅車</span><span class="enOnly">Follow red</span></button><button data-v="b"><span class="zhOnly">跟藍車</span><span class="enOnly">Follow blue</span></button></div></div></div>
     <h2><span class="zhOnly">為什麼換賽道，結果就不一樣</span><span class="enOnly">Why the track changes the result</span></h2>
     <div class="card"><div id="st-why"></div><p class="st-p"><span class="zhOnly">舊胎慢很多、新胎馬上能用的賽道，早進站比較有利，例如巴塞隆納。舊胎還撐得住、新胎又熱得慢的賽道，晚進站才有機會，例如摩納哥。</span><span class="enOnly">Where old tyres are much slower and new ones work right away, stopping early pays off, as in Barcelona. Where old tyres hold up and new ones warm up slowly, stopping later has a chance, as in Monaco.</span></p></div>
     <h2><span class="zhOnly">這些數字怎麼來的</span><span class="enOnly">Where the numbers come from</span></h2>
     <div class="grid cols2"><div class="card"><h3><span class="zhOnly">依資料</span><span class="enOnly">From data</span></h3><p class="st-p"><span class="zhOnly">進站損失的時間和新舊胎速度差，都從 2026 年正賽的公開圈速估算。真實比賽的差距和圈速是當時的計時資料。</span><span class="enOnly">Pit loss and the pace difference between old and new tyres are estimated from public 2026 race lap times. Gaps and lap times in the real races are the actual timing data.</span></p><p class="muted"><span class="zhOnly">來源：</span><span class="enOnly">Sources: </span><a href="https://openf1.org" target="_blank" rel="noopener">OpenF1</a>、<a href="https://www.motorsportmagazine.com/articles/single-seaters/f1/mark-hughes-how-verstappen-won-in-abu-dhabi-with-an-f1-car-that-was-falling-apart/" target="_blank" rel="noopener">Motor Sport</a>、<a href="https://www.planetf1.com/f1-data/lewis-hamilton-vsc-data-barcelona-gp-win" target="_blank" rel="noopener">PlanetF1</a>、<a href="https://www.formula1.com/en/latest/article/undercut-vs-overcut-why-tyre-strategy-was-so-finely-poised-in-monaco-and-why.1YYMDkEBnFols8bDWtSXiz" target="_blank" rel="noopener">Formula1.com</a><span class="zhOnly">。賽道線路：f1-circuits（MIT）；維修區：© OpenStreetMap 貢獻者（ODbL）。</span><span class="enOnly">. Track layouts: f1-circuits (MIT). Pit lanes: © OpenStreetMap contributors (ODbL).</span></p></div>
-    <div class="card"><h3><span class="zhOnly">簡化的地方</span><span class="enOnly">Simplified</span></h3><p class="st-p"><span class="zhOnly">模擬假設兩台車一樣快，也不計算場上直接超車。輪胎每圈變慢多少、軟硬胎的差別、被慢車卡住損失的時間，以及前方沒車時能多快，都是教學用的估計值。維修通道實際緊貼賽道，圖上刻意拉開，方便看出誰在進站。</span><span class="enOnly">The simulation assumes two equally fast cars and no passing on track. Tyre wear per lap, the difference between compounds, time lost in traffic and the pace in clear air are teaching estimates. The real pit lane runs right beside the track; it is drawn further out so you can see who is pitting.</span></p></div></div>
+    <div class="card"><h3><span class="zhOnly">簡化的地方</span><span class="enOnly">Simplified</span></h3><p class="st-p"><span class="zhOnly">模擬預設兩台車一樣快，也不計算場上直接超車。輪胎每圈變慢多少、軟硬胎的差別、被慢車卡住損失的時間，以及前方沒車時能多快，都是教學用的估計值。虛擬安全車期間，兩車每圈都設定為慢四成；算出來的進站損失約剩一半，和 2026 巴塞隆納站 Hamilton 最後一次進站的<a href="https://www.speedweek.com/en/a/formula-1/Mercedes-admits-George-Russell-suffered-a-serious-disadvantage-in-the-Barcelona-GP" target="_blank" rel="noopener">報導</a>相近。維修通道實際緊貼賽道，圖上刻意拉開，方便看出誰在進站。</span><span class="enOnly">By default the simulation uses two equally fast cars, and it never models passing on track. Tyre wear per lap, the difference between compounds, time lost in traffic and the pace in clear air are teaching estimates. Under the virtual safety car both cars lap 40% slower; the pit loss then comes out at about half, close to <a href="https://www.speedweek.com/en/a/formula-1/Mercedes-admits-George-Russell-suffered-a-serious-disadvantage-in-the-Barcelona-GP" target="_blank" rel="noopener">reports</a> of Hamilton’s last stop in Barcelona 2026. The real pit lane runs right beside the track; it is drawn further out so you can see who is pitting.</span></p></div></div>
     </section>
 
     <!-- 規則詳解 -->
@@ -4590,36 +4609,45 @@ const cases={
   nor:{stops:[2.2,2.1],topic:'over',track:'yas',a:'Piastri',b:'Norris',lap0:30,pitA:4,pitB:1,ta:['S','M'],tb:['S','M'],
     A:[2.818,93.218,183.429,274.264,364.783,457.338,567.610],B:[8.279,98.784,191.543,300.728,388.744,477.285,565.410],s1a:[38.219,18.131],s1b:[37.854,18.040],
     say:['Piastri 領先隊友 Norris 約 5.5 秒，兩人都還在用開賽的軟胎。','第 31 圈，Norris 先進站，Piastri 留在場上。','Norris 換上中性胎後，每圈快 2 秒以上。','Piastri 多跑了三圈，第 34 圈才進站。','Piastri 出站後，被 Norris 追過。','晚進站反而吃虧：在新胎很快就好用的賽道，多跑三圈舊胎，讓 5.6 秒的領先變成落後 2.2 秒。'],sayEn:["Piastri leads team-mate Norris by about 5.5 s. Both are still on their starting softs.", "Lap 31: Norris pits first and Piastri stays out.", "On mediums, Norris is more than 2 s a lap faster.", "Piastri runs three more laps and pits on lap 34.", "Piastri rejoins and Norris goes past.", "Stopping later costs him: where fresh tyres work right away, three extra laps on old ones turn a 5.6 s lead into a 2.2 s deficit."]}};
-const traffic=1.2,follow=.6,dt=.05,maxLap=9;
+const traffic=1.2,follow=.6,dt=.05,vscSlow=1.4;
+// 把進階設定套進賽道數字：磨損倍率、新胎熱胎時間
+const tune=o=>{const T=tracks[o.track],w=o.wear??1,h=o.warm??T.warm[0];return{...T,old:T.old*w,deg:T.deg*w,warm:[h,h*Math.min(.92,h*.77)]}};
 const pitArc=k=>{const g=geo[k];if(g.arc)return g;const p=g.pit,a=[0];let near=1e9,box=.5;for(let i=2;i<p.length;i+=2)a.push(a[a.length-1]+Math.hypot(p[i]-p[i-2],p[i+1]-p[i-1]));for(let i=0;i<a.length;i++){const d=Math.hypot(p[2*i]-g.pts[0],p[2*i+1]-g.pts[1]);if(d<near)near=d}
   const n=200,tot=a[a.length-1];g.arc=a;g.tot=tot;let m=1e9;for(let i=1;i<n;i++){const q=pitAt(k,i/n),d=Math.hypot(q[0]-g.pts[0],q[1]-g.pts[1]);if(d<m){m=d;box=i/n}}g.box=box;return g};
 function pitAt(k,u){const g=geo[k],a=g.arc,s=u*g.tot;let i=1;while(i<a.length-1&&a[i]<s)i++;const f=Math.min(1,Math.max(0,(s-a[i-1])/(a[i]-a[i-1]||1))),p=g.pit;return[p[2*i-2]+(p[2*i]-p[2*i-2])*f,p[2*i-1]+(p[2*i+1]-p[2*i-1])*f,Math.atan2(p[2*i+1]-p[2*i-1],p[2*i]-p[2*i-2])]}
 function lapTime(T,car,n,push){
-  if(n<=car.pit)return T.base+T.old+T.deg*n-(push?T.push:0);
+  const p=car.pace||0;if(n<=car.pit)return T.base+T.old+T.deg*n-(push?T.push:0)-p;
   const k=n-car.pit-1,d=tyres[car.c].i-tyres[T.def].i;
-  return T.base+.4*d+T.deg*.4*k+(T.warm[k]||0)*Math.max(0,1+.4*d)+(car.traffic&&k<2?traffic:0)}
+  return T.base+.4*d+T.deg*.4*k+(T.warm[k]||0)*Math.max(0,1+.4*d)+(car.traffic&&k<2?traffic:0)-p}
 const newLog=()=>({pos:[],u:[],lap:[],lost:[]});
 // 模型：一步一步推進兩台車
-function runModel(o){
-  const T=tracks[o.track],G=pitArc(o.track),seg=1-G.fe+G.fx,ref=T.base+T.old;
-  const mk=(pit,c,stop,tr,pos)=>({pit,c,stop,traffic:tr,pos,n:0,tp:-1,done:false,lost:0,log:newLog(),ev:{}});
-  const A=mk(o.pitA,o.cA,o.stopA,o.trA,-o.gap/ref),B=mk(o.pitB,o.cB,o.stopB,o.trB,0),cars=[A,B];let lead=B,t=0,both=false,out=null;
-  const end=Math.max(o.pitA,o.pitB)+2;
-  while(t<1200){
-    for(const c of cars){c.log.pos.push(c.pos);c.log.u.push(c.tp<0?-1:c.u);c.log.lap.push(lapTime(T,c,c.n,c===A&&B.tp>=0||c===A&&B.done));c.log.lost.push(Math.min(c.lost,T.loss))}
+function runModel(o,free){
+  const T=tune(o),G=pitArc(o.track),seg=1-G.fe+G.fx,ref=T.base+T.old,vsc=o.vsc||0;
+  const mk=(pit,c,stop,tr,pos)=>({pit,c,stop,traffic:tr,pos,n:0,tp:-1,done:false,lost:0,pace:0,log:newLog(),ev:{}});
+  const A=mk(o.pitA,o.cA,o.stopA,o.trA,-o.gap/ref),B=mk(o.pitB,o.cB,o.stopB,o.trB,0),cars=[A,B];let lead=B,t=0,both=false,out=null,begin=0,v0=null,v1=null;
+  const end=Math.max(o.pitA,o.pitB,vsc)+2,from=Math.min(o.pitA+G.fe,o.pitB+G.fe,vsc?vsc+.6:99)-60/ref;
+  while(t<1500){
+    if(!begin&&B.pos>=from){begin=t;A.pace=o.pace||0}
+    // 虛擬安全車：兩車都放慢，等兩車都過了維修區出口才解除；維修通道限速不變，所以這時進站損失較少
+    if(vsc&&v0===null&&Math.max(A.pos,B.pos)>=vsc+.6)v0=t;if(v0!==null&&v1===null&&Math.min(A.pos,B.pos)>=vsc+1+G.fx+.03)v1=t;
+    const slow=v0!==null&&v1===null?vscSlow:1;
+    for(const c of cars){c.log.pos.push(c.pos);c.log.u.push(c.tp<0?-1:c.u);c.log.lap.push(lapTime(T,c,c.n,c===A&&(B.tp>=0||B.done))*slow)}
     if(A.pos>=end&&B.pos>=end)break;
     const pA=A.pos,pB=B.pos;
-    for(const c of cars){const r=c===A?B:A;c.v=0;
+    for(const c of cars){const r=c===A?B:A;
       if(c.tp>=0){const D=T.loss+c.stop-2.5+seg*T.base,mv=D-c.stop,b=G.box;c.tp+=dt;const x=c.tp;
-        c.u=x<mv*b?x/mv:x<mv*b+c.stop?b:Math.min(1,(x-c.stop)/mv);c.pos=c.pit+G.fe+c.u*seg;c.lost=x-c.u*seg*T.base;
-        if(x>=D){c.tp=-1;c.done=true;c.pos=c.pit+1+G.fx;c.n=c.pit+1;c.ev.out=t;c.lost=T.loss+c.stop-2.5;if(r.done){both=true;out=t}}
-      }else{const push=c===A&&(B.tp>=0||B.done);c.v=dt/lapTime(T,c,c.n,push);
-        c.pos+=c.v;c.n=Math.max(0,Math.floor(c.pos));if(!c.done&&c.pos>=c.pit+G.fe){c.tp=0;c.u=0;c.ev.in=t}}}
+        c.u=x<mv*b?x/mv:x<mv*b+c.stop?b:Math.min(1,(x-c.stop)/mv);c.pos=c.pit+G.fe+c.u*seg;
+        if(x>=D){c.tp=-1;c.done=true;c.pos=c.pit+1+G.fx;c.n=c.pit+1;c.ev.out=t;if(r.done){both=true;out=t}}
+      }else{c.pos+=dt/(lapTime(T,c,c.n,c===A&&(B.tp>=0||B.done))*slow);c.n=Math.max(0,Math.floor(c.pos));if(!c.done&&c.pos>=c.pit+G.fe){c.tp=0;c.u=0;c.ev.in=t}}}
     if(both&&out===t)lead=A.pos>B.pos?A:B;
     // 同樣進度時，後車最多只能跟到 0.6 秒，不計算場上超車
-    if(both||(!A.done&&!B.done&&A.tp<0&&B.tp<0)){const f=lead===A?B:A;const lim=lead.pos-follow/ref;if(f.pos>lim)f.pos=Math.max(f===A?pA:pB,Math.min(f.pos,lim))}
+    if(!free&&(both||(!A.done&&!B.done&&A.tp<0&&B.tp<0))){const f=lead===A?B:A,lim=lead.pos-follow/ref;if(f.pos>lim)f.pos=Math.max(f===A?pA:pB,Math.min(f.pos,lim))}
     t+=dt}
-  return pack(o.track,A,B,T.base,A.pit<B.pit?A:B)}
+  return pack(o.track,A,B,T.base,A.pit<B.pit?A:B,begin,v0===null?null:[v0,v1??t])}
+// 勝負關鍵：把每個因素拿掉重算一次，差多少就是它的影響；剩下的歸給新舊胎與進站時機
+function why(o,R0){const run=x=>runModel({...o,...x},true).final,all=run({}),f=[];const add=(id,x)=>{const v=all-run(x);if(Math.abs(v)>=.05)f.push([id,v])};
+  if(o.stopA!==o.stopB)add('stop',{stopA:2.5,stopB:2.5});if(o.trA)add('trA',{trA:false});if(o.trB)add('trB',{trB:false});if(o.vsc)add('vsc',{vsc:0});if(o.pace)add('pace',{pace:0});
+  f.unshift(['tyre',all+o.gap-f.reduce((s,x)=>s+x[1],0)]);const hold=R0-all;if(Math.abs(hold)>=.05)f.push(['hold',hold]);return f}
 // 真實案例：用每圈起點時間還原
 function runCase(c){
   const T=tracks[c.track],G=pitArc(c.track),seg=1-G.fe+G.fx,t0=Math.max(c.A[0],c.B[0]);
@@ -4628,19 +4656,19 @@ function runCase(c){
   const A=build(c.A,c.pitA,c.s1a,c.stops[0]),B=build(c.B,c.pitB,c.s1b,c.stops[1]),end=Math.min(c.A[c.A.length-1],c.B[c.B.length-1]);
   for(const q of[A,B]){let i=0;for(let t=t0;t<=end;t+=dt){while(i<q.k.length-2&&q.k[i+1][0]<=t)i++;const a=q.k[i],b=q.k[i+1],f=(t-a[0])/(b[0]-a[0]),inPit=t>=q.tin&&t<q.tout;
     let u=f,pos=a[1]+(b[1]-a[1])*f;if(inPit){const D=q.tout-q.tin,st=q.stop,mv=D-st,x=t-q.tin,bx=G.box;u=x<mv*bx?x/mv:x<mv*bx+st?bx:Math.min(1,(x-st)/mv);pos=q.pit+G.fe+u*seg}
-    q.log.pos.push(pos);q.log.u.push(inPit?u:-1);const n=Math.min(q.L.length-2,Math.max(0,Math.floor(pos)));q.log.lap.push(q.L[n+1]-q.L[n]);q.log.lost.push(t<q.tin?0:inPit?Math.min(T.loss,Math.max(0,x0(t,q,u,seg,T))):T.loss)}}
+    q.log.pos.push(pos);q.log.u.push(inPit?u:-1);const n=Math.min(q.L.length-2,Math.max(0,Math.floor(pos)));q.log.lap.push(q.L[n+1]-q.L[n]);q.log.lost.push(0)}}
   return pack(c.track,A,B,T.base,A.tin<B.tin?A:B)}
 const x0=(t,q,u,seg,T)=>t-q.tin-u*seg*T.base;
-function pack(track,A,B,ref,first){const cut=Math.max(0,Math.round((first.ev.in-60)/dt));if(cut)for(const q of[A,B]){for(const k in q.log)q.log[k]=q.log[k].slice(cut);for(const k in q.ev)q.ev[k]-=cut*dt}
+function pack(track,A,B,ref,first,begin,vsc){const cut=Math.max(0,Math.round((begin??first.ev.in-60)/dt));if(cut)for(const q of[A,B]){for(const k in q.log)q.log[k]=q.log[k].slice(cut);for(const k in q.ev)q.ev[k]-=cut*dt}
   const n=Math.min(A.log.pos.length,B.log.pos.length),gap=new Float32Array(n);
   for(let i=0;i<n;i++)gap[i]=(A.log.pos[i]-B.log.pos[i])*ref; // 場上實際差距
   const second=first===A?B:A,same=Math.abs(A.ev.in-B.ev.in)<20&&A.pit===B.pit;
-  return{track,A,B,n,gap,dur:(n-1)*dt,firstA:first===A,same,steps:[0,first.ev.in,first.ev.out,second.ev.in,second.ev.out+1.5,(n-1)*dt].sort((a,b)=>a-b),final:gap[n-1],start:gap[0]}}
+  return{track,A,B,n,gap,vsc:vsc&&vsc.map(x=>x-cut*dt),dur:(n-1)*dt,firstA:first===A,same,steps:[0,first.ev.in,first.ev.out,second.ev.in,second.ev.out+1.5,(n-1)*dt].sort((a,b)=>a-b),final:gap[n-1],start:gap[0]}}
 {
 const $=i=>document.getElementById('st-'+i),page=document.getElementById('page-strategy'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const S={topic:'under',track:'yas',gap:1,pitA:2,pitB:3,cA:'M',cB:'M',stopA:2.5,stopB:2.5,trA:false,trB:false,view:'map',speed:1,case:null,t:0,play:!calm,cap:true,name:true,num:true,slow:true};
+const S={topic:'under',track:'yas',gap:1,pitA:2,pitB:3,cA:'M',cB:'M',stopA:2.5,stopB:2.5,trA:false,trB:false,wear:1,warm:null,pace:0,vsc:0,tab:'own',scn:null,view:'map',speed:1,case:null,t:0,play:!calm,cap:true,name:true,num:true,slow:true};
 const f1=x=>x.toFixed(1),N=a=>L(a[0],a[1]),sec=x=>L(f1(x)+' 秒',f1(x)+' s');
-let C={},red,blue,R,say=[],names=['',''],cam=null,seen=-1;
+let keyShown=null,C={},red,blue,R,say=[],names=['',''],cam=null,seen=-1;
 const cl=(x,a,b)=>Math.min(b,Math.max(a,x));
 // ---- 控制項 ----
 const press=(id,v)=>{for(const b of $(id).children){const y=b.dataset.v===String(v);b.classList.toggle('on',y);b.setAttribute('aria-pressed',y)}};
@@ -4653,40 +4681,54 @@ function ui(){
   $('track').innerHTML=Object.entries(tracks).map(([k,t])=>`<button data-v="${k}">${N(t.n)}</button>`).join('');
   $('pa').innerHTML=side('A',L('紅車','Red car'),L('原本在後面','Starts behind'));$('pb').innerHTML=side('B',L('藍車','Blue car'),L('原本在前面','Starts ahead'));
   $('cases').innerHTML=Object.entries(caseText()).map(([k,c])=>`<button data-v="${k}">${c[0]}<small>${c[1]}</small></button>`).join('');
+  $('scn').innerHTML=[['vsc',L('晚進站碰上 VSC','Late stop meets VSC')],['slow',L('紅車換胎失誤','Red’s slow stop')],['mon',L('摩納哥 Undercut 成功','Undercut works in Monaco')],['jam',L('藍車出站碰上車陣','Blue rejoins in traffic')],['dice',L('🎲 隨機出一題','🎲 Surprise me')]].map(([v,t])=>`<button data-v="${v}">${t}</button>`).join('');
   $('why').innerHTML=`<div class="st-w h"><span></span><span>${L('進站一次損失','Time lost per stop')}</span><span>${L('舊胎一圈慢多少','Old tyres, per lap')}</span><span>${L('新胎頭一圈慢多少','New tyres, first lap')}</span></div>`+Object.values(tracks).map(t=>`<div class="st-w"><b>${N(t.n)}</b>${[[t.loss,24],[t.old,24/9],[t.warm[0],24/9]].map(([v,m],i)=>`<div>${v?L(`約 ${f1(v)} 秒`,`about ${f1(v)} s`):L('幾乎沒有','almost none')}<div style="width:${Math.max(1,v/m*100)}%;background:var(${['--ink-faint','--stRed','--stBlue'][i]})"></div></div>`).join('')}</div>`).join('');
   for(const k of['A','B']){group('pit'+k,v=>setPit(k,+v));group('c'+k,v=>{S['c'+k]=v;change()});$('stop'+k).oninput=e=>{S['stop'+k]=+e.target.value;change()};$('tr'+k).onchange=e=>{S['tr'+k]=e.target.checked;change()}}}
 // Undercut 紅車一定先進站，Overcut 紅車一定後進站；選到衝突的圈數時，另一台自動讓開
 const early=()=>S.topic==='under'?'A':'B',pitOk=(k,n)=>k===early()?n<5:n>1;
 const setPit=(k,n)=>{if(!pitOk(k,n))return;const o=k==='A'?'B':'A';S['pit'+k]=n;if(k===early()){if(S['pit'+o]<=n)S['pit'+o]=n+1}else if(S['pit'+o]>=n)S['pit'+o]=n-1;change()};
-const preset=()=>{const t=tracks[S.track];Object.assign(S,{gap:1,cA:t.def,cB:t.def,stopA:2.5,stopB:2.5,trA:false,trB:false,...(S.topic==='under'?{pitA:2,pitB:3}:{pitA:4,pitB:2})})};
-const change=()=>{S.case=null;build();S.t=0;setPlay(true)};
+const preset=()=>{const t=tracks[S.track];Object.assign(S,{gap:1,cA:t.def,cB:t.def,stopA:2.5,stopB:2.5,trA:false,trB:false,wear:1,warm:null,pace:0,vsc:0,...(S.topic==='under'?{pitA:2,pitB:3}:{pitA:4,pitB:2})})};
+const change=()=>{S.case=null;S.scn=null;build();S.t=0;setPlay(true)};
 group('topic',v=>{S.topic=v;S.track=v==='under'?'yas':'mon';preset();change()});
-group('track',v=>{S.track=v;const d=tracks[v].def;S.cA=S.cB=d;change()});
+group('track',v=>{S.track=v;const d=tracks[v].def;S.cA=S.cB=d;S.warm=null;change()});
 $('speed').onchange=e=>{S.speed=+e.target.value};group('cam',v=>{S.view=v;cam=null;press('cam',v);draw()});
-group('mode2',v=>{if(v==='real')openCase('ver');else if(S.case){preset();change()}});
+group('mode2',v=>{if(v==='real')return openCase('ver');S.tab=v;if(S.case){preset();change()}else build()});
+$('wear').oninput=e=>{S.wear=+e.target.value;change()};$('warm').oninput=e=>{S.warm=+e.target.value;change()};$('pace').oninput=e=>{S.pace=+e.target.value;change()};group('vsc',v=>{S.vsc=+v;change()});
+$('reset').onclick=()=>{Object.assign(S,{wear:1,warm:null,pace:0,vsc:0});change()};
+// 一鍵情境：直接套用整組設定
+const scn={vsc:{topic:'over',track:'yas',pitA:4,pitB:2,vsc:4},slow:{topic:'under',track:'yas',pitA:2,pitB:3,stopA:5},mon:{topic:'under',track:'mon',pitA:2,pitB:3,warm:.1},jam:{topic:'over',track:'mon',pitA:4,pitB:2,gap:3,trB:true}};
+const pick=a=>a[Math.floor(Math.random()*a.length)],rnd=(a,b,s)=>+(a+Math.floor(Math.random()*((b-a)/s+1))*s).toFixed(1);
+const dice=()=>{const topic=pick(['under','over']),x=1+Math.floor(Math.random()*4),y=x+1+Math.floor(Math.random()*Math.min(2,5-x)),e=Math.min(5,y);return{topic,track:pick(Object.keys(tracks)),pitA:topic==='under'?x:e,pitB:topic==='under'?e:x,gap:rnd(.6,4,.1),cA:pick(['S','M','H']),cB:pick(['S','M','H']),stopA:rnd(2,4,.1),stopB:rnd(2,4,.1),trA:Math.random()<.25,trB:Math.random()<.25,wear:rnd(.6,1.8,.1),pace:rnd(-.5,.5,.1),vsc:Math.random()<.35?pick([x,e]):0}};
+group('scn',v=>{const c=v==='dice'?dice():scn[v];S.topic=c.topic;S.track=c.track;preset();Object.assign(S,c);S.case=null;S.scn=v;build();S.t=0;setPlay(true)});
 $('gap').oninput=e=>{S.gap=+e.target.value;change()};
 for(const[i,k]of[['oCap','cap'],['oName','name'],['oNum','num'],['oSlow','slow']])$(i).onchange=e=>{S[k]=e.target.checked;draw()};
 const openCase=v=>{const c=cases[v];S.case=v;S.topic=c.topic;S.track=c.track;preset();build();S.t=0;setPlay(true)};group('cases',openCase);
-const label=()=>{$('go').textContent=S.play?L('❚❚ 暫停','❚❚ Pause'):R&&S.t>=R.dur-.01?L('↻ 重播','↻ Replay'):L('▶ 播放','▶ Play')};const setPlay=p=>{S.play=p;label()};
+const label=()=>{$('go').textContent=S.play?L('❚❚ 暫停','❚❚ Pause'):L('▶ 播放','▶ Play')};const setPlay=p=>{S.play=p;label()};
 $('go').onclick=()=>{if(S.t>=R.dur)S.t=0;setPlay(!S.play)};$('again').onclick=()=>{S.t=0;setPlay(true)};
 const jump=d=>{const s=R.steps,e=.4;let t=d>0?s.find(x=>x>S.t+e):[...s].reverse().find(x=>x<S.t-e);if(t==null)t=d>0?R.dur:0;S.t=t;setPlay(false);draw()};
 $('end').onclick=()=>{S.t=R.dur;setPlay(false);draw()};$('next').onclick=()=>jump(1);$('prev').onclick=()=>jump(-1);
 $('seek').oninput=e=>{S.t=e.target.value/1000*R.dur;setPlay(false);draw()};
 // ---- 字幕 ----
 function words(){
-  const T=tracks[S.track],w=T.warm[0]>.5,d=T.old,ok=R.final>0,by=f1(Math.abs(R.final)),aF=S.pitA<S.pitB,s=[];
+  const T=tune(S),aF=S.pitA<S.pitB,ok=R.final>0,by=f1(Math.abs(R.final)),s=[],car=(pit,c,tr,p)=>({pit,c,traffic:tr,pace:p}),rA=car(S.pitA,S.cA,S.trA,S.pace),rB=car(S.pitB,S.cB,S.trB,0);
+  // 先出站的車跑新胎第一圈，比還在場上的車快多少
+  const n1=Math.min(S.pitA,S.pitB)+1,d=aF?lapTime(T,rB,n1)-lapTime(T,rA,n1):lapTime(T,rA,n1,true)-lapTime(T,rB,n1),w=d<.3;
   s[0]=L(`兩車都用舊胎，紅車落後 ${f1(S.gap)} 秒。場上不好超，就用進站來搶位置。`,`Both cars are on old tyres and red is ${f1(S.gap)} s behind. Passing on track is hard, so red tries it in the pits.`);
   if(S.pitA===S.pitB){s[1]=s[2]=s[3]=L('兩車同一圈進站，誰也沒有新胎優勢。','Both pit on the same lap, so neither gains from fresh tyres.');s[4]=ok?L('出站後順序換了，差別只剩換胎速度和出站車陣。','The order has changed. Only stop time and traffic made the difference.'):L('出站後順序沒變，差別只剩換胎速度和出站車陣。','The order is unchanged. Only stop time and traffic could make a difference.');s[5]=ok?L(`紅車領先 ${by} 秒，靠的是進站過程比較快。`,`Red leads by ${by} s thanks to a quicker stop.`):L(`紅車還是落後 ${by} 秒。想搶位置，得和對手錯開進站。`,`Red is still ${by} s behind. To gain a place, pit on a different lap from your rival.`);return s}
-  if(aF){s[1]=L('紅車先進站，藍車趁機拉開。別擔心，藍車等一下也要付出同樣的時間。','Red pits first and blue pulls away. Blue still has to pay the same time later.');s[2]=w?L('紅車換好新胎，但這裡新胎很難熱起來，頭一兩圈快不了。','Red has new tyres, but they warm up slowly here, so the first lap or two are not quick.'):S.trA?L('紅車有新胎，卻被慢車卡住，跑不出速度。','Red has new tyres but is stuck behind slower cars.'):L(`紅車換好新胎，一圈比藍車的舊胎快約 ${f1(Math.max(0,d-T.warm[0]))} 秒，正在追。`,`On new tyres, red is about ${f1(Math.max(0,d-T.warm[0]))} s a lap faster than blue on old ones.`);s[3]=L('換藍車進站，差距快速縮小。它出站時，誰會在前面？','Now blue pits and the gap closes fast. Who will be ahead when it rejoins?')}
-  else{s[1]=L('藍車先進站，紅車暫時領先很多，而且前面沒有車擋住，可以全力開。','Blue pits first. Red now has a big lead and a clear track to push on.');s[2]=w&&S.trB?L('藍車出站，新胎還沒熱，又被慢車卡住，暫時快不起來。紅車趁機拉開。','Blue rejoins on cold tyres and in traffic, so it is slow for now. Red pulls away.'):w?L('藍車出站，新胎還沒熱，暫時快不起來。紅車趁機拉開。','Blue rejoins on cold tyres, so it is slow for now. Red pulls away.'):S.trB?L('藍車出站被慢車卡住，暫時快不起來。','Blue rejoins stuck behind slower cars, so it is slow for now.'):L('藍車的新胎馬上就很快，紅車多跑一圈舊胎，就多虧一點。','Blue’s new tyres are quick right away. Every extra lap on old tyres costs red more.');s[3]=L('換紅車進站，差距快速縮小。它出站時，誰會在前面？','Now red pits and the gap closes fast. Who will be ahead when it rejoins?')}
+  if(aF){s[1]=L('紅車先進站，藍車趁機拉開。別擔心，藍車等一下也要付出同樣的時間。','Red pits first and blue pulls away. Blue still has to pay the same time later.');s[2]=S.trA&&w?L('紅車有新胎，卻被慢車卡住，跑不出速度。','Red has new tyres but is stuck behind slower cars.'):w?L('紅車換好新胎，但頭一圈還快不起來，追不到什麼時間。','Red has new tyres, but the first lap is not quick enough to gain much.'):L(`紅車換好新胎，這圈比藍車的舊胎快約 ${f1(d)} 秒，正在追。`,`On new tyres, red is about ${f1(d)} s faster this lap than blue on old ones.`);s[3]=L('換藍車進站，差距快速縮小。它出站時，誰會在前面？','Now blue pits and the gap closes fast. Who will be ahead when it rejoins?')}
+  else{s[1]=L('藍車先進站，紅車暫時領先很多，而且前面沒有車擋住，可以全力開。','Blue pits first. Red now has a big lead and a clear track to push on.');s[2]=d<0?(S.trB?L('藍車出站後被慢車卡住，比紅車的舊胎還慢。紅車趁機拉開。','Blue rejoins in traffic and is slower than red on old tyres. Red pulls away.'):L('藍車的新胎還沒熱，比紅車的舊胎還慢。紅車趁機拉開。','Blue’s new tyres are still cold and slower than red’s old ones. Red pulls away.')):w?L('藍車換了新胎，目前和紅車差不多快。','Blue has new tyres but is only about as fast as red for now.'):L(`藍車的新胎很快，這圈比紅車快約 ${f1(d)} 秒。紅車多跑一圈舊胎，就多虧一點。`,`Blue’s new tyres are about ${f1(d)} s faster this lap. Every extra lap on old tyres costs red more.`);s[3]=L('換紅車進站，差距快速縮小。它出站時，誰會在前面？','Now red pits and the gap closes fast. Who will be ahead when it rejoins?')}
   s[4]=ok?L('紅車在前面！位置換過來了。','Red is ahead! The places have swapped.'):L('藍車還是在前面，位置沒有換。','Blue is still ahead. No change of places.');
-  const n=Math.abs(S.pitA-S.pitB),lp=n+(n>1?' laps':' lap');
-  s[5]=aF?(ok?L(`Undercut 成功：靠新胎早跑 ${n} 圈，紅車領先 ${by} 秒。`,`The undercut works: ${lp} earlier on new tyres puts red ${by} s ahead.`):w?L(`Undercut 失敗：新胎熱得慢，早進站沒賺到時間，紅車落後 ${by} 秒。`,`The undercut fails: the new tyres warm up too slowly and red is ${by} s behind.`):L(`Undercut 失敗：追回的時間不夠補上原本的差距，紅車落後 ${by} 秒。`,`The undercut fails: red did not gain enough to close the gap and is ${by} s behind.`))
-    :(ok?L(`Overcut 成功：趁對手新胎還快不起來，多跑 ${n} 圈，紅車領先 ${by} 秒。`,`The overcut works: ${lp} longer while the rival’s new tyres were slow puts red ${by} s ahead.`):w&&!S.trB?L(`Overcut 失敗：趁新胎沒熱賺到的時間不夠多，紅車落後 ${by} 秒。`,`The overcut fails: red did not gain enough while blue’s tyres were cold and is ${by} s behind.`):L(`Overcut 失敗：對手的新胎比較快，越晚進站虧越多，紅車落後 ${by} 秒。`,`The overcut fails: the rival’s new tyres are faster, so waiting costs time. Red is ${by} s behind.`));return s}
+  const nm=aF?'Undercut':'Overcut',k=R.key.filter(x=>ok?x[1]>0:x[1]<0).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]))[0],got=R.final-R.start;
+  s[5]=ok?L(`${nm} 成功：紅車領先 ${by} 秒。${k?`最大的幫助是「${keyName(k[0])}」。`:''}`,`The ${nm.toLowerCase()} works: red leads by ${by} s.${k?` Biggest help: ${keyName(k[0])}.`:''}`):k?L(`${nm} 失敗：紅車落後 ${by} 秒。最大的阻礙是「${keyName(k[0])}」。`,`The ${nm.toLowerCase()} fails: red is ${by} s behind. Biggest setback: ${keyName(k[0])}.`):L(`${nm} 失敗：紅車只追回 ${f1(got)} 秒，補不完一開始的差距，還落後 ${by} 秒。`,`The ${nm.toLowerCase()} fails: red gained only ${f1(got)} s, not enough to close the gap, and is ${by} s behind.`);return s}
+const keyName=k=>({tyre:L('進站時機與輪胎','stop timing and tyres'),stop:L('換胎快慢','stop times'),trA:L('紅車被慢車卡住','red stuck in traffic'),trB:L('藍車被慢車卡住','blue stuck in traffic'),vsc:L('虛擬安全車','virtual safety car'),pace:L('紅車本身的速度','red car’s own pace'),hold:L('場上不好超車','hard to pass on track')})[k];
 function build(){
-  const c=S.case&&cases[S.case],T=tracks[S.track];R=c?runCase(c):runModel(S);say=c?L(c.say,c.sayEn):words();names=c?[c.a,c.b]:[L('紅車','Red'),L('藍車','Blue')];cam=null;seen=-1;fit();
-  press('topic',S.topic);press('track',S.track);press('cam',S.view);press('cases',S.case);press('mode2',c?'real':'own');$('own').hidden=!!c;$('oName').parentElement.hidden=!c;$('real').hidden=!c;
+  const c=S.case&&cases[S.case],T=tracks[S.track];R=c?runCase(c):runModel(S);if(!c)R.key=why(S,R.final);say=c?L(c.say,c.sayEn):words();names=c?[c.a,c.b]:[L('紅車','Red'),L('藍車','Blue')];cam=null;seen=-1;fit();
+  press('topic',S.topic);press('track',S.track);press('cam',S.view);press('cases',S.case);press('mode2',c?'real':S.tab);$('own').hidden=!!c||S.tab!=='own';$('adv').hidden=!!c||S.tab!=='adv';$('keyBox').hidden=!!c;keyShown=null;$('oName').parentElement.hidden=!c;$('real').hidden=!c;
   for(const k of['A','B']){$('pit'+k).innerHTML=[1,2,3,4,5].map(n=>`<button data-v="${n}"${pitOk(k,n)?"":" disabled"}>${T.lap0+n}</button>`).join('');press('pit'+k,c?'':S['pit'+k]);press('c'+k,c?'':S['c'+k]);$('stop'+k).value=S['stop'+k];$(`stop${k}O`).textContent=sec(S['stop'+k]);$('tr'+k).checked=S['tr'+k]}
+  // 進階設定：有改過就在分頁上亮一個點
+  const wm=S.warm??T.warm[0];$('wear').value=S.wear;$('wearO').textContent=S.wear===1?L('正常','Normal'):L(`${f1(S.wear)} 倍`,`${f1(S.wear)}×`);$('warm').value=wm;$('warmO').textContent=sec(wm);$('pace').value=S.pace;$('paceO').textContent=S.pace?L(`每圈${S.pace>0?'快':'慢'} ${f1(Math.abs(S.pace))} 秒`,`${f1(Math.abs(S.pace))} s/lap ${S.pace>0?'faster':'slower'}`):L('和藍車一樣','Same as blue');
+  $('vsc').innerHTML=[0,1,2,3,4,5].map(n=>`<button data-v="${n}">${n?T.lap0+n:L('不出動','Off')}</button>`).join('');press('vsc',S.vsc);press('scn',S.scn);
+  const mod=S.wear!==1||wm!==T.warm[0]||S.pace!==0||S.vsc!==0;$('advOn').hidden=!mod||!!c;$('reset').disabled=!mod;
   $('gap').value=S.gap;$('gapO').textContent=sec(S.gap);
   $('intro').textContent=S.topic==='under'?L('Undercut：比對手早進站，趁他還在跑舊胎，用新胎把時間追回來。','Undercut: pit before your rival and use fresh tyres to gain time while they are still on old ones.'):L('Overcut：比對手晚進站，趁他的新胎還快不起來，在場上多賺時間。','Overcut: pit after your rival and gain time on track before their new tyres are up to speed.');
   $('rule').textContent=S.topic==='under'?L('Undercut 是紅車先進站，另一台的圈數會自動配合。','In an undercut red always pits first; the other car’s lap adjusts to fit.'):L('Overcut 是紅車後進站，另一台的圈數會自動配合。','In an overcut red always pits later; the other car’s lap adjusts to fit.');$('mode').textContent=`${N(T.n)}・${c?L('真實比賽','Real race'):S.pitA===S.pitB?L('同圈進站','Same-lap stops'):(S.pitA<S.pitB?'Undercut':'Overcut')+L(' 模擬',' simulation')}`;
@@ -4745,17 +4787,20 @@ function draw(){
   // 模擬靠顏色分辨就好；真實比賽才標車手姓名
   if(S.name&&S.case){const up=qa[1]<=qb[1];pill(qb[0],qb[1],names[1]+pt(B),'#1f6fd6',!up,ib&&[ux,uy]);pill(qa[0],qa[1],names[0]+pt(A),'#d90b00',up,ia&&[ux,uy])}
   // 字幕
-  let st=0;while(st<5&&S.t>=R.steps[st+1]-.05)st++;const c=S.case&&cases[S.case];if(st!==seen){seen=st;$('say').textContent=say[st]}$('say').hidden=!S.cap;
+  let st=0;while(st<5&&S.t>=R.steps[st+1]-.05)st++;const c=S.case&&cases[S.case];const von=R.vsc&&S.t>=R.vsc[0]&&S.t<R.vsc[1],hit=von&&[A,B].some(q=>q.ev.in>=R.vsc[0]-1&&q.ev.in<R.vsc[1]),vs=von?(hit?6:7):st;$('vscTag').hidden=!von;if(vs!==seen){seen=vs;$('say').textContent=vs===6?L('虛擬安全車出動，兩車都要減速。這時候進站，損失的時間大約只剩一半！','Virtual safety car! Both cars must slow down, so a stop now costs only about half the time.'):vs===7?L('虛擬安全車出動，兩車都要減速，但這時沒有車進站，差距不變。','Virtual safety car! Both cars slow down, but nobody pits, so the gap holds.'):say[st]}$('say').hidden=!S.cap;
   // 右側數字
   const gv=R.gap[i],ld=gv>=0?0:1,col=ld?blue:red;$('lead').hidden=!S.num;$('lead').innerHTML=`<span style="color:${ld?C.bt:C.rt}">${names[ld]}</span>${Math.abs(gv)<.05?L('與對手並排',' level'):L(' 領先',' leads')} <b>${sec(Math.abs(gv))}</b>`;
   $('cars').hidden=!S.num;if(S.num)$('cars').innerHTML=[[A,0,red],[B,1,blue]].map(([q,n,cc])=>{const L0=(c||tracks[S.track]).lap0,done=S.t>=q.ev.out-1e-6,old=c?(n?c.tb:c.ta):[null,n?S.cB:S.cA],ty=done?tyres[old[1]]:old[0]?tyres[old[0]]:null,lp=q.log.lap[i],pit=q.log.u[i]>=0,lap=L0+Math.max(0,Math.floor(q.log.pos[i]+1e-6)),out=done&&q.log.pos[i]<q.pit+2;
     return`<div class="st-car"><i style="background:${cc}"></i><strong>${names[n]}<small>${L(`第 ${lap} 圈`,`Lap ${lap}`)}${pit?L('，進站中',', in the pits'):out?L('，剛出站',', just rejoined'):''}</small></strong><span class="ty">${ty?tyreDot(done?old[1]:old[0]):tyreDot('?',C.faint)}${done?L('新','New '):L('舊','Used ')}${ty?N(ty.n):L('胎','tyres')}</span><b>${pit||c&&(out||lap===L0+q.pit)?'—':Math.floor(lp/60)+':'+(lp%60).toFixed(1).padStart(4,'0')}</b></div>`}).join('');
+  if(R.key){const show=S.t>=R.steps[4]-.05;if(show!==keyShown){keyShown=show;const mx=Math.max(1,S.gap,...R.key.map(x=>Math.abs(x[1])))*2,row=(n,v,cls)=>`<div class="st-k ${cls||''}"><span>${n}</span><span class="bar">${cls?'':`<i style="${v>0?'left':'right'}:50%;width:${Math.abs(v)/mx*100}%;background:${v>0?red:blue}"></i>`}</span><b style="color:${v>0?C.rt:C.bt}">${v>0?'+':'−'}${sec(Math.abs(v))}</b></div>`;
+    $('key').innerHTML=show?row(L('一開始落後','Starting gap'),-S.gap)+R.key.filter(x=>Math.abs(x[1])>=.05).map(x=>row(keyName(x[0]),x[1])).join('')+row(R.final>0?L('紅車最後領先','Red finishes ahead'):L('紅車最後落後','Red finishes behind'),R.final,'sum'):`<p class="muted" style="margin:0">${L('兩車都進完站後，這裡會列出紅車每一項賺或賠了幾秒。','Once both cars have pitted, this shows where red gained or lost time.')}</p>`}}
   label();$('seek').value=S.t/R.dur*1000;chart(i)}
 function chart(i){
   h.clearRect(0,0,cw,chh);const l=34,r=10,t=8,b=26,x=q=>l+(cw-l-r)*q/R.n;let m=1.2;for(const v of R.gap)m=Math.max(m,Math.abs(v)*1.32);const mid=t+(chh-t-b)/2,y=v=>mid-v/m*(chh-t-b)/2,F='"Titillium Web","Noto Sans TC",sans-serif';
   h.fillStyle=C.ra;h.fillRect(l,t,cw-l-r,mid-t);h.fillStyle=C.ba;h.fillRect(l,mid,cw-l-r,chh-b-mid);
   h.textBaseline='middle';h.font='600 13px '+F;
   for(const[c,cc,n]of[[R.A,red,L('紅車進站','Red pits')],[R.B,blue,L('藍車進站','Blue pits')]]){const p=x(c.ev.in/dt),q=x(c.ev.out/dt);h.fillStyle=cc+'26';h.fillRect(p,t,q-p,chh-t-b);if(!R.same||c===R.A){h.fillStyle=R.same?C.soft:cc===red?C.rt:C.bt;h.textAlign='center';h.fillText(R.same?L('兩車進站','Both pit'):n,cl((p+q)/2,l+30,cw-r-30),chh-11)}}
+  if(R.vsc){const p=x(R.vsc[0]/dt),q=x(Math.min(R.vsc[1],R.dur)/dt);h.fillStyle=C.lane;h.fillRect(p,t,q-p,5);h.textAlign='center';h.font='800 12px '+F;h.fillText('VSC',cl((p+q)/2,l+118,cw-r-18),t+16)}
   h.strokeStyle=C.faint;h.lineWidth=1.5;h.beginPath();h.moveTo(l,mid);h.lineTo(cw-r,mid);h.stroke();
   const st=m>16?10:m>8?5:m>4?2:1;h.fillStyle=C.faint;h.textAlign='right';for(let v=0;v<m*.95;v+=st){h.fillText(+v.toFixed(1),l-7,y(v));if(v)h.fillText(+v.toFixed(1),l-7,y(-v))}
   h.textAlign='left';h.font='700 14px '+F;h.fillStyle=C.rt;h.fillText(names[0]+L('在前（秒）',' ahead (s)'),l+9,R.start>0&&R.start/m>.6?mid-14:t+14);h.fillStyle=C.bt;h.fillText(names[1]+L('在前（秒）',' ahead (s)'),l+9,Math.abs(R.start)/m<.45?chh-b-14:mid+15);
