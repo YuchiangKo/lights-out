@@ -1,6 +1,6 @@
 """
 車隊無線電轉文字：
-從 OpenF1 取得 2026 年已結束正賽的車隊無線電錄音，用 Whisper（faster-whisper）轉成英文文字，
+從 OpenF1 取得 2026 年起已結束正賽的車隊無線電錄音，用 Whisper（faster-whisper）轉成英文文字，
 存到 data/radioTranscripts.json，網頁的「賽道即時」分頁會讀取這個檔案。
 錄音檔本身不會存下來，只保留文字。
 
@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 from faster_whisper import WhisperModel
 
-season = 2026
+seasons = [2027, 2026]
 apiBase = 'https://api.openf1.org/v1'
 outPath = os.path.join(os.path.dirname(__file__), '..', 'data', 'radioTranscripts.json')
 maxClipsPerRun = int(os.environ.get('MAX_CLIPS', '400'))  # 每次執行最多轉幾段，避免單次執行過久
@@ -66,7 +66,7 @@ def main():
     now = datetime.now(timezone.utc)
 
     # 只處理已結束超過 1 小時的正賽（OpenF1 賽後資料需要一點時間才完整）
-    sessions = [s for s in getJson(f'sessions?year={season}&session_type=Race')
+    sessions = [s for season in seasons for s in getJson(f'sessions?year={season}&session_type=Race')
                 if s['session_name'] == 'Race' and datetime.fromisoformat(s['date_end']) < now - timedelta(hours=1)]
     sessions.sort(key=lambda s: s['date_start'], reverse=True)  # 最新的比賽優先
 

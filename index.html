@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lights Out｜F1 賽程（台灣時間）・積分榜・賽事回顧</title>
-  <meta name="description" content="Lights Out 是中文 F1 觀賽站：2026 一級方程式台灣時間賽程與倒數、車手與車隊積分榜、正賽回放（賽道位置、計時、車隊無線電）、車隊車手介紹、規則與歷年大事紀。">
-  <meta name="keywords" content="F1, 一級方程式, F1 賽程, F1 台灣時間, F1 積分榜, F1 規則, F1 新手, Formula 1, 2026 F1">
+  <meta name="description" content="Lights Out 是中文 F1 觀賽站：2027 一級方程式台灣時間賽程與倒數、車手與車隊積分榜、正賽回放（賽道位置、計時、車隊無線電）、車隊車手介紹、規則與歷年大事紀。">
+  <meta name="keywords" content="F1, 一級方程式, F1 賽程, F1 台灣時間, F1 積分榜, F1 規則, F1 新手, Formula 1, 2027 F1">
   <link rel="canonical" href="https://yuchiangko.github.io/lights-out/">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#e10600">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lights Out">
   <meta property="og:title" content="Lights Out｜F1 賽程（台灣時間）・積分榜・賽事回顧">
-  <meta property="og:description" content="2026 F1 台灣時間賽程與倒數、積分榜、正賽回放與車隊無線電、車隊車手介紹與歷年大事紀。">
+  <meta property="og:description" content="2027 F1 台灣時間賽程與倒數、積分榜、正賽回放與車隊無線電、車隊車手介紹與歷年大事紀。">
   <meta property="og:url" content="https://yuchiangko.github.io/lights-out/">
   <meta property="og:image" content="https://yuchiangko.github.io/lights-out/og-image.png?v=2">
   <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
   <meta property="og:locale" content="zh_TW">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lights Out｜F1 賽程・積分榜・賽事回顧">
-  <meta name="twitter:description" content="2026 F1 台灣時間賽程、積分榜、正賽回放與車隊無線電。">
+  <meta name="twitter:description" content="2027 F1 台灣時間賽程、積分榜、正賽回放與車隊無線電。">
   <meta name="twitter:image" content="https://yuchiangko.github.io/lights-out/og-image.png?v=2">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
   <link rel="manifest" href="manifest.webmanifest">
@@ -440,7 +440,14 @@
     .mapLegend i { display: inline-block; width: 18px; height: 5px; border-radius: 3px; vertical-align: middle; margin-right: 5px; }
     .mapLegend i.ring { width: 11px; height: 11px; border-radius: 50%; border: 2px dashed #1e5bb8; background: #fff; }
     .timing tr.out td { color: var(--ink-faint); text-decoration: line-through; }
-    #lastRaceCard .outTag { font-size: .68rem; font-weight: 800; background: var(--ink-faint); color: #fff; border-radius: 4px; padding: 0 5px; margin-left: 4px; display: inline-block; vertical-align: middle; }
+    .latestCard { margin-top: 18px; }
+    .onlySm { display: none; }
+    .latestHead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 14px; }
+    .latestHead h3 { margin: 0; }
+    .latestCard .toggle { flex-wrap: wrap; margin: 12px 0 10px; }
+    .latestCard .bestLap { font-weight: 800; }
+    .latestCard .latestMore { text-align: center; margin-top: 12px; }
+    .latestCard .outTag, #lastRaceCard .outTag { font-size: .68rem; font-weight: 800; background: var(--ink-faint); color: #fff; border-radius: 4px; padding: 0 5px; margin-left: 4px; display: inline-block; vertical-align: middle; }
     #lastRaceCard tr.noPts td { color: var(--ink-soft); }
     .timing .outTag { font-size: .68rem; font-weight: 800; background: var(--ink-faint); color: #fff; border-radius: 4px; padding: 0 5px; margin-left: 4px; text-decoration: none; display: inline-block; }
     .timing .finTag { margin-left: 4px; }
@@ -669,7 +676,7 @@
       .drivers { grid-template-columns: 1fr; }
       .nextGrid { grid-template-columns: 1fr; gap: 16px; }
       .miniStandings td .enName, #lastRaceCard td .enName { display: block; margin-left: 0; font-size: .74em; line-height: 1.2; }
-      .miniStandings td:nth-child(2), #lastRaceCard td:nth-child(2) { white-space: normal; }
+      .miniStandings td:nth-child(2), #lastRaceCard td:nth-child(2), .latestCard td:nth-child(2) { white-space: normal; }
       .miniFace { float: left; margin-top: 2px; }
       .nextGrid .trackCol { max-width: 340px; }
       .driver .dTop { grid-template-columns: 104px 1fr; }
@@ -678,6 +685,7 @@
       .legendCard img { width: 100px; }
       .trackCard .tTop { grid-template-columns: 96px 1fr; }
       .teamCard .body { padding: 0 14px 16px; }
+      .onlySm { display: inline; }
       .hideSm { display: none; }
       th, td { padding: 8px 6px; }
       .trackGrid { gap: 12px; }
@@ -910,17 +918,21 @@
     <!-- 賽況總覽 -->
     <section class="page" id="page-overview">
       <div class="card nextCard" id="nextRaceCard"></div>
+      <!-- 最新一節成績：網頁直接向 OpenF1 抓練習賽、排位賽、衝刺賽與正賽的結果 -->
+      <div class="card latestCard" id="latestCard" hidden></div>
 
       <div class="grid cols2" style="margin-top:18px">
         <div class="card" id="lastRaceCard"></div>
         <div class="miniStack">
           <div class="card">
             <h3><span class="zhOnly">車手積分前 10 名</span><span class="enOnly">Drivers’ Top 10</span></h3>
+            <p class="muted seasonNote" hidden></p>
             <div class="miniStandings" id="miniDriverStandings"></div>
             <a class="more" href="#standings"><span class="zhOnly">看完整車手積分榜 →</span><span class="enOnly">Full drivers’ standings →</span></a>
           </div>
           <div class="card">
             <h3><span class="zhOnly">車隊積分前 8 名</span><span class="enOnly">Constructors’ Top 8</span></h3>
+            <p class="muted seasonNote" hidden></p>
             <div class="miniStandings" id="miniTeamStandings"></div>
             <a class="more" href="#standings-teams"><span class="zhOnly">看完整車隊積分榜 →</span><span class="enOnly">Full constructors’ standings →</span></a>
           </div>
@@ -940,7 +952,7 @@
     <!-- 賽道即時 -->
     <section class="page" id="page-live">
       <h1><span class="zhOnly">賽事回顧</span><span class="enOnly">Race Replay</span></h1>
-      <p class="lead"><span class="zhOnly">完整回放 2026 年每一場正賽：在賽道圖上看每台車的位置，旁邊是名次、車距、圈速、三個區段（S1／S2／S3）的分段時間、輪胎與車隊無線電。</span><span class="enOnly">Replay every 2026 Grand Prix: see each car on the track map, alongside positions, gaps, lap times, sector times (S1/S2/S3), tyres and team radio.</span></p>
+      <p class="lead"><span class="zhOnly">完整回放 2026 年起的每一場正賽：在賽道圖上看每台車的位置，旁邊是名次、車距、圈速、三個區段（S1／S2／S3）的分段時間、輪胎與車隊無線電。</span><span class="enOnly">Replay every Grand Prix since 2026: see each car on the track map, alongside positions, gaps, lap times, sector times (S1/S2/S3), tyres and team radio.</span></p>
       <div class="liveBar">
         <span class="modeBadge" id="modeBadge"><span class="zhOnly">回放</span><span class="enOnly">Replay</span></span>
         <select id="liveSession" aria-label="選擇比賽" data-en-aria-label="Choose a race"><option data-en="Loading races…">載入賽事清單中…</option></select>
@@ -1056,10 +1068,10 @@
 
     <!-- 車隊與車手 -->
     <section class="page" id="page-teams">
-      <h1><span class="zhOnly">2026 車隊與車手</span><span class="enOnly">2026 Teams &amp; Drivers</span></h1>
-      <p class="lead"><span class="zhOnly">2026 年共有 11 支車隊、22 位正式車手。新加入的 Cadillac（Cadillac）與由 Sauber 轉型的 Audi（Audi）讓這季格外新鮮。每張卡片上方的色條就是車隊代表色，看比賽時可以靠顏色快速認車。</span><span class="enOnly">11 teams and 22 race drivers in 2026, including newcomer Cadillac and Audi, the former Sauber. The colour bar on each card is the team colour, a quick way to spot cars on TV.</span></p>
+      <h1><span class="zhOnly">2027 車隊與車手</span><span class="enOnly">2027 Teams &amp; Drivers</span></h1>
+      <p class="lead"><span class="zhOnly">2027 年共有 11 支車隊、22 位正式車手，各隊陣容都和 2026 年底相同。每張卡片上方的色條就是車隊代表色，看比賽時可以靠顏色快速認車。</span><span class="enOnly">11 teams and 22 race drivers in 2027, with every line-up unchanged from the end of 2026. The colour bar on each card is the team colour, a quick way to spot cars on TV.</span></p>
       <h2 style="margin-top:8px"><span class="zhOnly">動力單元一覽</span><span class="enOnly">Power Units</span></h2>
-      <p class="lead"><span class="zhOnly">2026 年共有 5 家動力單元供應商。自己做引擎、或與車廠原廠合作的稱為<b>廠隊</b>；向其他車廠購買引擎的稱為<b>客戶車隊</b>。同一款引擎的客戶車隊，拿到的規格與廠隊相同。</span><span class="enOnly">Five power unit manufacturers supply the 2026 grid. Teams that build their own engine or have a factory partnership are <b>works teams</b>; teams that buy engines from another manufacturer are <b>customer teams</b>, and they receive the same specification as the works team.</span></p>
+      <p class="lead"><span class="zhOnly">2027 年共有 5 家動力單元供應商。自己做引擎、或與車廠原廠合作的稱為<b>廠隊</b>；向其他車廠購買引擎的稱為<b>客戶車隊</b>。同一款引擎的客戶車隊，拿到的規格與廠隊相同。</span><span class="enOnly">Five power unit manufacturers supply the 2027 grid. Teams that build their own engine or have a factory partnership are <b>works teams</b>; teams that buy engines from another manufacturer are <b>customer teams</b>, and they receive the same specification as the works team.</span></p>
       <div class="puGrid" id="puGrid"></div>
       <h2><span class="zhOnly">車隊介紹</span><span class="enOnly">Teams</span></h2>
       <p class="muted" id="lineupNote"></p>
@@ -1068,9 +1080,9 @@
 
     <!-- 賽程 -->
     <section class="page" id="page-schedule">
-      <h1><span class="zhOnly">2026 賽程表</span><span class="enOnly">2026 Calendar</span></h1>
+      <h1><span class="zhOnly">2027 賽程表</span><span class="enOnly">2027 Calendar</span></h1>
       <p class="lead"><span class="zhOnly">所有時間皆已換算為<b>台灣時間（UTC+8）</b>。歐洲站多在台灣晚上 9 點開賽，美洲站則常落在凌晨或清晨。</span><span class="enOnly">All times are shown in <b>Taiwan time (UTC+8)</b>. European races usually start around 9 pm Taiwan time; races in the Americas often fall in the early morning.</span></p>
-      <div class="callout" style="margin-bottom:16px"><span class="zhOnly">原訂 24 站，因中東局勢取消巴林與沙烏地阿拉伯兩站，之後巴林站改至馬來西亞雪邦賽道舉行，全年共 23 站。</span><span class="enOnly">The season was planned with 24 rounds. Bahrain and Saudi Arabia were cancelled due to the situation in the Middle East, and the Bahrain round was later moved to Sepang, Malaysia, for 23 rounds in total.</span></div>
+      <div class="callout" style="margin-bottom:16px"><span class="zhOnly">全年共 24 站，其中 10 站是衝刺賽週末。葡萄牙與土耳其重返賽曆，巴林是揭幕戰，阿布達比是收官戰。</span><span class="enOnly">24 rounds, 10 of them sprint weekends. Portugal and Türkiye return, Bahrain opens the season and Abu Dhabi closes it.</span></div>
       <div class="card tableWrap"><table id="scheduleTable"></table></div>
       <p class="muted" id="scheduleNote"></p>
 
@@ -1094,7 +1106,7 @@
       </div>
 
       <h2><span class="zhOnly">全年賽道一覽</span><span class="enOnly">Circuits of the Season</span></h2>
-      <p class="lead"><span class="zhOnly">每條賽道都有自己的「長相」：摩納哥蜿蜒狹窄、蒙札幾乎是長直線、鈴鹿是獨一無二的 8 字形。深色為賽道、淺藍為維修區（Pit lane，墨爾本與上海暫無資料）、紅點為線路起點附近，圖面皆為北方朝上。</span><span class="enOnly">Every circuit has its own shape: Monaco is tight and twisty, Monza is mostly long straights, and Suzuka is a unique figure of eight. Dark lines are the track, light blue is the pit lane (not yet available for Melbourne and Shanghai), the red dot marks the start of the lap, and north is up.</span></p>
+      <p class="lead"><span class="zhOnly">每條賽道都有自己的「長相」：摩納哥蜿蜒狹窄、蒙札幾乎是長直線、鈴鹿是獨一無二的 8 字形。深色為賽道、淺藍為維修區（Pit lane，墨爾本、上海、巴林、吉達、葡萄牙與土耳其暫無資料）、紅點為線路起點附近，圖面皆為北方朝上。</span><span class="enOnly">Every circuit has its own shape: Monaco is tight and twisty, Monza is mostly long straights, and Suzuka is a unique figure of eight. Dark lines are the track, light blue is the pit lane (not yet available for Melbourne, Shanghai, Bahrain, Jeddah, Portugal and Türkiye), the red dot marks the start of the lap, and north is up.</span></p>
       <div class="trackGrid" id="trackGrid"></div>
     </section>
 
@@ -1176,7 +1188,7 @@
           <ol class="stepList">
             <li><b><span class="zhOnly">週五：FP1 ＋ 衝刺排位賽</span><span class="enOnly">Friday: FP1 + Sprint Qualifying</span></b><br><span class="muted"><span class="zhOnly">只有一節練習，車隊準備時間更少。</span><span class="enOnly">Only one practice session, so less preparation time.</span></span></li>
             <li><b><span class="zhOnly">週六：衝刺賽 ＋ 正賽排位賽</span><span class="enOnly">Saturday: Sprint + Qualifying</span></b><br><span class="muted"><span class="zhOnly">衝刺賽約 100 公里、不用進站，前 8 名拿分。</span><span class="enOnly">The sprint is about 100 km with no mandatory stop. The top 8 score points.</span></span></li>
-            <li><b><span class="zhOnly">週日：正賽</span><span class="enOnly">Sunday: Grand Prix</span></b><br><span class="muted"><span class="zhOnly">和一般週末相同。2026 年共有 6 場衝刺賽週末。</span><span class="enOnly">Same as a standard weekend. There were 6 sprint weekends in 2026.</span></span></li>
+            <li><b><span class="zhOnly">週日：正賽</span><span class="enOnly">Sunday: Grand Prix</span></b><br><span class="muted"><span class="zhOnly">和一般週末相同。2027 年共有 10 場衝刺賽週末。</span><span class="enOnly">Same as a standard weekend. There are 10 sprint weekends in 2027.</span></span></li>
           </ol>
         </div>
       </div>
@@ -1201,7 +1213,7 @@
         <div class="card ruleCard"><h3><span class="zhOnly">3. 安全車＝洗牌時刻</span><span class="enOnly">3. Safety cars shake things up</span></h3><p><span class="zhOnly">發生事故時安全車出動，全場減速、車距被拉近。趁這時進站可以省下大量時間，常常改寫戰局。</span><span class="enOnly">After an incident the safety car comes out, the field slows and the gaps close up. Pitting now saves a lot of time and often turns a race on its head.</span></p></div>
         <div class="card ruleCard"><h3><span class="zhOnly">4. 看懂畫面上的資訊</span><span class="enOnly">4. Reading the TV graphics</span></h3><p><span class="zhOnly">畫面左側是即時名次與差距（秒），輪胎圖示顯示目前用的胎種與圈數。紫色計時代表全場最快，綠色是個人最快。</span><span class="enOnly">The tower on the left shows live positions and gaps in seconds; tyre icons show the compound and its age. Purple timing means fastest overall, green means a personal best.</span></p></div>
         <div class="card ruleCard"><h3><span class="zhOnly">5. 隊友之爭與車隊指令</span><span class="enOnly">5. Team-mates and team orders</span></h3><p><span class="zhOnly">聽到無線電「讓隊友過」就是車隊指令（Team Order）。為了車隊總分，有時車手必須犧牲自己的名次。</span><span class="enOnly">A radio call to “let your team-mate through” is a team order. Sometimes a driver has to give up a position for the good of the team’s points.</span></p></div>
-        <div class="card ruleCard"><h3><span class="zhOnly">6. 2026 新規則</span><span class="enOnly">6. The 2026 rules</span></h3><p><span class="zhOnly">今年是規則大改的一年：新引擎電力比例大增、可變式空力取代 DRS。詳細請看「規則詳解」分頁。</span><span class="enOnly">2026 brought a major rules overhaul: much more electric power from the new engines, and active aerodynamics in place of DRS. See the Rules page for details.</span></p></div>
+        <div class="card ruleCard"><h3><span class="zhOnly">6. 2026 新規則</span><span class="enOnly">6. The 2026 rules</span></h3><p><span class="zhOnly">2026 年起規則大改：新引擎電力比例大增、可變式空力取代 DRS。詳細請看「規則詳解」分頁。</span><span class="enOnly">2026 brought a major rules overhaul: much more electric power from the new engines, and active aerodynamics in place of DRS. See the Rules page for details.</span></p></div>
       </div>
 
       <h2><span class="zhOnly">在台灣怎麼看</span><span class="enOnly">How to Watch in Taiwan</span></h2>
@@ -1432,7 +1444,7 @@
     </section>
   </main>
 
-  <noscript><div class="wrap" style="padding:20px 0">Lights Out 是中文 F1 觀賽站，提供 2026 一級方程式台灣時間賽程、積分榜、正賽回放、車隊車手介紹與規則說明。請啟用 JavaScript 以瀏覽完整內容。 / Lights Out is an F1 fan site with schedules, standings, race replays, team guides and rules. Please enable JavaScript.</div></noscript>
+  <noscript><div class="wrap" style="padding:20px 0">Lights Out 是中文 F1 觀賽站，提供 2027 一級方程式台灣時間賽程、積分榜、正賽回放、車隊車手介紹與規則說明。請啟用 JavaScript 以瀏覽完整內容。 / Lights Out is an F1 fan site with schedules, standings, race replays, team guides and rules. Please enable JavaScript.</div></noscript>
   <footer>
     <div class="wrap">
       <p class="zhOnly">即時資料來源：<a href="https://github.com/jolpica/jolpica-f1" target="_blank" rel="noopener">Jolpica F1 API</a>（Ergast 繼任專案，社群維護的公開 F1 資料庫）。內建備援資料整理自 RaceFans、Formula1.com 等報導，更新至 2026 年 12 月 6 日（阿布達比站後，全季結束）。</p><p class="enOnly">Live data: <a href="https://github.com/jolpica/jolpica-f1" target="_blank" rel="noopener">Jolpica F1 API</a> (the community-run successor to Ergast). Built-in backup data is compiled from RaceFans, Formula1.com and other reports, updated to 6 December 2026 (after Abu Dhabi, end of season).</p>
@@ -1452,15 +1464,12 @@
     function L(zh, en) { return lang === 'en' ? en : zh; }
 
     /* ================= 基本設定 ================= */
-    const season = 2026;
+    const season = 2027;
     const apiBase = 'https://api.jolpi.ca/ergast/f1';
     const cacheKey = 'f1Cache' + season;
     const autoRefreshMs = 30 * 60 * 1000; // 頁面開著時每 30 分鐘自動重抓
     const racePointsTable = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1];
     const sprintPointsTable = [8, 7, 6, 5, 4, 3, 2, 1];
-    // 內建陣容適用的起始站次（Haas 自第 20 站巴西站起由 Câmara 頂替 Ocon）
-    // API 的最新正賽站次 >= 此值時，才改用 API 的實際出賽陣容
-    const lineupAsOfRound = 20;
 
     /* ================= 車隊與車手（內建資料） ================= */
     const teams = [
@@ -1495,12 +1504,12 @@
         ]
       },
       {
-        key: 'mclaren', short: 'McLaren', zh: 'McLaren', en: 'McLaren F1 Team', color: '#ff8000',
+        key: 'mclaren', short: 'McLaren', zh: 'McLaren', en: 'McLaren Mastercard F1 Team', color: '#ff8000',
         base: '英國 沃金', principal: 'Andrea Stella', engine: 'Mercedes', puType: 'customer',
-        desc: '2024、2025 年連續兩屆車隊冠軍。Norris 以 2025 年世界冠軍身分配戴 1 號車。',
-        baseEn: 'Woking, UK', descEn: 'Constructors’ champions in 2024 and 2025. Norris carries the No. 1 as 2025 world champion.',
+        desc: '2024、2025 年連續兩屆車隊冠軍。Norris 是 2025 年世界冠軍，2027 年換回原本的 4 號車。',
+        baseEn: 'Woking, UK', descEn: 'Constructors’ champions in 2024 and 2025. Norris, the 2025 world champion, returns to his No. 4 in 2027.',
         drivers: [
-          { family: 'norris', zh: 'Norris', en: 'Lando Norris', no: 1, flag: '🇬🇧' },
+          { family: 'norris', zh: 'Norris', en: 'Lando Norris', no: 4, flag: '🇬🇧' },
           { family: 'piastri', zh: 'Piastri', en: 'Oscar Piastri', no: 81, flag: '🇦🇺' }
         ]
       },
@@ -1511,33 +1520,33 @@
         baseEn: 'Faenza, Italy', descEn: 'Red Bull’s junior team, where many stars began their careers. Lawson and Lindblad are confirmed for 2027.',
         drivers: [
           { family: 'lawson', zh: 'Lawson', en: 'Liam Lawson', no: 30, flag: '🇳🇿' },
-          { family: 'lindblad', zh: 'Lindblad', en: 'Arvid Lindblad', no: 41, flag: '🇬🇧', note: '2026 新秀', noteEn: '2026 rookie' }
+          { family: 'lindblad', zh: 'Lindblad', en: 'Arvid Lindblad', no: 41, flag: '🇬🇧', note: 'F1 第二年', noteEn: 'Second F1 season' }
         ]
       },
       {
-        key: 'alpine', short: 'Alpine', zh: 'Alpine', en: 'BWT Alpine F1 Team', color: '#ff87bc',
+        key: 'alpine', short: 'Alpine', zh: 'Alpine', en: 'Gucci Racing Alpine F1 Team', color: '#ff87bc',
         base: '英國 恩斯通', principal: 'Flavio Briatore（執行顧問）', engine: 'Mercedes', puType: 'customer', puNote: '2025 年 Renault 停產 F1 引擎後改用 Mercedes', puNoteEn: 'Switched to Mercedes after Renault stopped building F1 engines in 2025',
-        desc: 'Renault 旗下車隊，2026 年起改用 Mercedes 引擎。',
-        baseEn: 'Enstone, UK', principalEn: 'Flavio Briatore (executive adviser)', descEn: 'Renault-owned team that switched to Mercedes engines from 2026.',
+        desc: 'Renault 旗下車隊，2026 年起改用 Mercedes 引擎，2027 年由 Gucci 冠名贊助。',
+        baseEn: 'Enstone, UK', principalEn: 'Flavio Briatore (executive adviser)', descEn: 'Renault-owned team that switched to Mercedes engines from 2026, with Gucci as title partner from 2027.',
         drivers: [
           { family: 'gasly', zh: 'Gasly', en: 'Pierre Gasly', no: 10, flag: '🇫🇷' },
           { family: 'colapinto', zh: 'Colapinto', en: 'Franco Colapinto', no: 43, flag: '🇦🇷' }
         ]
       },
       {
-        key: 'haas', short: 'Haas', zh: 'Haas', en: 'MoneyGram Haas F1 Team', color: '#b6babd',
+        key: 'haas', short: 'Haas', zh: 'Haas', en: 'TGR Haas F1 Team', color: '#b6babd',
         base: '美國 坎納波利斯', principal: '小松禮雄 Ayao Komatsu', engine: 'Ferrari', puType: 'customer',
-        desc: '唯一的美國籍老牌車隊（2016 年加入），與 Ferrari 技術合作緊密。Ocon 墨西哥站後離隊，2027 年起已與 F2 積分領先者 Câmara 簽下多年合約。',
-        baseEn: 'Kannapolis, USA', principalEn: 'Ayao Komatsu', descEn: 'The established American team (joined 2016), with close technical ties to Ferrari. Ocon left after Mexico, and the team has signed F2 points leader Câmara on a multi-year deal from 2027.',
+        desc: '唯一的美國籍老牌車隊（2016 年加入），與 Ferrari 技術合作緊密。2027 年由 Bearman 搭檔首度跑完整季的 Câmara。',
+        baseEn: 'Kannapolis, USA', principalEn: 'Ayao Komatsu', descEn: 'The established American team (joined 2016), with close technical ties to Ferrari. In 2027 Bearman is joined by Câmara for his first full season.',
         drivers: [
           { family: 'bearman', zh: 'Bearman', en: 'Oliver Bearman', no: 87, flag: '🇬🇧' },
-          { family: 'camara', zh: 'Câmara', en: 'Rafael Câmara', no: null, flag: '🇧🇷', note: '巴西站完成 F1 首秀，出賽至本季結束，2027 年起正式車手', noteEn: 'Debuted in Brazil and raced to the end of the season; full-time from 2027', isNew: true }
+          { family: 'camara', zh: 'Câmara', en: 'Rafael Câmara', no: 50, flag: '🇧🇷', note: '2026 年巴西站首秀，2027 年起正式車手', noteEn: 'Debuted in Brazil in 2026; full-time from 2027', isNew: true }
         ]
       },
       {
-        key: 'audi', short: 'Audi', zh: 'Audi', en: 'Audi F1 Team', color: '#bb0a30',
+        key: 'audi', short: 'Audi', zh: 'Audi', en: 'Audi Revolut F1 Team', color: '#bb0a30',
         base: '瑞士 欣維爾', principal: 'Mattia Binotto', engine: 'Audi', puType: 'works', puNote: '自製引擎，Audi 唯一的供應對象', puNoteEn: 'Builds its own engine and supplies no other team',
-        desc: '收購 Sauber 後於 2026 年以廠隊身分登場，自製引擎。聖保羅站排位第二排起跑，是本季最佳排位。',
+        desc: '收購 Sauber 後於 2026 年以廠隊身分登場，自製引擎。聖保羅站排位第二排起跑，是 2026 年最佳排位。',
         baseEn: 'Hinwil, Switzerland', descEn: 'Debuted in 2026 as a works team with its own engine after buying Sauber. Its best qualifying of the year was a second-row start in São Paulo.',
         drivers: [
           { family: 'hulkenberg', zh: 'Hülkenberg', en: 'Nico Hülkenberg', no: 27, flag: '🇩🇪' },
@@ -1545,7 +1554,7 @@
         ]
       },
       {
-        key: 'williams', short: 'Williams', zh: 'Williams', en: 'Atlassian Williams Racing', color: '#1868db',
+        key: 'williams', short: 'Williams', zh: 'Williams', en: 'Atlassian Williams F1 Team', color: '#1868db',
         base: '英國 格羅夫', principal: 'James Vowles', engine: 'Mercedes', puType: 'customer',
         desc: '擁有 9 座車隊冠軍的傳統名門，正在重建中。',
         baseEn: 'Grove, UK', descEn: 'A historic team with nine constructors’ titles, now rebuilding.',
@@ -1556,9 +1565,9 @@
       },
       {
         key: 'astonMartin', short: 'Aston Martin', zh: 'Aston Martin', en: 'Aston Martin Aramco', color: '#229971',
-        base: '英國 銀石', principal: 'Adrian Newey', engine: 'Honda', puType: 'works', puNote: 'Honda 獨家原廠合作夥伴', puNoteEn: 'Honda’s exclusive works partner',
-        desc: '傳奇設計師 Newey 操刀、Honda 獨家供應引擎，但新規則首年表現不如預期。',
-        baseEn: 'Silverstone, UK', descEn: 'Legendary designer Newey in charge and exclusive Honda engines, but a disappointing first year under the new rules.',
+        base: '英國 銀石', principal: 'Jonathan Wheatley（2027 年 1 月上任）', principalEn: 'Jonathan Wheatley (from January 2027)', engine: 'Honda', puType: 'works', puNote: 'Honda 獨家原廠合作夥伴', puNoteEn: 'Honda’s exclusive works partner',
+        desc: '傳奇設計師 Newey 操刀、Honda 獨家供應引擎，但 2026 新規則首年表現不如預期。2027 年起由 Wheatley 擔任領隊，Newey 專心造車。',
+        baseEn: 'Silverstone, UK', descEn: 'Legendary designer Newey in charge and exclusive Honda engines, but a disappointing first year under the 2026 rules. Wheatley takes over as team principal in 2027 so Newey can focus on the car.',
         drivers: [
           { family: 'alonso', zh: 'Alonso', en: 'Fernando Alonso', no: 14, flag: '🇪🇸' },
           { family: 'stroll', zh: 'Stroll', en: 'Lance Stroll', no: 18, flag: '🇨🇦' }
@@ -1567,8 +1576,8 @@
       {
         key: 'cadillac', short: 'Cadillac', zh: 'Cadillac', en: 'Cadillac F1 Team', color: '#c9a227',
         base: '美國 印第安納波利斯／英國 銀石', principal: 'Marcin Budkowski', engine: 'Ferrari', puType: 'customer',
-        desc: '2026 年全新加入的美國車隊，由兩位經驗豐富的老將坐鎮。',
-        baseEn: 'Indianapolis, USA / Silverstone, UK', descEn: 'A brand-new American team for 2026, led on track by two experienced veterans.',
+        desc: '2026 年加入的美國車隊，由兩位經驗豐富的老將坐鎮。',
+        baseEn: 'Indianapolis, USA / Silverstone, UK', descEn: 'An American team that joined in 2026, led on track by two experienced veterans.',
         drivers: [
           { family: 'perez', zh: 'Pérez', en: 'Sergio Pérez', no: 11, flag: '🇲🇽' },
           { family: 'bottas', zh: 'Bottas', en: 'Valtteri Bottas', no: 77, flag: '🇫🇮' }
@@ -1588,8 +1597,8 @@
     };
 
     /* ================= 賽程（內建資料） ================= */
-    // raceUtc 僅剩餘賽事有預定時間；API 連線後會以官方時間取代
-    const fallbackSchedule = [
+    // 2026 賽程保留給賽事回顧與上季成績使用
+    const schedule2026 = [
       { round: 1, en: 'Australian Grand Prix', zh: '澳洲大獎賽', circuit: '亞伯特公園', flag: '🇦🇺', dates: '3/6–3/8', raceDate: '2026-03-08' },
       { round: 2, en: 'Chinese Grand Prix', zh: '中國大獎賽', circuit: '上海國際賽車場', flag: '🇨🇳', dates: '3/13–3/15', raceDate: '2026-03-15', sprint: true },
       { round: 3, en: 'Japanese Grand Prix', zh: '日本大獎賽', circuit: '鈴鹿賽道', flag: '🇯🇵', dates: '3/27–3/29', raceDate: '2026-03-29' },
@@ -1614,9 +1623,50 @@
       { round: 22, en: 'Qatar Grand Prix', zh: '卡達大獎賽', circuit: '盧賽爾國際賽道', flag: '🇶🇦', dates: '11/27–11/29', raceDate: '2026-11-29', raceUtc: '2026-11-29T16:00:00Z' },
       { round: 23, en: 'Abu Dhabi Grand Prix', zh: '阿布達比大獎賽', circuit: '亞斯碼頭賽道', flag: '🇦🇪', dates: '12/4–12/6', raceDate: '2026-12-06', raceUtc: '2026-12-06T13:00:00Z' }
     ];
+    // 2027 賽程：times 為五節的官方開始時間（UTC），與 calendar/f1-2027.ics 相同；track 對應 trackLibrary 的賽道
+    const sessionOrder = {
+      normal: ['自由練習 1', '自由練習 2', '自由練習 3', '排位賽', '正賽'],
+      sprint: ['自由練習 1', '衝刺排位賽', '衝刺賽', '排位賽', '正賽']
+    };
+    const schedule2027 = [
+      { round: 1, en: 'Bahrain Grand Prix', zh: '巴林大獎賽', circuit: '巴林國際賽道', flag: '🇧🇭', dates: '3/12–3/14', raceDate: '2027-03-14', sprint: true, track: 'sakhir', times: ['2027-03-12T11:30Z', '2027-03-12T15:30Z', '2027-03-13T12:00Z', '2027-03-13T16:00Z', '2027-03-14T15:00Z'] },
+      { round: 2, en: 'Saudi Arabian Grand Prix', zh: '沙烏地阿拉伯大獎賽', circuit: '吉達濱海賽道', flag: '🇸🇦', dates: '3/19–3/21', raceDate: '2027-03-21', track: 'jeddah', times: ['2027-03-19T13:30Z', '2027-03-19T17:00Z', '2027-03-20T13:30Z', '2027-03-20T17:00Z', '2027-03-21T18:00Z'] },
+      { round: 3, en: 'Australian Grand Prix', zh: '澳洲大獎賽', circuit: '亞伯特公園', flag: '🇦🇺', dates: '4/2–4/4', raceDate: '2027-04-04', sprint: true, track: 1, times: ['2027-04-02T01:30Z', '2027-04-02T05:30Z', '2027-04-03T01:00Z', '2027-04-03T05:00Z', '2027-04-04T05:00Z'] },
+      { round: 4, en: 'Japanese Grand Prix', zh: '日本大獎賽', circuit: '鈴鹿賽道', flag: '🇯🇵', dates: '4/9–4/11', raceDate: '2027-04-11', sprint: true, track: 3, times: ['2027-04-09T02:30Z', '2027-04-09T06:30Z', '2027-04-10T02:00Z', '2027-04-10T06:00Z', '2027-04-11T06:00Z'] },
+      { round: 5, en: 'Chinese Grand Prix', zh: '中國大獎賽', circuit: '上海國際賽車場', flag: '🇨🇳', dates: '4/16–4/18', raceDate: '2027-04-18', track: 2, times: ['2027-04-16T05:30Z', '2027-04-16T09:00Z', '2027-04-17T04:30Z', '2027-04-17T08:00Z', '2027-04-18T07:00Z'] },
+      { round: 6, en: 'Miami Grand Prix', zh: '邁阿密大獎賽', circuit: '邁阿密國際賽車場', flag: '🇺🇸', dates: '4/30–5/2', raceDate: '2027-05-02', track: 4, times: ['2027-04-30T17:30Z', '2027-04-30T21:00Z', '2027-05-01T16:30Z', '2027-05-01T20:00Z', '2027-05-02T20:00Z'] },
+      { round: 7, en: 'Canadian Grand Prix', zh: '加拿大大獎賽', circuit: 'Gilles Villeneuve 賽道', flag: '🇨🇦', dates: '5/21–5/23', raceDate: '2027-05-23', sprint: true, track: 5, times: ['2027-05-21T16:30Z', '2027-05-21T20:30Z', '2027-05-22T16:00Z', '2027-05-22T20:00Z', '2027-05-23T19:00Z'] },
+      { round: 8, en: 'Monaco Grand Prix', zh: '摩納哥大獎賽', circuit: '蒙地卡羅街道賽道', flag: '🇲🇨', dates: '6/4–6/6', raceDate: '2027-06-06', sprint: true, track: 6, times: ['2027-06-04T10:30Z', '2027-06-04T14:30Z', '2027-06-05T10:00Z', '2027-06-05T14:00Z', '2027-06-06T13:00Z'] },
+      { round: 9, en: 'Portuguese Grand Prix', zh: '葡萄牙大獎賽', circuit: '阿爾加維國際賽道（波爾蒂芒）', flag: '🇵🇹', dates: '6/18–6/20', raceDate: '2027-06-20', track: 'algarve', times: ['2027-06-18T12:30Z', '2027-06-18T16:00Z', '2027-06-19T11:30Z', '2027-06-19T15:00Z', '2027-06-20T14:00Z'] },
+      { round: 10, en: 'British Grand Prix', zh: '英國大獎賽', circuit: '銀石賽道', flag: '🇬🇧', dates: '7/2–7/4', raceDate: '2027-07-04', sprint: true, track: 9, times: ['2027-07-02T11:30Z', '2027-07-02T15:30Z', '2027-07-03T11:00Z', '2027-07-03T15:00Z', '2027-07-04T14:00Z'] },
+      { round: 11, en: 'Austrian Grand Prix', zh: '奧地利大獎賽', circuit: 'Red Bull Ring', flag: '🇦🇹', dates: '7/9–7/11', raceDate: '2027-07-11', track: 8, times: ['2027-07-09T11:30Z', '2027-07-09T15:00Z', '2027-07-10T10:30Z', '2027-07-10T14:00Z', '2027-07-11T13:00Z'] },
+      { round: 12, en: 'Belgian Grand Prix', zh: '比利時大獎賽', circuit: '斯帕賽道', flag: '🇧🇪', dates: '7/23–7/25', raceDate: '2027-07-25', track: 10, times: ['2027-07-23T11:30Z', '2027-07-23T15:00Z', '2027-07-24T10:30Z', '2027-07-24T14:00Z', '2027-07-25T13:00Z'] },
+      { round: 13, en: 'Hungarian Grand Prix', zh: '匈牙利大獎賽', circuit: '匈牙利賽道', flag: '🇭🇺', dates: '7/30–8/1', raceDate: '2027-08-01', track: 11, times: ['2027-07-30T11:30Z', '2027-07-30T15:00Z', '2027-07-31T10:30Z', '2027-07-31T14:00Z', '2027-08-01T13:00Z'] },
+      { round: 14, en: 'Italian Grand Prix', zh: '義大利大獎賽', circuit: '蒙札賽道', flag: '🇮🇹', dates: '9/3–9/5', raceDate: '2027-09-05', sprint: true, track: 13, times: ['2027-09-03T10:30Z', '2027-09-03T14:30Z', '2027-09-04T10:00Z', '2027-09-04T14:00Z', '2027-09-05T13:00Z'] },
+      { round: 15, en: 'Spanish Grand Prix', zh: '西班牙大獎賽', circuit: '馬德里 Madring 賽道', flag: '🇪🇸', dates: '9/10–9/12', raceDate: '2027-09-12', track: 14, times: ['2027-09-10T11:30Z', '2027-09-10T15:00Z', '2027-09-11T10:30Z', '2027-09-11T14:00Z', '2027-09-12T13:00Z'] },
+      { round: 16, en: 'Azerbaijan Grand Prix', zh: '亞塞拜然大獎賽', circuit: '巴庫街道賽道', flag: '🇦🇿', dates: '9/24–9/26', raceDate: '2027-09-26', track: 15, times: ['2027-09-24T08:30Z', '2027-09-24T12:00Z', '2027-09-25T08:30Z', '2027-09-25T12:00Z', '2027-09-26T11:00Z'] },
+      { round: 17, en: 'Turkish Grand Prix', zh: '土耳其大獎賽', circuit: '伊斯坦堡公園賽道', flag: '🇹🇷', dates: '10/1–10/3', raceDate: '2027-10-03', track: 'istanbul', times: ['2027-10-01T10:30Z', '2027-10-01T14:00Z', '2027-10-02T09:30Z', '2027-10-02T13:00Z', '2027-10-03T12:00Z'] },
+      { round: 18, en: 'Singapore Grand Prix', zh: '新加坡大獎賽', circuit: '濱海灣街道賽道', flag: '🇸🇬', dates: '10/8–10/10', raceDate: '2027-10-10', track: 17, times: ['2027-10-08T09:30Z', '2027-10-08T13:00Z', '2027-10-09T09:30Z', '2027-10-09T13:00Z', '2027-10-10T12:00Z'] },
+      { round: 19, en: 'United States Grand Prix', zh: '美國大獎賽', circuit: '美洲賽道（奧斯汀）', flag: '🇺🇸', dates: '10/22–10/24', raceDate: '2027-10-24', track: 18, times: ['2027-10-22T17:30Z', '2027-10-22T21:00Z', '2027-10-23T17:30Z', '2027-10-23T21:00Z', '2027-10-24T20:00Z'] },
+      { round: 20, en: 'Mexico City Grand Prix', zh: '墨西哥大獎賽', circuit: '羅德里格斯兄弟賽道', flag: '🇲🇽', dates: '10/29–10/31', raceDate: '2027-10-31', track: 19, times: ['2027-10-29T17:30Z', '2027-10-29T21:00Z', '2027-10-30T17:30Z', '2027-10-30T21:00Z', '2027-10-31T20:00Z'] },
+      { round: 21, en: 'São Paulo Grand Prix', zh: '巴西大獎賽', circuit: '英特拉格斯賽道', flag: '🇧🇷', dates: '11/5–11/7', raceDate: '2027-11-07', sprint: true, track: 20, times: ['2027-11-05T14:30Z', '2027-11-05T18:30Z', '2027-11-06T14:00Z', '2027-11-06T18:00Z', '2027-11-07T17:00Z'] },
+      { round: 22, en: 'Las Vegas Grand Prix', zh: '拉斯維加斯大獎賽', circuit: '拉斯維加斯大道賽道', flag: '🇺🇸', dates: '11/18–11/20', raceDate: '2027-11-20', track: 21, times: ['2027-11-19T00:30Z', '2027-11-19T04:00Z', '2027-11-20T00:30Z', '2027-11-20T04:00Z', '2027-11-21T04:00Z'] },
+      { round: 23, en: 'Qatar Grand Prix', zh: '卡達大獎賽', circuit: '盧賽爾國際賽道', flag: '🇶🇦', dates: '12/3–12/5', raceDate: '2027-12-05', sprint: true, track: 22, times: ['2027-12-03T13:30Z', '2027-12-03T17:30Z', '2027-12-04T14:00Z', '2027-12-04T18:00Z', '2027-12-05T16:00Z'] },
+      { round: 24, en: 'Abu Dhabi Grand Prix', zh: '阿布達比大獎賽', circuit: '亞斯碼頭賽道', flag: '🇦🇪', dates: '12/10–12/12', raceDate: '2027-12-12', sprint: true, track: 23, times: ['2027-12-10T09:30Z', '2027-12-10T13:30Z', '2027-12-11T10:00Z', '2027-12-11T14:00Z', '2027-12-12T13:00Z'] }
+    ].map(({ times, ...r }) => ({
+      ...r, raceUtc: times[4],
+      sessions: times.map((utc, i) => ({ label: sessionOrder[r.sprint ? 'sprint' : 'normal'][i], utc }))
+    }));
+    // 各賽季的賽程；fallbackSchedule 是目前賽季
+    const schedules = { 2026: schedule2026, 2027: schedule2027 };
+    const fallbackSchedule = schedules[season];
+    const raceOf = (year, round) => (schedules[year] || []).find((r) => r.round === round);
 
     /* ================= 積分與成績（內建備援，阿布達比站後、全季結束） ================= */
+    // dataSeason 是這份積分屬於哪一季；新賽季第一站的官方成績出來前，網站會顯示上一季的最終積分
+    // 第一次換成新賽季積分時：dataSeason 與 progressionBase.season 都改成新賽季，winners 清空，progressionBase 從第 1 站重新開始
     const fallbackData = {
+      dataSeason: 2026,
       lastRound: 23,
       lastRaceName: '阿布達比大獎賽',
       asOf: '12/6',
@@ -2210,7 +2260,12 @@
     ];
     // 賽道：線路來自 bacinger/f1-circuits（MIT）、維修區來自 OpenStreetMap（ODbL）、圈速紀錄與彎道數整理自維基百科
     // d 為賽道路徑、p 為維修區路徑（200×200 座標，北方朝上）；record 為正賽最快單圈紀錄 [時間, 車手, 年份]
-    const trackMaps = {
+    // 數字鍵沿用 2026 年的站次，名稱鍵是 2027 年新加入或重返的賽道
+    const trackLibrary = {
+      sakhir: {"len": 5.412, "turns": 15, "opened": 2004, "firstGp": 2004, "en": "Bahrain International Circuit", "record": ["1:31.447", "Pedro de la Rosa", "2005"], "feature": "位於沙漠中，夜間在燈光下比賽。四段直線接重煞車彎，超車機會多；路面粗糙，後輪磨耗很大。", "featureEn": "A desert track raced under floodlights. Heavy braking zones after long straights bring plenty of overtaking, and the abrasive surface is hard on rear tyres.", "d": "M43.2 95.3 44.6 44.8 45.9 11.7 46.6 10.2 47.9 10.0 49.3 10.4 50.4 11.2 57.2 18.1 59.0 18.8 61.1 18.6 73.0 14.8 75.8 14.5 78.4 14.6 156.3 29.7 159.0 30.5 160.4 32.0 160.7 33.9 160.5 35.7 159.6 37.7 157.9 39.8 155.9 41.4 153.3 43.5 143.9 50.5 136.3 58.3 134.5 60.1 133.0 62.7 129.6 70.3 128.5 72.0 126.7 73.2 124.9 74.1 122.1 74.4 113.6 73.0 111.3 73.1 108.9 73.6 106.9 74.6 104.5 76.8 87.2 98.7 85.6 100.2 83.2 100.6 81.7 99.4 81.1 97.0 81.2 93.4 85.4 68.6 87.8 53.1 88.1 50.0 87.7 47.2 87.1 45.0 85.8 42.9 78.7 36.8 77.8 36.3 76.7 36.6 76.1 37.7 73.5 56.9 72.8 69.7 71.6 92.7 70.7 116.8 69.8 138.7 70.1 142.3 71.6 144.4 73.8 145.6 76.9 146.2 80.1 146.0 84.0 145.2 88.1 143.2 91.6 140.8 94.9 137.4 97.0 134.0 100.8 124.1 102.9 119.9 105.0 117.5 107.6 115.3 110.8 113.3 115.3 112.2 120.1 112.1 123.6 112.9 128.2 115.1 140.3 121.2 142.8 123.0 145.0 125.1 146.0 127.1 147.3 129.3 147.3 131.2 146.3 133.3 144.1 135.3 141.2 137.5 49.2 189.0 47.5 189.9 44.9 190.0 43.7 188.9 39.6 180.2 39.3 176.8 39.4 170.3 40.5 134.5 43.2 95.3"},
+      jeddah: {"len": 6.175, "turns": 27, "opened": 2021, "firstGp": 2021, "en": "Jeddah Corniche Circuit", "record": ["1:30.734", "Lewis Hamilton", "2021"], "feature": "沿著紅海岸邊的夜間街道賽，彎道數全年最多，但多半是高速彎，兩側護牆很近，容易出動安全車。", "featureEn": "A night street race along the Red Sea with the most corners of the year. Most are fast, with walls close by, so safety cars are common.", "d": "M109.3 148.6 100.1 121.7 99.5 121.3 99.1 121.2 97.0 121.9 96.4 121.7 95.9 121.5 95.5 121.0 95.3 120.2 95.7 118.1 97.2 113.3 97.4 112.6 97.4 111.2 96.8 107.4 94.7 95.3 94.6 92.9 94.1 92.0 92.0 91.2 91.0 90.6 90.2 89.9 89.1 88.2 88.6 86.5 88.5 84.4 88.8 82.8 89.2 81.8 90.7 79.6 91.2 78.4 91.5 77.1 91.3 75.2 90.5 71.9 89.6 70.4 89.0 69.9 87.6 69.0 86.9 68.4 86.4 67.8 86.0 66.3 86.1 60.0 86.3 58.7 87.7 56.9 88.8 56.2 91.3 55.3 92.0 54.9 92.9 53.5 93.4 50.7 93.8 48.5 94.8 45.3 95.5 43.3 96.0 40.1 96.2 37.9 96.1 35.4 95.8 25.6 95.0 13.0 94.8 12.2 94.0 11.1 93.1 10.5 91.7 10.0 90.2 10.2 89.3 10.7 88.3 11.4 87.5 12.9 87.1 15.0 87.2 16.9 87.6 18.4 89.7 22.1 90.9 23.9 91.8 26.5 92.2 28.2 92.5 30.5 92.4 32.2 92.2 34.3 91.5 36.5 90.6 38.3 89.5 40.5 88.6 42.6 88.2 44.9 88.2 46.5 88.2 47.7 87.8 48.7 87.1 49.5 86.1 50.0 83.8 50.7 82.2 52.0 81.5 53.3 81.2 54.3 80.9 56.3 80.8 58.7 80.8 60.2 80.9 62.0 81.2 63.9 82.0 66.3 84.0 70.6 85.4 74.0 86.1 76.8 86.4 79.3 86.3 81.8 86.2 83.3 86.2 86.5 86.4 87.4 86.6 88.8 87.4 91.5 88.2 93.1 89.3 94.9 91.0 97.6 92.1 99.7 93.0 101.9 93.9 105.2 94.2 107.7 94.4 110.5 94.3 113.0 94.0 115.3 93.5 118.4 93.1 119.4 92.8 120.4 92.9 121.3 93.1 122.2 93.8 123.2 94.5 123.8 96.2 125.2 97.1 126.3 97.9 127.7 99.0 132.9 99.0 134.3 98.5 135.9 97.4 138.0 93.7 145.1 92.9 147.3 92.2 149.9 91.9 151.7 91.8 153.3 92.1 157.0 93.1 160.7 93.7 163.0 94.3 165.2 95.1 167.9 96.4 170.7 98.2 174.1 99.5 176.0 101.2 178.1 103.5 180.7 106.4 183.4 109.2 185.3 115.0 189.3 116.6 190.0 117.7 189.7 118.6 189.1 119.2 188.1 119.2 187.0 117.7 180.2 114.7 166.1 113.2 160.7 111.8 156.2 109.3 148.6"},
+      algarve: {"len": 4.653, "turns": 15, "opened": 2008, "firstGp": 2020, "en": "Algarve International Circuit", "record": ["1:18.750", "Lewis Hamilton", "2020"], "feature": "起伏像雲霄飛車，許多彎道是看不到出口的盲彎。2020、2021 年辦過 F1，2027 年重返賽曆。", "featureEn": "A rollercoaster of elevation changes and blind corners. It hosted F1 in 2020 and 2021 and returns to the calendar in 2027.", "d": "M64.2 85.6 50.4 38.1 47.3 26.8 47.2 25.3 47.9 24.0 49.4 22.6 51.2 21.4 59.9 14.9 66.1 10.6 68.1 10.0 69.8 10.1 89.5 14.9 90.6 15.9 91.0 17.0 91.1 18.0 90.8 19.3 89.6 20.4 78.4 27.1 76.7 28.5 75.3 30.5 74.8 31.8 74.3 33.9 74.5 37.2 96.0 112.5 97.1 115.9 98.5 117.1 100.1 117.1 101.5 116.3 102.4 114.8 102.7 111.9 105.0 89.8 105.3 85.4 104.7 80.3 103.7 76.8 102.3 73.6 91.4 52.8 90.8 50.5 91.0 48.0 91.8 45.8 93.7 43.2 102.1 33.2 103.4 32.7 104.8 32.5 106.9 32.9 108.6 34.1 109.4 35.5 116.0 81.1 116.5 83.1 117.5 85.6 118.5 87.7 120.9 90.2 124.2 92.5 146.5 104.0 148.3 105.8 150.5 108.9 152.5 114.1 152.8 116.2 152.5 118.0 151.7 119.1 150.3 120.4 126.5 127.7 125.0 128.5 122.7 130.3 120.4 132.9 118.7 136.1 117.8 139.8 115.0 158.9 115.2 160.7 116.2 162.0 117.7 163.5 120.0 163.8 121.9 163.4 122.7 162.8 137.6 144.8 139.7 143.7 142.0 143.3 144.8 143.9 147.2 146.1 148.9 148.4 149.6 150.1 150.3 153.6 150.2 155.6 149.8 157.9 148.7 160.2 145.8 164.3 130.8 182.3 127.6 185.1 124.7 187.0 122.4 188.1 118.8 189.3 115.4 190.0 111.2 190.0 107.8 189.5 104.5 188.6 101.2 187.0 97.8 185.1 95.1 182.5 92.8 179.8 90.4 176.3 64.7 87.1 64.2 85.6"},
+      istanbul: {"len": 5.338, "turns": 14, "opened": 2005, "firstGp": 2005, "en": "Istanbul Park", "record": ["1:24.770", "Juan Pablo Montoya", "2005"], "feature": "逆時針賽道，最有名的是連續多個頂點的高速左彎 8 號彎。2021 年之後首度重返賽曆。", "featureEn": "An anti-clockwise track famous for Turn 8, a fast left-hander with several apexes. Back on the calendar for the first time since 2021.", "d": "M73.4 169.1 101.2 162.9 103.4 161.9 104.4 160.0 104.1 158.3 102.3 150.9 101.3 147.0 101.3 144.1 102.0 139.9 104.5 135.4 108.7 131.4 117.1 126.5 121.9 124.4 127.9 122.4 139.0 120.3 146.0 120.0 150.0 120.0 155.6 120.8 158.0 120.4 160.7 119.2 163.2 116.7 164.5 113.7 165.1 110.9 163.9 101.7 164.2 99.9 165.4 98.7 167.4 98.7 173.4 99.4 178.6 99.4 181.4 98.7 182.7 97.2 183.0 95.5 181.5 87.4 180.6 85.6 178.7 84.2 133.4 61.2 130.6 59.0 129.6 56.9 129.6 54.9 130.2 53.2 131.5 51.8 135.3 49.5 138.5 48.7 141.3 48.6 155.1 51.1 166.6 53.8 172.3 55.5 175.2 56.1 177.0 55.6 186.0 50.6 187.1 49.1 190.0 40.4 190.0 38.2 189.1 36.2 185.7 30.3 182.6 26.8 177.9 22.2 175.7 21.2 172.5 21.0 168.0 21.5 110.6 38.6 107.3 40.4 106.1 41.9 106.3 43.9 108.4 47.3 109.8 50.2 109.8 53.4 91.5 110.0 89.3 113.0 85.7 116.3 11.7 156.4 10.3 157.9 10.0 159.9 10.3 161.7 11.9 163.6 13.5 164.2 18.4 163.8 19.8 164.4 20.5 165.5 20.3 167.8 18.9 176.3 19.1 177.9 20.3 179.0 21.9 179.0 73.4 169.1"},
       1: {"len": 5.278, "turns": 14, "opened": 1953, "firstGp": 1996, "en": "Albert Park Circuit", "record": ["1:19.813", "Charles Leclerc", "2024"], "feature": "環繞墨爾本公園湖畔的半街道賽道，平時是公共道路。路面灰塵多、抓地力隨週末逐漸提升，常是賽季開幕站。", "featureEn": "A semi-street circuit around the lake in Melbourne’s Albert Park, made of public roads the rest of the year. Dusty at first, with grip improving through the weekend; often the season opener.", "d": "M84.6 142.9 75.6 133.9 62.1 120.2 61.3 119.4 61.0 118.3 61.1 117.8 61.3 117.4 61.7 116.3 62.5 114.9 63.0 113.2 63.2 111.1 63.3 109.6 62.8 106.5 62.2 105.0 61.3 103.4 60.2 102.1 57.8 99.7 55.0 97.1 51.0 93.3 46.1 88.1 44.2 86.0 39.0 79.4 36.4 76.0 33.7 71.8 28.6 62.8 27.3 60.3 26.6 58.4 26.7 57.3 27.1 56.6 28.2 56.1 31.8 55.4 38.7 54.0 39.5 53.7 40.0 53.4 40.3 52.9 40.8 51.4 40.9 49.9 40.4 36.5 40.3 31.6 40.4 31.2 41.8 29.5 43.2 28.5 53.4 21.1 55.6 19.8 66.1 15.5 70.1 14.1 73.7 11.9 76.4 10.2 77.7 10.0 78.6 10.0 79.5 10.5 80.7 11.9 82.2 13.2 84.1 14.6 86.6 15.5 89.9 15.9 92.8 16.1 95.3 16.4 98.1 17.4 100.5 18.6 103.2 20.6 105.0 22.2 106.8 24.6 108.5 27.5 109.5 30.5 110.1 32.8 110.4 34.7 112.8 48.2 112.9 49.9 112.6 51.9 111.9 54.0 111.2 55.8 109.8 57.7 108.5 59.3 107.1 61.2 106.4 62.6 105.8 64.1 105.3 65.9 102.5 80.7 102.3 82.5 102.2 84.7 102.2 86.6 102.4 90.2 102.8 93.0 103.5 96.2 104.5 99.2 105.7 101.9 106.9 104.3 109.1 107.6 110.5 109.7 113.3 112.7 122.6 121.0 124.1 122.2 125.5 122.9 126.5 123.4 128.5 124.0 130.4 124.2 132.7 124.1 134.7 124.1 136.8 124.0 138.5 124.0 139.9 124.4 141.4 125.1 142.4 125.7 144.2 127.3 154.5 136.0 158.3 139.2 160.2 141.5 161.6 143.1 163.1 145.5 164.6 149.1 166.2 153.6 170.3 167.7 172.7 176.6 173.2 179.1 173.4 180.4 173.4 181.1 172.8 181.5 170.9 182.2 161.7 185.9 152.3 189.7 151.5 189.9 150.3 190.0 148.9 189.9 147.4 189.3 145.9 188.3 145.0 187.5 144.2 186.1 138.6 175.8 135.2 170.3 134.7 169.6 134.3 169.1 133.8 169.0 133.0 168.9 132.4 169.3 126.3 176.2 125.5 177.0 124.6 177.5 123.4 178.0 122.4 178.2 121.5 178.2 120.4 178.0 118.9 177.5 117.8 176.7 117.3 176.2 84.6 142.9", "p": ""},
       2: {"len": 5.451, "turns": 16, "opened": 2004, "firstGp": 2004, "en": "Shanghai International Circuit", "record": ["1:32.238", "Michael Schumacher", "2004"], "feature": "以中文「上」字為設計概念。第一彎是不斷收緊的超長右彎，後段有 1.2 公里長直線，是超車熱點。", "featureEn": "Designed around the Chinese character 上 (“shang”). Turn 1 is a long, ever-tightening right-hander, and a 1.2 km back straight makes a prime overtaking spot.", "d": "M57.7 162.4 44.2 165.8 41.7 166.1 38.8 166.1 36.1 165.2 34.3 164.4 31.9 162.9 30.2 161.3 28.8 159.6 27.8 157.5 27.0 155.4 26.9 153.2 27.0 150.6 27.3 148.7 27.9 146.9 29.0 145.2 30.5 143.9 33.8 142.4 36.9 142.4 39.2 143.3 40.2 144.4 40.9 145.6 41.0 147.2 40.5 149.5 39.5 152.9 39.2 154.4 39.8 155.9 41.2 157.4 43.6 158.3 46.3 157.8 47.7 156.9 48.6 155.3 49.4 153.8 50.2 151.7 50.7 149.4 50.9 146.8 50.5 144.6 49.1 142.1 48.2 140.6 45.5 137.2 38.2 129.5 32.6 122.1 28.0 117.1 22.2 110.6 20.4 107.5 19.6 105.3 13.6 87.8 11.7 82.5 10.1 77.4 10.0 76.1 10.7 75.0 12.2 74.4 14.8 74.9 17.4 76.6 19.7 78.5 21.9 80.8 25.0 84.1 27.8 88.1 32.6 96.5 39.0 107.8 41.1 111.0 43.1 113.4 45.4 115.7 48.2 117.1 51.1 118.2 54.0 118.8 57.5 118.8 60.6 118.2 63.5 117.1 66.5 115.3 69.3 113.0 71.5 110.4 73.9 105.2 77.6 97.3 79.2 95.0 80.9 93.3 82.9 92.1 86.0 90.8 88.9 90.6 91.4 90.8 93.6 91.6 95.6 92.9 97.0 94.1 98.2 95.5 104.3 107.4 105.8 109.0 107.6 109.5 109.4 109.2 110.9 108.6 117.1 100.5 117.9 98.9 117.9 97.4 117.4 95.9 102.4 70.5 93.1 55.4 82.9 38.5 81.5 38.0 80.0 38.4 78.7 39.6 77.2 41.3 75.7 43.2 74.3 44.1 72.5 44.7 70.7 44.3 68.9 42.7 66.7 40.3 65.7 38.4 65.0 36.6 64.7 34.0 64.8 31.6 65.3 29.3 66.0 27.2 68.0 24.6 69.9 23.1 72.5 21.9 75.3 21.3 77.6 21.1 80.3 21.2 83.8 22.1 86.2 23.1 88.6 24.4 91.9 27.5 94.8 31.6 126.1 79.6 145.7 109.2 155.9 124.6 164.8 138.5 176.6 156.2 189.3 174.7 190.0 176.3 189.9 177.8 188.8 178.9 187.1 178.8 183.6 177.1 181.5 175.6 179.2 173.9 155.0 140.9 153.9 140.2 151.9 140.1 121.6 147.3 57.7 162.4", "p": ""},
       3: {"len": 5.807, "turns": 18, "opened": 1962, "firstGp": 1987, "en": "Suzuka Circuit", "record": ["1:30.965", "Andrea Kimi Antonelli", "2025"], "feature": "全年唯一的「8 字形」交叉賽道。開頭的 S 彎連續轉向極考驗車身平衡，130R 高速彎是車手最愛的彎道之一。", "featureEn": "The only figure-of-eight circuit on the calendar. The opening Esses test a car’s balance, and the high-speed 130R is a driver favourite.", "d": "M163.7 103.3 174.8 116.6 187.8 132.6 189.0 134.2 189.7 136.0 190.0 137.6 190.0 139.1 189.8 140.3 188.3 145.0 187.5 146.2 186.5 147.2 185.6 147.7 184.0 148.1 182.6 148.0 181.0 147.5 179.5 146.3 178.0 144.0 170.4 132.3 168.9 131.0 167.7 130.6 165.8 130.3 161.8 130.3 159.8 129.7 158.4 128.7 157.4 127.4 156.9 126.2 155.1 119.4 154.3 117.7 153.2 116.2 151.8 115.2 150.0 114.3 148.2 114.0 143.6 113.9 141.5 113.5 140.1 112.8 138.5 111.7 137.4 110.0 136.8 108.4 136.5 106.8 136.5 105.3 136.8 104.1 139.0 97.9 139.4 96.6 139.4 95.0 139.2 93.9 138.6 92.3 137.7 91.0 136.0 89.8 133.9 88.6 131.5 87.4 129.3 86.5 127.7 86.1 125.4 85.7 122.9 85.7 120.9 85.7 119.2 86.2 117.8 86.8 115.7 87.7 113.4 88.9 110.9 91.0 108.9 93.2 100.4 103.4 100.0 104.0 98.6 104.3 86.3 105.4 85.5 105.3 84.6 104.8 84.3 103.8 84.2 103.0 82.3 95.3 79.8 80.8 79.3 78.1 79.2 76.8 79.3 75.4 79.6 73.9 80.2 72.4 80.8 71.0 82.8 66.4 83.0 65.7 82.8 65.1 82.5 64.5 81.8 64.0 81.1 63.8 80.4 63.8 79.5 64.4 78.9 65.4 76.0 70.4 73.6 74.2 72.1 76.4 70.8 77.9 69.7 78.8 67.8 80.3 65.8 81.4 63.7 82.0 60.1 82.5 56.7 82.7 54.1 82.5 51.0 81.8 47.7 80.9 43.9 79.5 41.5 78.4 39.4 77.1 37.5 75.7 35.5 73.8 33.4 71.5 32.0 69.5 30.7 67.3 27.7 59.1 26.0 55.5 25.2 54.0 24.0 53.0 22.5 52.3 20.8 51.9 18.6 52.0 16.6 52.3 14.7 52.7 12.8 53.5 11.3 54.7 10.4 56.2 10.0 57.6 10.1 59.4 10.5 60.8 11.1 62.2 12.2 63.3 14.3 65.3 16.8 67.4 19.4 69.7 22.6 72.1 26.2 74.6 30.0 76.9 34.2 78.9 37.9 80.8 41.8 82.3 48.1 84.5 54.9 87.2 63.3 90.1 71.5 92.7 77.3 94.7 84.6 97.5 86.3 97.9 88.0 98.0 89.8 97.6 91.5 97.2 94.7 96.0 97.5 94.5 99.9 93.0 102.4 91.1 107.1 86.7 113.5 80.8 115.3 79.3 116.5 78.4 117.7 77.6 118.5 77.2 119.0 77.1 119.5 77.4 121.0 78.6 122.0 79.5 122.9 79.8 123.7 79.6 124.6 79.0 126.1 77.6 127.9 76.3 129.8 75.5 132.2 75.3 134.4 75.4 136.7 75.9 139.0 76.8 141.0 77.8 143.5 79.5 145.7 81.5 148.0 84.1 163.7 103.3", "p": "M128.5 76.0 129.8 75.7 130.8 75.7 131.9 75.7 133.1 75.8 135.1 76.4 136.6 76.9 136.9 77.1 138.9 78.0 140.1 78.8 141.7 79.8 143.0 80.7 143.8 81.5 144.7 82.4 145.5 83.2 147.2 85.2 153.5 92.8 169.3 112.1 171.7 114.7 172.3 115.4 174.5 117.7 178.7 122.2 180.7 124.3 182.5 126.1 186.0 130.4"},
@@ -2235,6 +2290,8 @@
       22: {"len": 5.38, "turns": 16, "opened": 2004, "firstGp": 2021, "en": "Lusail International Circuit", "record": ["1:22.384", "Lando Norris", "2024"], "feature": "原本是摩托車賽道，高速彎連綿，對輪胎負荷極大。夜間比賽，沙漠沙塵會影響抓地力。", "featureEn": "Originally a motorcycle track, with flowing high-speed corners that punish the tyres. Raced at night, with desert sand affecting grip.", "d": "M50.5 118.9 31.7 84.4 24.3 71.0 23.8 68.5 24.1 65.9 25.0 63.9 26.5 62.4 28.8 61.1 31.4 60.7 33.8 61.1 52.7 72.5 54.5 73.0 56.8 73.1 59.6 72.3 61.8 70.2 63.0 68.0 63.3 65.7 62.9 49.3 63.2 47.1 63.9 45.1 64.8 43.3 66.1 41.8 92.9 12.0 94.4 10.8 96.7 10.2 98.9 10.0 101.1 10.6 102.9 11.6 110.9 19.2 111.7 20.8 112.1 23.1 112.1 25.0 111.5 26.9 110.4 28.6 92.9 47.7 92.2 49.1 92.1 50.6 92.5 52.0 93.4 53.0 94.6 53.8 96.4 54.0 97.6 53.6 99.2 52.9 129.6 40.7 131.6 40.5 134.1 40.9 136.2 41.8 137.8 43.4 138.8 45.5 139.2 47.5 139.1 49.3 138.5 51.0 137.3 53.0 136.2 54.0 133.9 55.9 131.2 58.9 129.0 62.0 127.2 65.2 125.7 69.1 124.9 71.7 124.0 76.2 123.2 78.2 121.9 79.8 120.5 80.9 118.6 81.7 101.3 85.9 99.8 86.8 98.6 87.9 98.0 89.6 97.7 91.2 98.0 93.7 99.9 96.2 103.1 99.4 108.1 103.2 113.3 106.2 118.6 108.1 123.9 109.2 129.0 109.7 134.7 109.1 160.5 106.2 162.9 106.7 165.7 108.0 167.8 109.7 169.7 112.3 175.7 123.5 176.2 125.4 176.2 127.2 176.0 129.0 174.7 131.3 165.4 146.4 164.2 147.5 162.5 148.3 160.7 148.8 158.3 148.8 128.5 142.7 126.4 142.7 124.3 143.4 122.5 144.6 121.2 146.2 100.5 186.5 98.8 188.4 97.0 189.6 94.2 190.0 92.2 189.8 90.1 188.9 88.1 187.1 50.5 118.9", "p": "M82.8 174.2 82.3 172.8 81.7 171.2 81.2 170.2 80.7 169.1 70.5 150.7 46.1 106.3 42.0 98.8 41.6 98.0 41.1 97.2 40.4 96.2 39.8 95.3 39.1 94.3 38.4 93.4 37.5 92.3 37.0 91.8 36.6 91.3 36.2 90.8 35.8 90.3 30.6 80.9 30.4 80.6 30.2 80.4 29.9 80.2 29.5 80.0M108.5 171.5 108.0 171.5 107.4 171.6 106.9 171.8 106.5 172.0 106.1 172.4 105.7 172.8 105.4 173.2 99.8 184.3 99.5 184.9 99.2 185.5 98.7 186.1 98.2 186.7 97.6 187.1 96.9 187.5 96.3 187.8 95.7 188.0 95.0 188.1 94.3 188.1 93.6 188.0 92.8 187.9 92.2 187.6 91.6 187.3 91.1 187.0 90.6 186.6 90.1 186.1 89.7 185.6 89.3 185.0 88.8 184.2 82.8 174.2"},
       23: {"len": 5.281, "turns": 16, "opened": 2009, "firstGp": 2009, "en": "Yas Marina Circuit", "record": ["1:25.637", "Kevin Magnussen", "2024"], "feature": "傳統的賽季收官站，黃昏開賽、夜間結束。維修區出口從賽道下方的隧道穿過，是 F1 少見的設計。", "featureEn": "The traditional season finale, starting at dusk and finishing under lights. The pit exit runs through a tunnel under the track, a rare design in F1.", "d": "M99.0 110.8 124.0 107.4 125.3 107.0 126.3 106.0 127.0 104.5 127.1 103.1 126.7 101.6 122.7 84.6 122.1 82.7 121.1 81.4 119.5 80.1 118.2 79.4 111.1 77.2 108.8 76.0 107.0 74.8 105.4 73.3 104.2 71.9 103.4 70.7 102.3 68.1 101.9 66.2 101.9 64.0 102.3 61.5 103.1 58.9 104.9 52.1 105.5 47.1 105.5 43.5 105.2 40.4 103.3 24.5 102.0 14.5 101.7 13.3 101.5 12.4 100.7 11.4 99.4 10.4 98.7 10.1 97.8 10.0 96.9 10.1 96.0 10.5 95.3 11.2 94.9 11.8 94.4 12.9 92.9 17.5 91.4 24.2 78.9 61.5 74.0 76.0 71.3 84.1 69.2 90.3 67.1 98.1 62.6 112.4 58.4 125.3 57.9 126.5 57.8 127.4 57.9 128.0 58.4 128.5 59.4 128.6 63.4 128.1 64.3 128.1 65.0 128.9 67.3 137.5 67.7 139.2 69.2 142.7 70.5 145.3 73.3 149.4 76.5 153.1 80.5 156.5 97.5 170.0 101.4 173.1 104.5 175.3 108.5 177.9 112.0 180.0 117.7 182.7 122.9 185.0 130.6 188.7 133.9 190.0 135.7 190.0 137.7 189.6 139.5 188.6 140.4 187.7 141.0 186.7 141.7 185.4 142.0 184.1 142.2 182.9 142.1 180.9 141.7 179.4 141.1 178.0 140.3 176.8 139.1 175.6 137.6 174.7 136.1 174.0 133.8 173.7 115.9 172.2 113.6 171.9 112.7 171.7 111.7 171.3 102.1 165.3 101.1 164.6 100.4 163.8 99.7 162.0 97.5 151.5 97.6 150.7 98.1 150.1 98.9 149.9 106.9 148.7 107.9 148.3 108.5 148.0 109.1 147.3 109.7 146.1 109.9 144.6 109.9 137.4 109.3 136.1 108.6 135.4 107.5 135.0 106.0 134.7 104.7 134.5 103.0 134.4 101.3 134.5 84.6 137.1 83.2 137.2 81.3 137.2 79.5 136.8 78.3 136.4 77.5 135.7 76.6 134.8 72.1 126.5 69.7 122.6 69.2 121.5 68.9 120.0 68.7 118.7 68.7 117.2 69.0 116.2 69.6 115.4 70.3 115.0 72.1 114.7 99.0 110.8", "p": "M125.3 103.3 125.1 102.9 125.0 102.6 124.9 102.2 122.7 93.4 121.7 88.5 121.5 87.6 121.1 86.8 120.7 86.1 120.3 85.4 119.8 84.7 119.2 84.0 118.7 83.5 118.0 82.9 116.5 81.9 111.0 78.4 107.3 75.9 106.4 75.3 105.5 74.5 104.7 73.6 104.1 72.9 103.6 72.0 103.5 71.8 103.2 71.1 102.9 70.5 102.6 69.7M72.3 126.9 71.9 125.5 71.4 124.5 70.2 122.3 69.8 121.4 69.6 120.6 69.5 119.7 69.4 119.2 69.4 119.0 69.5 118.5 69.6 118.1 69.9 117.6 70.3 117.1 70.8 116.7 71.4 116.4 72.2 116.2 82.8 114.7 89.4 113.9 110.2 110.9 120.7 109.3M120.7 109.3 126.3 108.6 126.7 108.5 127.2 108.3 127.6 108.1 127.9 107.7 128.1 107.3 128.2 106.9 128.3 106.5 128.2 106.0 128.1 105.6 127.8 105.2 127.5 104.9 126.4 104.2 125.7 103.7 125.3 103.3"}
     };
+    // 目前賽季每一站對應的賽道
+    const trackMaps = Object.fromEntries(fallbackSchedule.map((r) => [r.round, trackLibrary[r.track]]));
 
     // 歷屆世界冠軍：[年份, driverId, 英文名, 國籍, 車手所屬車隊, 當年車隊冠軍]（資料來源：Jolpica F1 API）
     const championList = [[1950, "farina", "Nino Farina", "Italian", "Alfa Romeo", null], [1951, "fangio", "Juan Fangio", "Argentine", "Alfa Romeo", null], [1952, "ascari", "Alberto Ascari", "Italian", "Ferrari", null], [1953, "ascari", "Alberto Ascari", "Italian", "Ferrari", null], [1954, "fangio", "Juan Fangio", "Argentine", "Mercedes", null], [1955, "fangio", "Juan Fangio", "Argentine", "Mercedes", null], [1956, "fangio", "Juan Fangio", "Argentine", "Ferrari", null], [1957, "fangio", "Juan Fangio", "Argentine", "Maserati", null], [1958, "hawthorn", "Mike Hawthorn", "British", "Ferrari", "Vanwall"], [1959, "jack_brabham", "Jack Brabham", "Australian", "Cooper-Climax", "Cooper-Climax"], [1960, "jack_brabham", "Jack Brabham", "Australian", "Cooper-Climax", "Cooper-Climax"], [1961, "phil_hill", "Phil Hill", "American", "Ferrari", "Ferrari"], [1962, "hill", "Graham Hill", "British", "BRM", "BRM"], [1963, "clark", "Jim Clark", "British", "Lotus-Climax", "Lotus-Climax"], [1964, "surtees", "John Surtees", "British", "Ferrari", "Ferrari"], [1965, "clark", "Jim Clark", "British", "Lotus-Climax", "Lotus-Climax"], [1966, "jack_brabham", "Jack Brabham", "Australian", "Brabham-Repco", "Brabham-Repco"], [1967, "hulme", "Denny Hulme", "New Zealander", "Brabham-Repco", "Brabham-Repco"], [1968, "hill", "Graham Hill", "British", "Lotus-Ford", "Lotus-Ford"], [1969, "stewart", "Jackie Stewart", "British", "Matra-Ford", "Matra-Ford"], [1970, "rindt", "Jochen Rindt", "Austrian", "Team Lotus", "Team Lotus"], [1971, "stewart", "Jackie Stewart", "British", "Tyrrell", "Tyrrell"], [1972, "emerson_fittipaldi", "Emerson Fittipaldi", "Brazilian", "Team Lotus", "Team Lotus"], [1973, "stewart", "Jackie Stewart", "British", "Tyrrell", "Team Lotus"], [1974, "emerson_fittipaldi", "Emerson Fittipaldi", "Brazilian", "McLaren", "McLaren"], [1975, "lauda", "Niki Lauda", "Austrian", "Ferrari", "Ferrari"], [1976, "hunt", "James Hunt", "British", "McLaren", "Ferrari"], [1977, "lauda", "Niki Lauda", "Austrian", "Ferrari", "Ferrari"], [1978, "mario_andretti", "Mario Andretti", "American", "Team Lotus", "Team Lotus"], [1979, "scheckter", "Jody Scheckter", "South African", "Ferrari", "Ferrari"], [1980, "jones", "Alan Jones", "Australian", "Williams", "Williams"], [1981, "piquet", "Nelson Piquet", "Brazilian", "Brabham", "Williams"], [1982, "keke_rosberg", "Keke Rosberg", "Finnish", "Williams", "Ferrari"], [1983, "piquet", "Nelson Piquet", "Brazilian", "Brabham", "Ferrari"], [1984, "lauda", "Niki Lauda", "Austrian", "McLaren", "McLaren"], [1985, "prost", "Alain Prost", "French", "McLaren", "McLaren"], [1986, "prost", "Alain Prost", "French", "McLaren", "Williams"], [1987, "piquet", "Nelson Piquet", "Brazilian", "Williams", "Williams"], [1988, "senna", "Ayrton Senna", "Brazilian", "McLaren", "McLaren"], [1989, "prost", "Alain Prost", "French", "McLaren", "McLaren"], [1990, "senna", "Ayrton Senna", "Brazilian", "McLaren", "McLaren"], [1991, "senna", "Ayrton Senna", "Brazilian", "McLaren", "McLaren"], [1992, "mansell", "Nigel Mansell", "British", "Williams", "Williams"], [1993, "prost", "Alain Prost", "French", "Williams", "Williams"], [1994, "michael_schumacher", "Michael Schumacher", "German", "Benetton", "Williams"], [1995, "michael_schumacher", "Michael Schumacher", "German", "Benetton", "Benetton"], [1996, "damon_hill", "Damon Hill", "British", "Williams", "Williams"], [1997, "villeneuve", "Jacques Villeneuve", "Canadian", "Williams", "Williams"], [1998, "hakkinen", "Mika Häkkinen", "Finnish", "McLaren", "McLaren"], [1999, "hakkinen", "Mika Häkkinen", "Finnish", "McLaren", "Ferrari"], [2000, "michael_schumacher", "Michael Schumacher", "German", "Ferrari", "Ferrari"], [2001, "michael_schumacher", "Michael Schumacher", "German", "Ferrari", "Ferrari"], [2002, "michael_schumacher", "Michael Schumacher", "German", "Ferrari", "Ferrari"], [2003, "michael_schumacher", "Michael Schumacher", "German", "Ferrari", "Ferrari"], [2004, "michael_schumacher", "Michael Schumacher", "German", "Ferrari", "Ferrari"], [2005, "alonso", "Fernando Alonso", "Spanish", "Renault", "Renault"], [2006, "alonso", "Fernando Alonso", "Spanish", "Renault", "Renault"], [2007, "raikkonen", "Kimi Räikkönen", "Finnish", "Ferrari", "Ferrari"], [2008, "hamilton", "Lewis Hamilton", "British", "McLaren", "Ferrari"], [2009, "button", "Jenson Button", "British", "Brawn", "Brawn"], [2010, "vettel", "Sebastian Vettel", "German", "Red Bull", "Red Bull"], [2011, "vettel", "Sebastian Vettel", "German", "Red Bull", "Red Bull"], [2012, "vettel", "Sebastian Vettel", "German", "Red Bull", "Red Bull"], [2013, "vettel", "Sebastian Vettel", "German", "Red Bull", "Red Bull"], [2014, "hamilton", "Lewis Hamilton", "British", "Mercedes", "Mercedes"], [2015, "hamilton", "Lewis Hamilton", "British", "Mercedes", "Mercedes"], [2016, "rosberg", "Nico Rosberg", "German", "Mercedes", "Mercedes"], [2017, "hamilton", "Lewis Hamilton", "British", "Mercedes", "Mercedes"], [2018, "hamilton", "Lewis Hamilton", "British", "Mercedes", "Mercedes"], [2019, "hamilton", "Lewis Hamilton", "British", "Mercedes", "Mercedes"], [2020, "hamilton", "Lewis Hamilton", "British", "Mercedes", "Mercedes"], [2021, "max_verstappen", "Max Verstappen", "Dutch", "Red Bull", "Mercedes"], [2022, "max_verstappen", "Max Verstappen", "Dutch", "Red Bull", "Red Bull"], [2023, "max_verstappen", "Max Verstappen", "Dutch", "Red Bull", "Red Bull"], [2024, "max_verstappen", "Max Verstappen", "Dutch", "Red Bull", "McLaren"], [2025, "norris", "Lando Norris", "British", "McLaren", "McLaren"], [2026, "antonelli", "Andrea Kimi Antonelli", "Italian", "Mercedes", "Mercedes"]];
@@ -2244,7 +2301,7 @@
     const legendDrivers = [{"id": "fangio", "zh": "Fangio", "en": "Juan Manuel Fangio", "flag": "🇦🇷", "years": "1950–1958", "bio": "F1 第一代王者。他在 1950 年代替 Alfa Romeo、Mercedes、Ferrari、Maserati 四支不同車隊奪冠，總是開著當時最好的車，也總能把它開到極限。", "ach": ["5 屆世界冠軍（1951、1954–1957），紀錄保持近半世紀", "史上唯一用 4 支不同車隊拿下冠軍的車手", "生涯勝率約 46%，至今仍是 F1 史上最高"], "titles": 5, "wins": 24, "entries": 58, "img": "Fangio_in_1955_(cropped).jpg"}, {"id": "clark", "zh": "Clark", "en": "Jim Clark", "flag": "🇬🇧", "years": "1960–1968", "bio": "蘇格蘭農家出身的天才，與 Lotus 車隊老闆 Chapman 合作無間，以極度平順的駕駛風格聞名。1968 年在德國霍根海姆的 F2 比賽中意外身亡，年僅 32 歲。", "ach": ["2 屆世界冠軍（1963、1965）", "1965 年同時拿下 F1 冠軍與美國印第安納波利斯 500", "被許多車手視為史上最有天賦的車手之一"], "titles": 2, "wins": 25, "entries": 73, "img": "Jim_Clark_in_1963_(cropped).JPG"}, {"id": "stewart", "zh": "Stewart", "en": "Jackie Stewart", "flag": "🇬🇧", "years": "1965–1973", "bio": "「飛翔的蘇格蘭人」。除了三座冠軍，他更大的影響是推動賽車安全：護欄、醫療中心、全罩式安全帽，許多今日的安全標準都從他開始。", "ach": ["3 屆世界冠軍（1969、1971、1973）", "1960 年代末起帶頭推動賽道安全改革", "退役後成立車隊，後來演變為今日的 Red Bull 車隊"], "titles": 3, "wins": 27, "entries": 100, "img": "Jackie_Stewart_at_the_2014_WEC_Silverstone_round.jpg"}, {"id": "lauda", "zh": "Lauda", "en": "Niki Lauda", "flag": "🇦🇹", "years": "1971–1985", "bio": "1976 年在紐柏林賽道嚴重燒傷、一度命危，僅僅 6 週後就重返賽場。電影《決戰終點線》（Rush）講的就是他與 Hunt 那一年的冠軍之爭。", "ach": ["3 屆世界冠軍（1975、1977、1984）", "1984 年以 0.5 分險勝隊友 Prost，是史上最小冠軍分差", "退役後擔任 Mercedes 車隊非執行董事，見證 Mercedes 霸業"], "titles": 3, "wins": 25, "entries": 173, "img": "Lauda_at_1982_Dutch_Grand_Prix.jpg"}, {"id": "prost", "zh": "Prost", "en": "Alain Prost", "flag": "🇫🇷", "years": "1980–1993", "bio": "綽號「教授」，以精算、省胎、穩定著稱。與 Senna 在 McLaren 的隊友對決是 F1 史上最經典的對手戲。", "ach": ["4 屆世界冠軍（1985、1986、1989、1993）", "1988 年與 Senna 聯手讓 McLaren 在 16 站中贏下 15 站", "曾是 F1 史上最多勝紀錄保持人"], "titles": 4, "wins": 51, "entries": 202, "img": "Festival_automobile_international_2015_-_Photocall_-_065_(cropped3).jpg"}, {"id": "senna", "zh": "Senna", "en": "Ayrton Senna", "flag": "🇧🇷", "years": "1984–1994", "bio": "巴西國民英雄，排位賽速度與雨戰能力無人能及。1994 年聖馬利諾大獎賽在伊莫拉的事故中不幸身亡，這場悲劇徹底改變了 F1 的安全規範。", "ach": ["3 屆世界冠軍（1988、1990、1991）", "65 次桿位，紀錄維持到 2006 年才被 Schumacher 打破", "摩納哥 6 勝，至今仍是該站最多勝"], "titles": 3, "wins": 41, "entries": 161, "img": "Ayrton_Senna_Pesawat_RC_Cropped.jpg"}, {"id": "michael_schumacher", "zh": "Schumacher", "en": "Michael Schumacher", "flag": "🇩🇪", "years": "1991–2006、2010–2012", "bio": "2000～2004 年與 Ferrari 締造五連霸，把車隊帶出長達 21 年的冠軍荒。他的體能訓練與團隊經營方式，定義了現代 F1 車手的樣貌。", "ach": ["7 屆世界冠軍（1994、1995、2000–2004）", "2002 年每一站都站上頒獎台", "91 勝，曾是史上最多勝紀錄保持人"], "titles": 7, "wins": 91, "entries": 308, "img": "Michael_Schumacher,_September_2005.jpg"}, {"id": "hakkinen", "zh": "Häkkinen", "en": "Mika Häkkinen", "flag": "🇫🇮", "years": "1991–2001", "bio": "1995 年在澳洲練習賽重傷、頭骨破裂，康復後在 McLaren 與 Schumacher 展開世紀對決，是 Schumacher 公開承認最尊敬的對手。", "ach": ["2 屆世界冠軍（1998、1999）", "2000 年比利時站在斯帕一次超越兩台車的經典超車", "芬蘭「冰人」車手傳統的代表人物"], "titles": 2, "wins": 20, "entries": 163, "img": "Mika_Häkkinen_Champions_for_Charity_2016-07-27.jpg"}, {"id": "raikkonen", "zh": "Räikkönen", "en": "Kimi Räikkönen", "flag": "🇫🇮", "years": "2001–2009、2012–2021", "bio": "話少、直率的「冰人」，無線電名言「Leave me alone, I know what I'm doing」廣為流傳。是 Ferrari 至今最後一位車手冠軍。", "ach": ["1 屆世界冠軍（2007），最後一站逆轉奪冠", "生涯出賽超過 350 場，退役時為史上最多", "曾跨足世界拉力錦標賽（WRC）"], "titles": 1, "wins": 21, "entries": 352, "img": "F12019_Schloss_Gabelhofen_(22)_(cropped).jpg"}, {"id": "alonso", "zh": "Alonso", "en": "Fernando Alonso", "flag": "🇪🇸", "years": "2001–2018、2021–", "bio": "終結 Schumacher 王朝的人，24 歲時成為當時最年輕的世界冠軍。年過 40 仍在 F1 前段競爭，是史上出賽最多的車手。", "ach": ["2 屆世界冠軍（2005、2006，Renault）", "史上出賽場次最多的 F1 車手", "跨界拿下利曼 24 小時耐力賽冠軍與世界耐力錦標賽冠軍"], "titles": 2, "wins": 32, "entries": 451, "img": "Alonso-68_(24710447098).jpg"}, {"id": "vettel", "zh": "Vettel", "en": "Sebastian Vettel", "flag": "🇩🇪", "years": "2007–2022", "bio": "Red Bull 王朝的核心，2010～2013 年四連霸。2008 年替 Racing Bulls 在蒙札拿下首勝，當時是史上最年輕分站冠軍。退役後投入環保與社會議題。", "ach": ["4 屆世界冠軍（2010–2013）", "2010 年以 23 歲成為最年輕世界冠軍，直到 2026 年才被 Antonelli 打破", "2013 年創下單季 9 連勝紀錄"], "titles": 4, "wins": 53, "entries": 300, "img": "Sebastian_Vettel_at_the_2026_Italian_Grand_Prix_(cropped).jpg"}, {"id": "hamilton", "zh": "Hamilton", "en": "Lewis Hamilton", "flag": "🇬🇧", "years": "2007–", "bio": "史上最成功的車手之一，新秀年就只差 1 分奪冠。轉戰 Mercedes 後主宰混合動力時代，2025 年起加盟 Ferrari。也是 F1 第一位黑人車手，長期推動賽車運動的多元化。", "ach": ["7 屆世界冠軍（2008、2014、2015、2017–2020），與 Schumacher 並列史上最多", "史上最多分站冠軍與最多桿位", "受封爵士（Sir Lewis Hamilton）"], "titles": 7, "wins": 106, "entries": 403, "img": "Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg"}, {"id": "max_verstappen", "zh": "Verstappen", "en": "Max Verstappen", "flag": "🇳🇱", "years": "2015–", "bio": "17 歲就上 F1 正賽，2016 年轉入 Red Bull 後首戰即奪冠，至今仍是史上最年輕分站冠軍。2021 年在阿布達比最後一圈奪冠，之後展開四連霸。", "ach": ["4 屆世界冠軍（2021–2024）", "2023 年單季 19 勝、10 連勝，皆為史上紀錄", "18 歲 228 天贏得 2016 年西班牙站，史上最年輕分站冠軍"], "titles": 4, "wins": 76, "entries": 256, "img": "2024-08-25_Motorsport,_Formel_1,_Großer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg"}];
     const historyTimeline = [["1950", "世界錦標賽誕生", "5 月 13 日在英國銀石舉行第一場世界錦標賽，Farina 成為首位世界冠軍。"], ["1958", "車隊冠軍設立", "首度頒發車隊（製造商）冠軍，由 Vanwall 奪下。"], ["1968", "贊助商塗裝時代", "Lotus 車隊率先在賽車上塗裝商業贊助，F1 走向商業化。"], ["1976", "Lauda 與 Hunt 之爭", "Lauda 在紐柏林重傷後奇蹟復出，最終以 1 分之差輸給 Hunt。"], ["1977", "渦輪引擎與地面效應", "Renault 帶來渦輪增壓引擎，隔年 Lotus 以「地面效應」車身稱霸，F1 進入空氣力學時代。"], ["1988", "McLaren 16 站贏 15 站", "Senna 與 Prost 聯手創下單季最高勝率，兩人恩怨就此展開。"], ["1994", "伊莫拉黑色週末", "Ratzenberger 與 Senna 在聖馬利諾大獎賽相繼喪生，F1 全面強化安全規則。"], ["2000", "Ferrari 王朝", "Schumacher 替 Ferrari 拿下 21 年來首座車手冠軍，展開五連霸。"], ["2009", "Brawn 奇蹟", "前一年才從 Honda 接手的 Brawn 車隊，在唯一一個賽季同時拿下車手與車隊冠軍。"], ["2010", "Red Bull 四連霸", "Vettel 以 23 歲之齡成為當時最年輕世界冠軍，Red Bull 連霸四年。"], ["2014", "混合動力時代", "改用 1.6 升 V6 渦輪混合動力引擎，Mercedes 開啟車隊冠軍八連霸。"], ["2018", "Halo 護頭裝置", "駕駛艙上方加裝鈦合金 Halo，之後多次在重大事故中保護車手。"], ["2021", "阿布達比最終圈", "Verstappen 在最後一圈超越 Hamilton，奪下生涯首冠，是史上最具爭議的冠軍決戰之一。"], ["2022", "地面效應回歸", "新規則讓地面效應重返 F1，目的是讓賽車更容易跟車超車。"], ["2025", "McLaren 連霸", "McLaren 衛冕車隊冠軍，Norris 拿下生涯首座車手冠軍。"], ["2026", "新時代", "新引擎、主動式空力與 11 支車隊登場；Antonelli 以 20 歲成為史上最年輕世界冠軍，Mercedes 拿下第九座車隊冠軍。"]];
     // 2026 每站賽後的累積積分（第 1 站起），連上即時資料後會自動補上新的站次
-    const progressionBase = { rounds: 23, drivers: {"russell": [25, 51, 63, 80, 88, 88, 106, 131, 154, 154, 160, 183, 201, 211, 236, 236, 238, 242, 250, 262, 264, 282, 294], "antonelli": [18, 47, 72, 100, 131, 156, 156, 171, 179, 204, 219, 242, 267, 292, 302, 320, 340, 365, 380, 390, 402, 427, 442], "leclerc": [15, 34, 49, 59, 75, 75, 75, 79, 108, 126, 138, 155, 155, 167, 179, 191, 215, 233, 245, 249, 250, 256, 262], "hamilton": [12, 33, 41, 51, 72, 90, 115, 125, 147, 159, 169, 183, 191, 191, 199, 214, 229, 241, 259, 261, 267, 275, 283], "norris": [10, 15, 25, 51, 58, 58, 73, 79, 97, 103, 128, 159, 171, 186, 186, 188, 201, 211, 221, 246, 264, 274, 284], "verstappen": [8, 8, 12, 26, 43, 43, 55, 73, 76, 91, 109, 112, 127, 145, 163, 188, 221, 236, 261, 279, 304, 316, 341], "bearman": [6, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 20, 20, 23, 23, 23, 23, 23, 23, 24], "lindblad": [4, 4, 4, 4, 5, 13, 15, 16, 22, 24, 25, 25, 29, 31, 37, 38, 38, 38, 38, 38, 38, 38, 38], "bortoleto": [2, 2, 2, 2, 2, 2, 2, 2, 6, 10, 10, 10, 10, 10, 10, 10, 10, 10, 14, 14, 14, 15, 15], "gasly": [1, 9, 15, 16, 20, 26, 32, 32, 33, 33, 33, 35, 41, 41, 41, 41, 41, 42, 42, 42, 52, 52, 54], "ocon": [0, 0, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 7, 7, 7, 7, 7, 7, 7, 7], "albon": [0, 0, 0, 1, 1, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], "lawson": [0, 8, 10, 10, 16, 26, 30, 32, 41, 41, 45, 51, 51, 59, 59, 65, 75, 77, 83, 89, 89, 91, 91], "colapinto": [0, 1, 1, 7, 15, 15, 16, 16, 18, 19, 19, 19, 21, 27, 27, 27, 27, 27, 27, 27, 35, 35, 35], "sainz": [0, 2, 2, 4, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 11, 11, 11], "perez": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "hadjar": [0, 4, 4, 4, 14, 29, 37, 45, 55, 63, 71, 71, 71, 71, 86, 96, 97, 105, 107, 122, 122, 126, 130], "piastri": [0, 3, 21, 43, 48, 60, 70, 82, 84, 94, 94, 106, 116, 120, 120, 128, 138, 144, 144, 152, 167, 182, 200], "hulkenberg": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 6, 6, 7, 7, 7, 13, 13, 13, 14, 14, 14, 14], "alonso": [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 7, 7, 7, 7, 7, 7, 7, 7], "bottas": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "stroll": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "tsunoda": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "hirakawa": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1], "camara": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, teams: {"mercedes": [43, 98, 135, 180, 219, 244, 262, 302, 333, 358, 379, 425, 468, 503, 538, 556, 578, 607, 630, 652, 666, 709, 736], "ferrari": [27, 67, 90, 110, 147, 165, 190, 204, 255, 285, 307, 338, 346, 358, 378, 405, 444, 474, 504, 510, 517, 531, 545], "mclaren": [10, 18, 46, 94, 106, 118, 143, 161, 181, 197, 222, 265, 287, 306, 306, 316, 339, 355, 365, 398, 431, 456, 484], "redBull": [8, 12, 16, 30, 57, 72, 92, 118, 131, 154, 180, 189, 204, 230, 263, 298, 332, 355, 382, 415, 440, 456, 485], "haas": [6, 17, 18, 18, 19, 21, 21, 21, 21, 21, 21, 21, 21, 21, 27, 27, 30, 30, 31, 31, 31, 31, 32], "racingBulls": [4, 12, 14, 14, 21, 39, 45, 48, 63, 65, 70, 70, 75, 77, 83, 90, 100, 102, 108, 114, 114, 116, 116], "audi": [2, 2, 2, 2, 2, 2, 2, 2, 6, 10, 12, 16, 16, 17, 17, 17, 23, 23, 27, 28, 28, 29, 29], "alpine": [1, 10, 16, 23, 35, 41, 48, 48, 51, 52, 52, 54, 62, 68, 68, 68, 68, 69, 69, 69, 87, 87, 89], "williams": [0, 2, 2, 5, 7, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 16, 16, 16], "cadillac": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astonMartin": [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 7, 7, 7, 7, 7, 7, 7, 7]} };
+    const progressionBase = { season: 2026, rounds: 23, drivers: {"russell": [25, 51, 63, 80, 88, 88, 106, 131, 154, 154, 160, 183, 201, 211, 236, 236, 238, 242, 250, 262, 264, 282, 294], "antonelli": [18, 47, 72, 100, 131, 156, 156, 171, 179, 204, 219, 242, 267, 292, 302, 320, 340, 365, 380, 390, 402, 427, 442], "leclerc": [15, 34, 49, 59, 75, 75, 75, 79, 108, 126, 138, 155, 155, 167, 179, 191, 215, 233, 245, 249, 250, 256, 262], "hamilton": [12, 33, 41, 51, 72, 90, 115, 125, 147, 159, 169, 183, 191, 191, 199, 214, 229, 241, 259, 261, 267, 275, 283], "norris": [10, 15, 25, 51, 58, 58, 73, 79, 97, 103, 128, 159, 171, 186, 186, 188, 201, 211, 221, 246, 264, 274, 284], "verstappen": [8, 8, 12, 26, 43, 43, 55, 73, 76, 91, 109, 112, 127, 145, 163, 188, 221, 236, 261, 279, 304, 316, 341], "bearman": [6, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 20, 20, 23, 23, 23, 23, 23, 23, 24], "lindblad": [4, 4, 4, 4, 5, 13, 15, 16, 22, 24, 25, 25, 29, 31, 37, 38, 38, 38, 38, 38, 38, 38, 38], "bortoleto": [2, 2, 2, 2, 2, 2, 2, 2, 6, 10, 10, 10, 10, 10, 10, 10, 10, 10, 14, 14, 14, 15, 15], "gasly": [1, 9, 15, 16, 20, 26, 32, 32, 33, 33, 33, 35, 41, 41, 41, 41, 41, 42, 42, 42, 52, 52, 54], "ocon": [0, 0, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 7, 7, 7, 7, 7, 7, 7, 7, 7], "albon": [0, 0, 0, 1, 1, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], "lawson": [0, 8, 10, 10, 16, 26, 30, 32, 41, 41, 45, 51, 51, 59, 59, 65, 75, 77, 83, 89, 89, 91, 91], "colapinto": [0, 1, 1, 7, 15, 15, 16, 16, 18, 19, 19, 19, 21, 27, 27, 27, 27, 27, 27, 27, 35, 35, 35], "sainz": [0, 2, 2, 4, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 11, 11, 11], "perez": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "hadjar": [0, 4, 4, 4, 14, 29, 37, 45, 55, 63, 71, 71, 71, 71, 86, 96, 97, 105, 107, 122, 122, 126, 130], "piastri": [0, 3, 21, 43, 48, 60, 70, 82, 84, 94, 94, 106, 116, 120, 120, 128, 138, 144, 144, 152, 167, 182, 200], "hulkenberg": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 6, 6, 7, 7, 7, 13, 13, 13, 14, 14, 14, 14], "alonso": [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 7, 7, 7, 7, 7, 7, 7, 7], "bottas": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "stroll": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "tsunoda": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "hirakawa": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1], "camara": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, teams: {"mercedes": [43, 98, 135, 180, 219, 244, 262, 302, 333, 358, 379, 425, 468, 503, 538, 556, 578, 607, 630, 652, 666, 709, 736], "ferrari": [27, 67, 90, 110, 147, 165, 190, 204, 255, 285, 307, 338, 346, 358, 378, 405, 444, 474, 504, 510, 517, 531, 545], "mclaren": [10, 18, 46, 94, 106, 118, 143, 161, 181, 197, 222, 265, 287, 306, 306, 316, 339, 355, 365, 398, 431, 456, 484], "redBull": [8, 12, 16, 30, 57, 72, 92, 118, 131, 154, 180, 189, 204, 230, 263, 298, 332, 355, 382, 415, 440, 456, 485], "haas": [6, 17, 18, 18, 19, 21, 21, 21, 21, 21, 21, 21, 21, 21, 27, 27, 30, 30, 31, 31, 31, 31, 32], "racingBulls": [4, 12, 14, 14, 21, 39, 45, 48, 63, 65, 70, 70, 75, 77, 83, 90, 100, 102, 108, 114, 114, 116, 116], "audi": [2, 2, 2, 2, 2, 2, 2, 2, 6, 10, 12, 16, 16, 17, 17, 17, 23, 23, 27, 28, 28, 29, 29], "alpine": [1, 10, 16, 23, 35, 41, 48, 48, 51, 52, 52, 54, 62, 68, 68, 68, 68, 69, 69, 69, 87, 87, 89], "williams": [0, 2, 2, 5, 7, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 16, 16, 16], "cadillac": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astonMartin": [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 7, 7, 7, 7, 7, 7, 7, 7]} };
 
     // 車隊 Logo（維基共享資源，公有領域或 CC 授權；各為該車隊之註冊商標，僅供辨識）
     const teamLogos = {"mercedes": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Mercedes-AMG_Petronas_F1_Team_logo_%282026%29.svg/120px-Mercedes-AMG_Petronas_F1_Team_logo_%282026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "mclaren": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/McLaren_logo_%282026%29.svg/500px-McLaren_logo_%282026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "alpine": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Alpine_F1_Team_Logo.svg/120px-Alpine_F1_Team_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "haas": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TGR_Haas_F1_Team_Logo_%282026%29.svg/120px-TGR_Haas_F1_Team_Logo_%282026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "audi": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Audi-Logo_2016.svg/250px-Audi-Logo_2016.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "williams": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Williams_Racing_2022_logo.svg/500px-Williams_Racing_2022_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "astonMartin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Aston_Martin_F1_Team_logo_2024.jpg/250px-Aston_Martin_F1_Team_logo_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "cadillac": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cadillac_Formula_1_Team_logo.png/250px-Cadillac_Formula_1_Team_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"};
@@ -2389,19 +2446,29 @@
       }
     }
 
-    // 從 Jolpica API 抓取最新資料並轉成內部格式
+    // 比較兩份積分資料哪一份較新：先比賽季，再比站次
+    const dataRank = (d) => (d.dataSeason || 0) * 100 + (d.lastRound || 0);
+
+    // 從 Jolpica API 抓取目前賽季的賽程與積分；新賽季第一站的官方成績出來前，積分改用上一季的最終成績
     async function loadLiveData() {
-      const [dsRes, csRes, schedRes, winRes, lastRes] = await Promise.all([
-        fetchJson(`${season}/driverstandings.json?limit=100`),
-        fetchJson(`${season}/constructorstandings.json?limit=100`),
-        fetchJson(`${season}.json?limit=100`),
-        fetchJson(`${season}/results/1.json?limit=100`),
-        fetchJson(`${season}/last/results.json?limit=100`)
+      const schedule = await loadSeasonSchedule().catch(() => null);
+      const results = await loadSeasonResults(season) || await loadSeasonResults(season - 1);
+      if (!results) throw new Error('尚無積分資料');
+      return { ...results, schedule, isLive: true, fetchedAt: new Date().toISOString() };
+    }
+
+    // 某一季的積分與最新一站賽果；該季還沒有積分時回傳 null
+    async function loadSeasonResults(year) {
+      const [dsRes, csRes, winRes, lastRes] = await Promise.all([
+        fetchJson(`${year}/driverstandings.json?limit=100`),
+        fetchJson(`${year}/constructorstandings.json?limit=100`),
+        fetchJson(`${year}/results/1.json?limit=100`),
+        fetchJson(`${year}/last/results.json?limit=100`)
       ]);
 
       const dsList = dsRes.StandingsTable.StandingsLists[0];
       const csList = csRes.StandingsTable.StandingsLists[0];
-      if (!dsList || !csList) throw new Error('尚無積分資料');
+      if (!dsList || !csList || !dsList.DriverStandings.length) return null;
 
       const driverStandings = dsList.DriverStandings.map((s) => {
         const c = s.Constructors[s.Constructors.length - 1];
@@ -2456,44 +2523,55 @@
         });
       }
 
-      const schedule = schedRes.RaceTable.Races.map((r) => ({
-        round: Number(r.round),
-        nameEn: r.raceName,
-        circuitEn: r.Circuit.circuitName,
-        raceUtc: r.time ? `${r.date}T${r.time}` : null,
-        raceDate: r.date,
-        sprint: !!r.Sprint,
-        sessions: [
+      return {
+        dataSeason: year,
+        lastRound: lastRace ? Number(lastRace.round) : Number(dsList.round),
+        lastRaceName: lastRace ? lastRace.raceName : '',
+        driverStandings, constructorStandings, lastResults, winners,
+        // 上一季的出賽名單不能套用到新賽季的車隊陣容
+        lineup: lastRace && year === season ? { round: Number(lastRace.round), teams: lineup } : null
+      };
+    }
+
+    async function loadSeasonSchedule() {
+      const schedRes = await fetchJson(`${season}.json?limit=100`);
+      return schedRes.RaceTable.Races.map((r) => {
+        const listed = [
           ['自由練習 1', r.FirstPractice], ['自由練習 2', r.SecondPractice], ['自由練習 3', r.ThirdPractice],
           ['衝刺排位賽', r.SprintQualifying || r.SprintShootout], ['衝刺賽', r.Sprint],
           ['排位賽', r.Qualifying], ['正賽', { date: r.date, time: r.time }]
-        ].filter(([, s]) => s && s.date).map(([label, s]) => ({ label, utc: `${s.date}T${s.time || '00:00:00Z'}` }))
-          .sort((a, b) => new Date(a.utc) - new Date(b.utc))
-      }));
-
-      return {
-        lastRound: lastRace ? Number(lastRace.round) : Number(dsList.round),
-        lastRaceName: lastRace ? lastRace.raceName : '',
-        driverStandings, constructorStandings, lastResults, winners, schedule,
-        lineup: lastRace && Number(lastRace.round) >= lineupAsOfRound ? { round: Number(lastRace.round), teams: lineup } : null,
-        isLive: true,
-        fetchedAt: new Date().toISOString()
-      };
+        ].filter(([, s]) => s && s.date);
+        // 任何一節缺少時刻，就整站沿用內建的官方時間
+        const complete = listed.length >= 5 && listed.every(([, s]) => s.time);
+        return {
+          round: Number(r.round),
+          raceDate: r.date,
+          raceUtc: r.time ? `${r.date}T${r.time}` : null,
+          sprint: !!r.Sprint,
+          sessions: complete
+            ? listed.map(([label, s]) => ({ label, utc: `${s.date}T${s.time}` })).sort((a, b) => new Date(a.utc) - new Date(b.utc))
+            : null
+        };
+      });
     }
 
     /* ================= 衍生計算 ================= */
     // 合併內建賽程與 API 賽程
     function getSchedule() {
       return fallbackSchedule.map((f) => {
-        const live = state.schedule && state.schedule.find((s) => s.round === f.round);
-        return { ...f, ...(live ? { raceUtc: live.raceUtc || f.raceUtc, sprint: live.sprint, sessions: live.sessions, raceDate: live.raceDate } : {}) };
+        // 以日期相近（前後三天內）比對，避免 API 的站次編號和官方賽程不同時配錯站
+        const live = state.schedule && state.schedule.find((s) => s.sessions && Math.abs(Date.parse(s.raceDate) - Date.parse(f.raceDate)) <= 3 * 86400000);
+        return { ...f, ...(live ? { raceUtc: live.raceUtc, sprint: live.sprint, sessions: live.sessions, raceDate: live.raceDate } : {}) };
       });
     }
     function raceMoment(r) {
       // 沒有確切時間時，以當地日期晚上當作結束參考
       return r.raceUtc ? new Date(r.raceUtc) : new Date(`${r.raceDate}T23:59:00Z`);
     }
+    // 顯示的是上一季的最終積分（新賽季還沒有成績）
+    const isPastSeason = () => state.dataSeason !== season;
     function remainingPoints(forTeams) {
+      if (isPastSeason()) return 0;
       const left = getSchedule().filter((r) => r.round > state.lastRound);
       const perRace = forTeams ? 25 + 18 : 25;
       const perSprint = forTeams ? 8 + 7 : 8;
@@ -2516,10 +2594,14 @@
       if (state.isLive) {
         pill.className = 'statusPill live';
         const t = new Date(state.fetchedAt);
-        pill.textContent = L(`即時資料・第 ${state.lastRound} 站後・${twTime.format(t)} 更新`, `Live data · after round ${state.lastRound} · updated ${twTime.format(t)}`);
+        pill.textContent = isPastSeason()
+          ? L(`${state.dataSeason} 賽季最終積分`, `Final ${state.dataSeason} standings`)
+          : L(`即時資料・第 ${state.lastRound} 站後・${twTime.format(t)} 更新`, `Live data · after round ${state.lastRound} · updated ${twTime.format(t)}`);
       } else {
         pill.className = 'statusPill offline';
-        pill.textContent = L(`內建資料・第 ${state.lastRound} 站後（${fallbackData.asOf}）`, `Built-in data · after round ${state.lastRound} (${fallbackData.asOf})`);
+        pill.textContent = isPastSeason()
+          ? L(`內建資料・${state.dataSeason} 賽季最終積分`, `Built-in data · final ${state.dataSeason} standings`)
+          : L(`內建資料・第 ${state.lastRound} 站後（${fallbackData.asOf}）`, `Built-in data · after round ${state.lastRound} (${fallbackData.asOf})`);
       }
     }
 
@@ -2549,7 +2631,7 @@
         <div class="nextGrid">
           <div>
             ${countdownTarget ? `<div class="muted" id="countdownLabel">${L('距離下一節開始', 'Until the next session')}</div><div class="countdown" id="countdown"></div>
-              <div>${L('正賽（台灣時間）', 'Race (Taiwan time)')}<div class="raceTimeBig">${formatTw(countdownTarget)}${state.schedule ? '' : `<span class="muted" style="font-weight:500">${L('（預定）', ' (scheduled)')}</span>`}</div></div>` : ''}
+              <div>${L('正賽（台灣時間）', 'Race (Taiwan time)')}<div class="raceTimeBig">${formatTw(countdownTarget)}</div></div>` : ''}
           </div>
           <div class="sessionsCol">
             <h3 style="margin-bottom:4px">${L('本週末賽程（台灣時間）', 'This weekend (Taiwan time)')}</h3>
@@ -2602,14 +2684,14 @@
     }
 
     function renderLastRace() {
-      const race = fallbackSchedule.find((r) => r.round === state.lastRound);
+      const race = raceOf(state.dataSeason, state.lastRound);
       // 列出全部名次：沒拿分的顯示「—」，中途退賽標示 DNF（API 的狀態：Finished、+1 Lap 等為完賽）
       const isDnf = (st) => st && !/^(Finished|Lapped|\+\d+ Laps?)$/.test(st);
       const rows = state.lastResults.map((r) => `
         <tr class="${r.points ? '' : 'noPts'}"><td class="pos">${r.pos}</td><td>${teamDot(r.teamKey)}${faceImg(r.family, 'miniFace')}${driverLabel(r.family, r.en)}${isDnf(r.status) ? ' <span class="outTag" title="' + escapeHtml(r.status) + '">DNF</span>' : ''}</td>
         <td class="hideSm">${escapeHtml(teamName(r.teamKey))}</td><td class="num">${r.points ? '+' + r.points : '<span class="muted">—</span>'}</td></tr>`).join('');
       $('#lastRaceCard').innerHTML = `
-        <h3>${L(`最新戰報：第 ${state.lastRound} 站`, `Latest result: round ${state.lastRound}`)} ${race ? race.flag + ' ' + escapeHtml(raceName(race)) : escapeHtml(state.lastRaceName)}</h3>
+        <h3>${isPastSeason() ? L(`${state.dataSeason} 賽季收官戰`, `${state.dataSeason} season finale`) : L(`最新戰報：第 ${state.lastRound} 站`, `Latest result: round ${state.lastRound}`)} ${race ? race.flag + ' ' + escapeHtml(raceName(race)) : escapeHtml(state.lastRaceName)}</h3>
         <div class="tableWrap"><table><thead><tr><th>${L('名次', 'Pos')}</th><th>${L('車手', 'Driver')}</th><th class="hideSm">${L('車隊', 'Team')}</th><th class="num">${L('得分', 'Pts')}</th></tr></thead><tbody>${rows}</tbody></table></div>`;
     }
 
@@ -2627,10 +2709,14 @@
     // 首頁右欄列出的名次數，讓右欄高度和左邊的完整賽果差不多
     const miniCount = { drivers: 10, teams: 8 };
     function renderMiniStandings() {
+      document.querySelectorAll('.seasonNote').forEach((el) => {
+        el.hidden = !isPastSeason();
+        el.textContent = L(`${state.dataSeason} 賽季最終積分，${season} 第一站成績公布後會自動換成新賽季。`, `Final ${state.dataSeason} standings. The ${season} table takes over once round 1 results are published.`);
+      });
       const ds = state.driverStandings;
       const champ = ds[1] && (ds[0].points - ds[1].points) > remainingPoints(false);
       {
-        $('#miniDriverStandings').innerHTML = `${champ ? `<div class="champLine">🏆 ${driverLabel(ds[0].family, ds[0].en)}${L(` 已鎖定 ${season} 車手冠軍`, ` clinched the ${season} Drivers’ title`)}</div>` : ''}
+        $('#miniDriverStandings').innerHTML = `${champ ? `<div class="champLine">🏆 ${driverLabel(ds[0].family, ds[0].en)}${isPastSeason() ? L(` ${state.dataSeason} 車手冠軍`, `, ${state.dataSeason} Drivers’ Champion`) : L(` 已鎖定 ${state.dataSeason} 車手冠軍`, ` clinched the ${state.dataSeason} Drivers’ title`)}</div>` : ''}
           <table><thead><tr>${standingsHead('drivers', false)}</tr></thead><tbody>${ds.slice(0, miniCount.drivers).map((d, i) => `
           <tr><td class="pos">${i + 1}</td><td>${teamDot(d.teamKey)}${faceImg(d.family, 'miniFace')}${driverLabel(d.family, d.en)}</td>
           <td class="num"><b>${d.points}</b></td><td class="num gapCell">${i ? pointGap(ds[0].points, d.points) : L('領先', 'Leader')}</td><td class="num gapCell">${i ? pointGap(ds[i - 1].points, d.points) : '—'}</td></tr>`).join('')}</tbody></table>`;
@@ -2639,7 +2725,7 @@
         const cs = state.constructorStandings;
         // 領先差距超過剩餘場次可拿的最高積分（兩車一、二名），即數學上確定車隊冠軍
         const teamChamp = cs[1] && (cs[0].points - cs[1].points) > remainingPoints(true);
-        $('#miniTeamStandings').innerHTML = `${teamChamp ? `<div class="champLine">🏆 ${escapeHtml(teamName(cs[0].teamKey, cs[0].teamFallback))}${L(` 已鎖定 ${season} 車隊冠軍`, ` clinched the ${season} Constructors’ title`)}</div>` : ''}<table><thead><tr>${standingsHead('teams', false)}</tr></thead><tbody>${cs.slice(0, miniCount.teams).map((c, i) => `
+        $('#miniTeamStandings').innerHTML = `${teamChamp ? `<div class="champLine">🏆 ${escapeHtml(teamName(cs[0].teamKey, cs[0].teamFallback))}${isPastSeason() ? L(` ${state.dataSeason} 車隊冠軍`, `, ${state.dataSeason} Constructors’ Champions`) : L(` 已鎖定 ${state.dataSeason} 車隊冠軍`, ` clinched the ${state.dataSeason} Constructors’ title`)}</div>` : ''}<table><thead><tr>${standingsHead('teams', false)}</tr></thead><tbody>${cs.slice(0, miniCount.teams).map((c, i) => `
           <tr><td class="pos">${i + 1}</td><td>${teamDot(c.teamKey)}${escapeHtml(teamName(c.teamKey, c.teamFallback))}</td>
           <td class="num"><b>${c.points}</b></td><td class="num gapCell">${i ? pointGap(cs[0].points, c.points) : L('領先', 'Leader')}</td><td class="num gapCell">${i ? pointGap(cs[i - 1].points, c.points) : '—'}</td></tr>`).join('')}</tbody></table>`;
       }
@@ -2731,7 +2817,7 @@
                 <div class="no">${d.no ?? '—'}</div>
                 <div class="name">${d.flag || ''} ${escapeHtml(d.en)}</div>
                 <div>${isChamp ? `<span class="badge champ">${L('冠軍', 'Champion')}</span> ` : ''}${d.isNew ? `<span class="badge new">${L('新面孔', 'New')}</span>` : ''}</div>
-                <div class="en">${L(`本季 ${st ? st.points : 0} 分`, `${st ? st.points : 0} pts this season`)}${st && st.wins ? L(`・${st.wins} 勝`, ` · ${st.wins} ${st.wins === 1 ? 'win' : 'wins'}`) : ''}</div>
+                <div class="en">${isPastSeason() ? L(`${state.dataSeason} 年 ${st ? st.points : 0} 分`, `${st ? st.points : 0} pts in ${state.dataSeason}`) : L(`本季 ${st ? st.points : 0} 分`, `${st ? st.points : 0} pts this season`)}${st && st.wins ? L(`・${st.wins} 勝`, ` · ${st.wins} ${st.wins === 1 ? 'win' : 'wins'}`) : ''}</div>
                 ${d.note ? `<div class="note">${escapeHtml(L(d.note, d.noteEn || d.note))}</div>` : ''}
               </div>
             </div>
@@ -2744,7 +2830,7 @@
           <div class="body">
             <div class="teamHead">
               <h3 style="margin:0">${teamLogo(t.key, 'lg')}${escapeHtml(t.short)}</h3>
-              <span class="muted" style="white-space:nowrap">${L(`第 ${posOf(t.key) || '—'} 名・${pointsOf(t.key)} 分`, `P${posOf(t.key) || '—'} · ${pointsOf(t.key)} pts`)}</span>
+              <span class="muted" style="white-space:nowrap">${isPastSeason() ? state.dataSeason + L(' 年', ': ') : ''}${L(`第 ${posOf(t.key) || '—'} 名・${pointsOf(t.key)} 分`, `P${posOf(t.key) || '—'} · ${pointsOf(t.key)} pts`)}</span>
             </div>
             <div class="muted" style="margin-top:-8px">${escapeHtml(t.en)}</div>
             <div class="principal"><span>${L('領隊 Team Principal', 'Team Principal')}</span><b>${escapeHtml(L(t.principal, t.principalEn || t.principal))}</b></div>
@@ -2756,7 +2842,7 @@
       }).join('');
       $('#lineupNote').textContent = state.lineup
         ? L(`車手陣容已依第 ${state.lineup.round} 站正賽的實際出賽名單自動更新。點選車手卡片可切換上方的賽車照片。`, `Line-ups reflect the drivers who started round ${state.lineup.round}. Tap a driver to switch the car photo above.`)
-        : L('車手陣容為最新官方確認名單；每站正賽結束後，若有車手異動會自動依實際出賽名單更新。點選車手卡片可切換上方的賽車照片。', 'Line-ups are the latest confirmed entries and update automatically after each race if drivers change. Tap a driver to switch the car photo above.');
+        : L('車手陣容與車號依 FIA 公布的 2027 年參賽名單；每站正賽結束後，若有車手異動會自動依實際出賽名單更新。點選車手卡片可切換上方的賽車照片。', 'Line-ups and numbers follow the FIA’s 2027 entry list and update automatically after each race if drivers change. Tap a driver to switch the car photo above.');
     }
 
     function renderSchedule() {
@@ -2765,7 +2851,7 @@
       const nextRound = (schedule.find((r) => raceMoment(r) > now) || {}).round;
       const rows = schedule.map((r) => {
         const done = raceMoment(r) <= now;
-        const w = state.winners[r.round];
+        const w = isPastSeason() ? null : state.winners[r.round];
         const raceTime = r.raceUtc ? formatTw(new Date(r.raceUtc)) : '<span class="muted">—</span>';
         const quali = (r.sessions || []).find((s) => s.label === '排位賽');
         return `<tr class="${done ? 'done' : ''} ${r.round === nextRound ? 'nextRace' : ''}">
@@ -2796,7 +2882,7 @@
       }).join('');
       $('#scheduleNote').textContent = state.schedule
         ? L('各節時間來自即時資料庫並已換算為台灣時間。', 'Session times come from the live database, converted to Taiwan time.')
-        : L('目前使用內建資料：剩餘賽事為預定開賽時間，已完成賽事的時間與歷屆冠軍會在連上即時資料後補齊。', 'Showing built-in data: remaining races use scheduled start times; times and winners of completed races fill in once live data loads.');
+        : L('各節時間為 FIA 公布的官方時間，已換算為台灣時間。', 'Session times are the official FIA times, converted to Taiwan time.');
     }
 
     // 積分走勢圖目前顯示車手或車隊（兩張積分表則固定同時列出）
@@ -2821,9 +2907,11 @@
           <td class="num gapCell">${i ? pointGap(cs[0].points, c.points) : '—'}</td>
           <td class="num gapCell">${i ? pointGap(cs[i - 1].points, c.points) : '—'}</td></tr>`).join('')}</tbody>`;
       }
-      $('#standingsLead').textContent = state.isLive
+      $('#standingsLead').textContent = isPastSeason()
+        ? L(`${state.dataSeason} 賽季最終積分。${season} 賽季第一站的官方成績公布後，這裡會自動換成新賽季積分。`, `Final ${state.dataSeason} standings. The ${season} standings replace them automatically once round 1 results are official.`)
+        : state.isLive
         ? L(`第 ${state.lastRound} 站後的即時積分。每站大獎賽結束、官方成績確認後會自動更新。`, `Live standings after round ${state.lastRound}. Updated automatically once official results are confirmed after each Grand Prix.`)
-        : L(`第 ${state.lastRound} 站（${raceName(fallbackSchedule.find((r) => r.round === state.lastRound)) || state.lastRaceName}）後積分。目前無法連上即時資料庫，顯示內建資料。`, `Standings after round ${state.lastRound} (${raceName(fallbackSchedule.find((r) => r.round === state.lastRound)) || state.lastRaceName}). The live database is unreachable, so built-in data is shown.`);
+        : L(`第 ${state.lastRound} 站（${raceName(raceOf(state.dataSeason, state.lastRound)) || state.lastRaceName}）後積分。目前無法連上即時資料庫，顯示內建資料。`, `Standings after round ${state.lastRound} (${raceName(raceOf(state.dataSeason, state.lastRound)) || state.lastRaceName}). The live database is unreachable, so built-in data is shown.`);
       renderChart();
     }
 
@@ -2849,7 +2937,7 @@
       if (!box || !box.offsetWidth) return;
       const series = chartSeries().filter((s) => s.values.length);
       const n = progression.rounds;
-      $('#chartTitle').textContent = standingsView === 'drivers' ? L('積分走勢：車手前六名', 'Points progression: top 6 drivers') : L('積分走勢：車隊前五名', 'Points progression: top 5 teams');
+      $('#chartTitle').textContent = standingsView === 'drivers' ? L(`${progression.season} 積分走勢：車手前六名`, `${progression.season} points progression: top 6 drivers`) : L(`${progression.season} 積分走勢：車隊前五名`, `${progression.season} points progression: top 5 teams`);
       $('#chartLegend').innerHTML = series.map((s) => `<span><svg width="26" height="10"><line x1="1" y1="5" x2="25" y2="5" stroke="${s.color}" stroke-width="3" stroke-linecap="round" ${s.dash ? `stroke-dasharray="${s.dash}"` : ''}/></svg>${escapeHtml(s.label)}</span>`).join('');
       const W = box.offsetWidth;
       const H = W < 600 ? 280 : 360;
@@ -2888,7 +2976,7 @@
         layer.querySelector('.cross').setAttribute('x1', x(i));
         layer.querySelector('.cross').setAttribute('x2', x(i));
         layer.querySelectorAll('.hoverDot').forEach((c, k) => { c.setAttribute('cx', x(i)); c.setAttribute('cy', y(series[k].values[i] ?? 0)); });
-        const race = fallbackSchedule.find((r) => r.round === i + 1);
+        const race = raceOf(progression.season, i + 1);
         const rowsHtml = series.map((s) => ({ s, v: s.values[i] ?? 0 })).sort((a, b) => b.v - a.v)
           .map(({ s, v }) => `<div><span><svg width="14" height="8"><line x1="1" y1="4" x2="13" y2="4" stroke="${s.color}" stroke-width="3" ${s.dash ? 'stroke-dasharray="3 2"' : ''}/></svg> ${escapeHtml(s.label)}</span><b style="display:inline">${v}</b></div>`).join('');
         tip.innerHTML = `<b>${L(`第 ${i + 1} 站`, `After round ${i + 1}`)}${race ? ' ' + race.flag + ' ' + escapeHtml(lang === 'en' ? race.en.replace(/ \(.*\)/, '') : race.zh.replace(/（.*）/, '')) : ''}${L(' 賽後', '')}</b>${rowsHtml}`;
@@ -2907,7 +2995,7 @@
     // 即時資料比內建走勢新時，補抓缺少站次的積分
     async function updateProgression(lastRound) {
       for (let r = progression.rounds + 1; r <= lastRound; r++) {
-        const [dRes, cRes] = await Promise.all([fetchJson(`${season}/${r}/driverstandings.json?limit=100`), fetchJson(`${season}/${r}/constructorstandings.json?limit=100`)]);
+        const [dRes, cRes] = await Promise.all([fetchJson(`${progression.season}/${r}/driverstandings.json?limit=100`), fetchJson(`${progression.season}/${r}/constructorstandings.json?limit=100`)]);
         const dl = dRes.StandingsTable.StandingsLists[0];
         const cl = cRes.StandingsTable.StandingsLists[0];
         if (!dl || !cl) break;
@@ -2994,6 +3082,179 @@
       renderTeams(); renderSchedule(); renderStandings();
     }
 
+    /* ================= 最新一節成績（OpenF1） ================= */
+    // 顯示最近一個比賽週末各節的成績。官方成績公布前，先用 OpenF1 的即時名次當作暫定名次；
+    // 任何一節進行中，OpenF1 會暫停免費存取，這時保留上一次抓到的成績，結束後自動補上
+    const latestCacheKey = 'f1Latest';
+    const latest = { weekend: [], picked: null, results: {}, locked: false, showAll: false, busy: false, lastTry: 0 };
+    const latestLabels = {
+      'Practice 1': '自由練習 1', 'Practice 2': '自由練習 2', 'Practice 3': '自由練習 3',
+      'Sprint Qualifying': '衝刺排位賽', 'Sprint Shootout': '衝刺排位賽', Sprint: '衝刺賽', Qualifying: '排位賽', Race: '正賽'
+    };
+    const latestLabel = (s) => sessionLabel(latestLabels[s.session_name] || s.session_name);
+    // 找出場次屬於哪一站（正賽日前三天到後一天）；季前測試不在賽程內，會被排除
+    function latestRaceOf(s) {
+      const year = Number(s.year) || Number(s.date_start.slice(0, 4));
+      const day = Date.parse(s.date_start.slice(0, 10));
+      const race = (schedules[year] || []).find((r) => { const d = Date.parse(r.raceDate) - day; return d >= -86400000 && d <= 3 * 86400000; });
+      return race ? { ...race, year } : null;
+    }
+    // 依賽程，最近應該已經結束的一節（結束時間，毫秒）
+    function lastScheduledEnd() {
+      const now = Date.now();
+      return Math.max(0, ...getSchedule().flatMap((r) => (r.sessions || []).map((s) => Date.parse(s.utc) + sessionMinutes(s.label) * 60000)).filter((end) => end <= now));
+    }
+    const latestNewest = () => latest.weekend[latest.weekend.length - 1];
+    // 還在等新成績：賽程上已有更新的一節結束，或最新一節只有暫定名次
+    function latestWaiting() {
+      const newest = latestNewest();
+      const end = lastScheduledEnd();
+      if (!end) return false;
+      if (!newest || Date.parse(newest.date_end) < end - 45 * 60000) return true;
+      const r = latest.results[newest.session_key];
+      return !r || !r.official;
+    }
+
+    async function loadLatest() {
+      if (latest.busy) return;
+      latest.busy = true;
+      latest.lastTry = Date.now();
+      if (!latest.weekend.length) {
+        try {
+          const saved = JSON.parse(localStorage.getItem(latestCacheKey));
+          if (saved && saved.weekend.length) { latest.weekend = saved.weekend; latest.results = saved.results; }
+        } catch (e) { /* 沒有可用的快取 */ }
+        renderLatest();
+      }
+      try {
+        const now = Date.now();
+        const ended = (list) => list.filter((s) => !s.is_cancelled && latestLabels[s.session_name] && Date.parse(s.date_end) <= now && latestRaceOf(s))
+          .sort((a, b) => Date.parse(a.date_start) - Date.parse(b.date_start));
+        let list = ended(await of1(`sessions?year=${season}`));
+        if (!list.length) list = ended(await of1(`sessions?year=${season - 1}`));
+        latest.locked = false;
+        if (list.length) {
+          const before = latestNewest();
+          const newest = list[list.length - 1];
+          latest.weekend = list.filter((s) => s.meeting_key === newest.meeting_key);
+          // 有新的一節結束時，自動切換到最新一節
+          if (!before || before.session_key !== newest.session_key) latest.picked = null;
+          const keys = latest.weekend.map((s) => String(s.session_key));
+          Object.keys(latest.results).forEach((k) => { if (!keys.includes(k)) delete latest.results[k]; });
+          renderLatest();
+          await loadLatestResult(newest);
+        }
+      } catch (e) {
+        latest.locked = !!e.auth;
+        if (!e.auth) console.warn('最新一節成績抓取失敗：', e);
+      }
+      latest.busy = false;
+      renderLatest();
+    }
+
+    async function loadLatestResult(s) {
+      const key = s.session_key;
+      if (latest.results[key] && latest.results[key].official) return;
+      const drivers = {};
+      (await of1(`drivers?session_key=${key}`)).forEach((d) => { drivers[d.driver_number] = d; });
+      let rows = await of1(`session_result?session_key=${key}`);
+      const official = rows.length > 0;
+      if (!official) {
+        // 每位車手最後一筆名次
+        const last = {};
+        (await of1(`position?session_key=${key}`)).forEach((p) => { if (!last[p.driver_number] || p.date > last[p.driver_number].date) last[p.driver_number] = p; });
+        rows = Object.values(last);
+      }
+      if (!rows.length) return;
+      latest.results[key] = {
+        official,
+        rows: rows.map((r) => {
+          const d = drivers[r.driver_number] || {};
+          return {
+            pos: r.position ?? null, no: r.driver_number, family: normalizeName(d.last_name || String(d.full_name || '').split(' ').pop()),
+            en: d.first_name && d.last_name ? `${d.first_name} ${d.last_name}` : (d.full_name || `#${r.driver_number}`),
+            teamKey: teamKeyFromConstructor({ name: d.team_name }), team: d.team_name || '',
+            time: r.duration ?? null, gap: r.gap_to_leader ?? null, laps: r.number_of_laps ?? null,
+            out: r.dsq ? 'DSQ' : r.dns ? 'DNS' : r.dnf ? 'DNF' : ''
+          };
+        }).sort((a, b) => (a.pos ?? 99) - (b.pos ?? 99))
+      };
+      try { localStorage.setItem(latestCacheKey, JSON.stringify({ weekend: latest.weekend, results: latest.results })); } catch (e) { /* 無法寫入時略過 */ }
+    }
+
+    async function pickLatest(key) {
+      latest.picked = key;
+      renderLatest();
+      const s = latest.weekend.find((x) => x.session_key === key);
+      if (!s || (latest.results[key] && latest.results[key].official)) return;
+      try { await loadLatestResult(s); latest.locked = false; } catch (e) { latest.locked = !!e.auth; }
+      renderLatest();
+    }
+
+    // 每分鐘檢查一次：等新成績時，結束後 6 小時內每分鐘重抓，之後每 30 分鐘一次
+    function tickLatest() {
+      if (!latestWaiting()) return;
+      const recent = Date.now() - lastScheduledEnd() < 6 * 3600000;
+      if (Date.now() - latest.lastTry >= (recent ? 55000 : 30 * 60000)) loadLatest();
+    }
+
+    // 秒數轉成「1:23.456」；正賽總時間轉成「1:23:45.678」
+    function latestTime(sec) {
+      if (sec == null) return '—';
+      const ms = Math.round(sec * 1000);
+      const h = Math.floor(ms / 3600000); const m = Math.floor(ms / 60000) % 60;
+      const s = ((ms % 60000) / 1000).toFixed(3).padStart(6, '0');
+      return h ? `${h}:${pad2(m)}:${s}` : `${m}:${s}`;
+    }
+    const latestGap = (g) => g == null ? '—' : typeof g === 'number' ? (g ? '+' + g.toFixed(3) : '—') : escapeHtml(String(g));
+
+    function renderLatest() {
+      const card = $('#latestCard');
+      const s = latest.weekend.find((x) => x.session_key === latest.picked) || latestNewest();
+      card.hidden = !s;
+      if (!s) return;
+      const race = latestRaceOf(s);
+      const res = latest.results[s.session_key];
+      const isQuali = /Qualifying|Shootout/.test(s.session_name);
+      const isRace = s.session_name === 'Race' || s.session_name === 'Sprint';
+      const parts = s.session_name === 'Qualifying' ? ['Q1', 'Q2', 'Q3'] : ['SQ1', 'SQ2', 'SQ3'];
+      const timed = res && res.official;
+      const head = !timed ? '' : isQuali
+        ? parts.map((p, i) => `<th class="num ${i < 2 ? 'hideSm' : ''}">${i < 2 ? p : `<span class="hideSm">${p}</span><span class="onlySm">${L('最佳圈', 'Best')}</span>`}</th>`).join('')
+        : isRace ? `<th class="num">${L('時間／差距', 'Time / gap')}</th><th class="num hideSm">${L('圈數', 'Laps')}</th>`
+          : `<th class="num">${L('最佳圈', 'Best lap')}</th><th class="num hideSm">${L('差距', 'Gap')}</th><th class="num hideSm">${L('圈數', 'Laps')}</th>`;
+      const cells = (r, i) => {
+        if (!timed) return '';
+        if (isQuali) {
+          const q = Array.isArray(r.time) ? r.time : [r.time, null, null];
+          const best = [...q].reverse().find((v) => v != null);
+          return `<td class="num hideSm">${latestTime(q[0])}</td><td class="num hideSm">${latestTime(q[1])}</td><td class="num"><span class="hideSm bestLap">${latestTime(q[2])}</span><span class="onlySm bestLap">${latestTime(best)}</span></td>`;
+        }
+        if (isRace) return `<td class="num">${r.out ? '—' : i === 0 ? latestTime(r.time) : latestGap(r.gap)}</td><td class="num hideSm">${r.laps ?? '—'}</td>`;
+        return `<td class="num bestLap">${latestTime(r.time)}</td><td class="num hideSm">${latestGap(r.gap)}</td><td class="num hideSm">${r.laps ?? '—'}</td>`;
+      };
+      const rows = res ? res.rows.slice(0, latest.showAll ? 99 : 10) : [];
+      const waiting = latestWaiting();
+      const note = latest.locked
+        ? L('有一節比賽正在進行，資料來源 OpenF1 暫停開放，結束後會自動更新。', 'A session is running, so OpenF1 is paused. This updates automatically afterwards.')
+        : res && !res.official ? L('暫定名次，官方成績公布後會自動換成正式結果。', 'Provisional order. Official results replace it automatically.')
+          : waiting ? L('剛結束的一節還沒有成績，網頁每分鐘會自動檢查。', 'Results of the session that just ended are not out yet. Checking every minute.')
+            : L('成績來自 OpenF1，網頁會自動更新。', 'Results from OpenF1, updated automatically.');
+      card.innerHTML = `
+        <div class="latestHead"><h3>${L('最新一節成績：', 'Latest session: ')}${race.flag} ${race.year} ${escapeHtml(raceName(race))}</h3><span class="muted">${L('開始時間（台灣）', 'Started (Taiwan time) ')}${formatTw(new Date(s.date_start))}</span></div>
+        <div class="toggle sm" role="group" aria-label="${L('選擇場次', 'Choose a session')}">${latest.weekend.map((x) => `<button type="button" data-latest="${x.session_key}" class="${x === s ? 'on' : ''}" aria-pressed="${x === s}">${latestLabel(x)}</button>`).join('')}</div>
+        ${rows.length ? `<div class="tableWrap"><table><thead><tr><th>${L('名次', 'Pos')}</th><th>${L('車手', 'Driver')}</th><th class="hideSm">${L('車隊', 'Team')}</th>${head}</tr></thead><tbody>${rows.map((r, i) => `
+          <tr><td class="pos">${r.pos ?? '—'}</td><td>${teamDot(r.teamKey)}${faceImg(r.family, 'miniFace')}${driverLabel(r.family, r.en)}${r.out ? ` <span class="outTag">${r.out}</span>` : ''}</td><td class="hideSm">${escapeHtml(teamName(r.teamKey, r.team))}</td>${cells(r, i)}</tr>`).join('')}</tbody></table></div>`
+    : `<p class="muted">${latest.busy ? L('載入成績中…', 'Loading results…') : L('這一節的成績尚未提供。', 'Results for this session are not available yet.')}</p>`}
+        ${res && res.rows.length > 10 ? `<div class="latestMore"><button type="button" class="refresh" id="latestMore">${latest.showAll ? L('收合', 'Show less') : L(`顯示全部 ${res.rows.length} 名`, `Show all ${res.rows.length}`)}</button></div>` : ''}
+        <p class="muted" style="margin:10px 0 0" aria-live="polite">${note}</p>`;
+    }
+    $('#latestCard').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-latest]');
+      if (btn) pickLatest(Number(btn.dataset.latest));
+      else if (e.target.closest('#latestMore')) { latest.showAll = !latest.showAll; renderLatest(); }
+    });
+
     /* ================= 賽道即時／回放（OpenF1） ================= */
     const of1Base = 'https://api.openf1.org/v1';
     const chunkMs = 3 * 60 * 1000; // 位置資料每 3 分鐘抓一批
@@ -3050,8 +3311,9 @@
       watchForRelay();
       try {
         // OpenF1 仍保留已取消的巴林（4/12）、沙烏地（4/19）場次，只留下與本站賽程日期相符（前後一天內）的比賽
-        const raceDays = fallbackSchedule.map((r) => Date.parse(r.raceDate));
-        const list = (await of1(`sessions?year=${season}&session_type=Race`)).filter((x) => x.session_name === 'Race' && new Date(x.date_start) < new Date()
+        const allRaces = [...schedule2027.map((r) => ({ ...r, year: 2027 })), ...schedule2026.map((r) => ({ ...r, year: 2026 }))];
+        const raceDays = allRaces.map((r) => Date.parse(r.raceDate));
+        const list = [...await of1('sessions?year=2027&session_type=Race'), ...await of1('sessions?year=2026&session_type=Race')].filter((x) => x.session_name === 'Race' && new Date(x.date_start) < new Date()
           && raceDays.some((d) => Math.abs(Date.parse(x.date_start.slice(0, 10)) - d) <= 86400000));
         live.sessions = list.sort((a, b) => new Date(b.date_start) - new Date(a.date_start));
         const now = Date.now();
@@ -3059,8 +3321,8 @@
         if (!live.sessions.length) { sel.innerHTML = `<option>${L('目前沒有可回放的正賽', 'No races to replay yet')}</option>`; return; }
         sel.innerHTML = live.sessions.map((x) => {
           const running = now < new Date(x.date_end).getTime() + 30 * 60000;
-          const race = fallbackSchedule.find((r) => r.raceDate === x.date_start.slice(0, 10) || (r.raceUtc && r.raceUtc.slice(0, 10) === x.date_start.slice(0, 10)));
-          return `<option value="${x.session_key}">${running ? L('🔴 進行中・', '🔴 Live · ') : ''}${race ? L(`第 ${race.round} 站 ${race.zh}`, `R${race.round} ${race.en}`) : escapeHtml(x.location)}${L('（', ' (')}${x.date_start.slice(0, 10)}${L('）', ')')}</option>`;
+          const race = allRaces.find((r) => r.raceDate === x.date_start.slice(0, 10) || (r.raceUtc && r.raceUtc.slice(0, 10) === x.date_start.slice(0, 10)));
+          return `<option value="${x.session_key}">${running ? L('🔴 進行中・', '🔴 Live · ') : ''}${race ? L(`${race.year} 第 ${race.round} 站 ${race.zh}`, `${race.year} R${race.round} ${race.en}`) : escapeHtml(x.location)}${L('（', ' (')}${x.date_start.slice(0, 10)}${L('）', ')')}</option>`;
         }).join('');
         sel.addEventListener('change', () => loadLiveSession(Number(sel.value)));
         loadLiveSession(live.sessions[0].session_key);
@@ -4492,15 +4754,19 @@
     $('#glossarySearch').addEventListener('input', (e) => renderGlossary(e.target.value));
 
     /* ================= 自動更新流程 ================= */
+    let lastRefresh = 0;
     async function refresh() {
+      lastRefresh = Date.now();
       const pill = $('#statusPill');
       pill.textContent = L('正在抓取最新資料…', 'Fetching latest data…');
       try {
         const live = await loadLiveData();
         // 只在資料不比內建資料舊時採用
-        if (live.lastRound >= fallbackData.lastRound) {
+        if (dataRank(live) >= dataRank(fallbackData)) {
           state = live;
           writeCache(live);
+          // 換到新賽季時，積分走勢從第 1 站重新開始
+          if (live.dataSeason !== progression.season) progression = { season: live.dataSeason, rounds: 0, drivers: {}, teams: {} };
           if (live.lastRound > progression.rounds) {
             try { await updateProgression(live.lastRound); } catch (e) { console.warn('積分走勢補抓失敗：', e); }
           }
@@ -4508,7 +4774,7 @@
       } catch (err) {
         console.warn('即時資料抓取失敗，改用快取或內建資料：', err);
         const cached = readCache();
-        if (cached && cached.lastRound >= fallbackData.lastRound) {
+        if (cached && dataRank(cached) >= dataRank(fallbackData)) {
           state = cached;
           state.isLive = false;
         }
@@ -4516,11 +4782,21 @@
       renderAll();
     }
 
+    // 正賽結束後一天內、積分還沒更新時，改成每 5 分鐘重抓一次
+    function tickRaceRefresh() {
+      const now = Date.now();
+      const waiting = getSchedule().some((r) => {
+        const sinceEnd = now - raceMoment(r).getTime() - 2 * 3600000;
+        return sinceEnd > 0 && sinceEnd < 86400000 && dataRank(state) < season * 100 + r.round;
+      });
+      if (waiting && now - lastRefresh > 5 * 60000) refresh();
+    }
+
     /* ================= 中英切換 ================= */
     // 靜態文字靠 CSS（zhOnly／enOnly）切換；屬性、選項與頁面標題在這裡換；動態內容全部重畫
     const pageMeta = {
       zh: { title: document.title, desc: document.querySelector('meta[name="description"]').getAttribute('content') },
-      en: { title: 'Lights Out｜F1 Schedule, Standings & Race Replays', desc: 'Lights Out: an F1 fan site with the 2026 calendar and countdown, drivers’ and constructors’ standings, race replays with track positions, timing and team radio, team guides, rules and history.' }
+      en: { title: 'Lights Out｜F1 Schedule, Standings & Race Replays', desc: 'Lights Out: an F1 fan site with the 2027 calendar and countdown, drivers’ and constructors’ standings, race replays with track positions, timing and team radio, team guides, rules and history.' }
     };
     function applyStaticLang() {
       document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hant-TW';
@@ -4543,7 +4819,7 @@
       lang = next;
       try { localStorage.setItem('lang', lang); } catch (e) { /* 無法儲存時略過 */ }
       applyStaticLang();
-      renderPoints(); renderNews(); renderGlossary($('#glossarySearch').value); renderHistory(); renderAll();
+      renderPoints(); renderNews(); renderGlossary($('#glossarySearch').value); renderHistory(); renderAll(); renderLatest();
       // 賽事回顧：按鈕、圖例與計時表跟著換語言
       if (!live.playing) $('#playBtn').textContent = L('▶ 播放', '▶ Play');
       if (!relay.on) $('#modeBadge').textContent = live.isLive ? 'LIVE' : L('回放', 'Replay');
@@ -4574,7 +4850,7 @@
     // 初始化：先用快取或內建資料立即顯示，再背景抓最新資料
     (function init() {
       const cached = readCache();
-      if (cached && cached.lastRound >= fallbackData.lastRound) {
+      if (cached && dataRank(cached) >= dataRank(fallbackData)) {
         state = cached;
         state.isLive = false;
       }
@@ -4582,6 +4858,8 @@
       renderPoints(); renderNews(); renderGlossary(); renderCredits(); renderHistory(); renderAll(); showTab(); // 先畫好積分表再切分頁，錨點才捲得到正確位置
       refresh();
       setInterval(refresh, autoRefreshMs);
+      loadLatest();
+      setInterval(() => { tickLatest(); tickRaceRefresh(); }, 60 * 1000);
       setInterval(tickCountdown, 1000);
       setInterval(renderNextRace, 60 * 1000);
     })();

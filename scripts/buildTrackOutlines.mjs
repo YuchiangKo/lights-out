@@ -61,7 +61,7 @@ async function buildOutline(session) {
 }
 
 const existing = existsSync(outPath) ? JSON.parse(readFileSync(outPath, 'utf8')) : {};
-const sessions = [...await getJson('sessions?year=2025&session_name=Race'), ...await getJson('sessions?year=2026&session_name=Race')]
+const sessions = [...await getJson('sessions?year=2025&session_name=Race'), ...await getJson('sessions?year=2026&session_name=Race'), ...await getJson('sessions?year=2027&session_name=Race')]
   .filter((s) => Date.parse(s.date_end) < Date.now())
   .sort((a, b) => Date.parse(b.date_start) - Date.parse(a.date_start));
 // 每條賽道由新到舊嘗試，取第一場有資料的
