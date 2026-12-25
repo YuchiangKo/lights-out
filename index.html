@@ -2459,16 +2459,19 @@
 
     // 某一季的積分與最新一站賽果；該季還沒有積分時回傳 null
     async function loadSeasonResults(year) {
-      const [dsRes, csRes, winRes, lastRes] = await Promise.all([
+      const [dsRes, csRes] = await Promise.all([
         fetchJson(`${year}/driverstandings.json?limit=100`),
-        fetchJson(`${year}/constructorstandings.json?limit=100`),
-        fetchJson(`${year}/results/1.json?limit=100`),
-        fetchJson(`${year}/last/results.json?limit=100`)
+        fetchJson(`${year}/constructorstandings.json?limit=100`)
       ]);
 
       const dsList = dsRes.StandingsTable.StandingsLists[0];
       const csList = csRes.StandingsTable.StandingsLists[0];
       if (!dsList || !csList || !dsList.DriverStandings.length) return null;
+      // 開季前 last/results 會回 404，所以確定有積分後才抓賽果
+      const [winRes, lastRes] = await Promise.all([
+        fetchJson(`${year}/results/1.json?limit=100`),
+        fetchJson(`${year}/last/results.json?limit=100`)
+      ]);
 
       const driverStandings = dsList.DriverStandings.map((s) => {
         const c = s.Constructors[s.Constructors.length - 1];
