@@ -1,44 +1,67 @@
-# 輕飛比價 — 機票價格追蹤
+# Lights Out：給台灣觀眾的 F1 觀賽網站
 
-一個清爽的機票比價與價格追蹤網站：選好航線與日期，就能直接看到每個航班在各訂票平台的價格，並一鍵前往該網站下訂。
+看得懂、跟得上的中文 F1 網站：賽程換算成台灣時間，加上積分榜、正賽回放、進站策略模擬與新手教學。介面可切換中文與英文。
+
+**網站：https://yuchiangko.github.io/lights-out/**
+
+![Lights Out 網站預覽](og-image.png)
 
 ## 網站功能
 
-- **航班搜尋**：來回／單程、出發地與目的地（可一鍵交換）、去回程日期、乘客人數。
-- **比價結果**：列出各航空公司航班的時間、飛行時長、直飛或轉機，以及全平台最低價；展開後可比較 Skyscanner、Google 航班、Trip.com、KAYAK、Expedia 的價格差距。
-- **前往訂購**：每個平台都有「前往訂購」按鈕，會帶入航線、日期與人數，直接開啟該網站的搜尋結果頁。
-- **鄰近日期最低價**：顯示前後幾天的最低票價，標出最便宜的日子，點一下即可切換日期。
-- **排序與篩選**：依價格、出發時間、飛行時長排序，可只看直飛。
-- **熱門航線**：從台北、高雄、台中出發的熱門目的地最低價一覽。
-- **我的追蹤**：把航線加入追蹤，之後再開啟網頁會顯示目前價格與加入時相比的漲跌（資料存在瀏覽器 localStorage）。
-- **RWD 響應式設計**：桌機、平板、手機皆可舒適使用。
-
-## 關於價格資料
-
-目前頁面上的價格是**示意資料**，由程式依航線、日期與當天日期計算產生（同一天查詢結果一致，每天會小幅波動），並非真實即時票價。「前往訂購」連結則是真實的平台搜尋頁，實際價格請以該網站為準。
-
-若要改成真實價格，需要串接機票價格 API（例如 Amadeus、Duffel 等），並透過後端伺服器保管 API 金鑰，再把 `getFlights()` 改為呼叫該 API。
+- **賽程**：全年賽程與倒數，一律顯示台灣時間，並提供 2027 賽季行事曆訂閱（iPhone、Mac、Google 日曆）與 .ics 下載。
+- **積分榜**：車手與車隊積分，以及每站賽後的積分走勢圖。
+- **賽事回顧**：在賽道圖上回放 2026 年正賽，可看名次、車距、圈速、區段時間、輪胎、車手遙測、車隊無線電與文字稿。
+- **策略教室**：用動畫模擬 Undercut 與 Overcut，可調整輪胎磨損、虛擬安全車等條件，也能重播真實比賽。
+- **車隊與車手**：2026 年 11 支車隊、22 位車手與動力單元介紹。
+- **新手入門、規則、術語表、歷年大事紀**：從第一次看 F1 到看懂判罰。
 
 ## 使用技術
 
-- **HTML5／CSS3**：CSS 變數、Grid／Flexbox、`@media` RWD、`<details>` 展開比價
-- **原生 JavaScript**：不需框架或建置工具
-- **Google Fonts**：Inter、Noto Sans TC
+- **HTML、CSS、原生 JavaScript**：網站主體是單一檔案 `index.html`，不使用框架，也不需要建置。
+- **GitHub Pages**：推上 `main` 分支後自動部署。
+- **Node.js 腳本**：產生行事曆與賽道輪廓資料，並在比賽時轉送即時資料。
+- **Python 與 Whisper**：把車隊無線電錄音轉成英文文字稿。
 
-## 如何開啟
-
-在 Finder 中按兩下 `index.html`，或在終端機執行：
+## 本機預覽
 
 ```bash
+git clone https://github.com/yuchiangko/lights-out.git
 cd lights-out
-open index.html
+python3 -m http.server 8000
 ```
+
+再用瀏覽器開啟 http://localhost:8000 。直接雙擊 `index.html` 也能看，但瀏覽器會擋下 `data/` 裡的檔案，無線電文字稿不會出現。
 
 ## 檔案結構
 
 ```
 lights-out/
-├── index.html   # 網站主頁面（含 HTML、CSS、JavaScript）
-├── note.txt     # 筆記
-└── README.md    # 專案說明
+├── index.html                  # 網站主頁面（HTML、CSS、JavaScript）
+├── calendar/
+│   └── f1-2027.ics             # 2027 賽季行事曆
+├── data/
+│   ├── radioTranscripts.json   # 車隊無線電文字稿
+│   ├── trackOutlines.json      # 各賽道輪廓
+│   └── liveEndpoint.json       # 直播模式的連線位址
+└── scripts/
+    ├── buildCalendar.mjs       # 產生行事曆檔
+    ├── buildTrackOutlines.mjs  # 產生賽道輪廓資料
+    ├── liveRelay.mjs           # 比賽時轉送即時資料
+    ├── makeTestRecording.mjs   # 產生直播模式的測試資料
+    ├── radioWorker.py          # 即時轉錄無線電（由 liveRelay.mjs 啟動）
+    └── transcribeRadio.py      # 賽後轉錄無線電
 ```
+
+## 資料來源
+
+- 賽事回放：[OpenF1](https://openf1.org)
+- 積分與賽果：[Jolpica F1 API](https://github.com/jolpica/jolpica-f1)
+- 賽道線路：[bacinger/f1-circuits](https://github.com/bacinger/f1-circuits)（MIT）
+- 維修區路線：© [OpenStreetMap 貢獻者](https://www.openstreetmap.org/copyright)（ODbL）
+- 照片：[維基共享資源](https://commons.wikimedia.org/)，作者與授權清單列在網站頁尾
+
+無線電文字稿由語音辨識自動產生，可能有誤。
+
+## 聲明
+
+本站為非官方愛好者網站，與 Formula 1 及各車隊無關。相關名稱與標誌為各權利人所有。
